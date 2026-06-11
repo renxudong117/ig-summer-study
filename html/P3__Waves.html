@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>P3__Waves</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">P3__Waves</h1>
+</header>
+<h1 id="unit-3-waves第三单元-波">Unit 3 Waves｜第三单元 波</h1>
+<blockquote>
+<p>Cambridge IGCSE Physics 0625 自学讲义（3/6） 对应大纲：3.1 General
+properties of waves · 3.2 Light · 3.3 Electromagnetic spectrum · 3.4
+Sound</p>
+</blockquote>
+<hr />
+<h2 id="一单元导读">一、单元导读</h2>
+<p>本单元学习波的共性与两类典型波——光和声。其中<strong>光的反射、折射、透镜成像、声音的产生与传播</strong>你在中国初中已经学过，物理图景不难，重点是切换到英文术语、掌握
+IGCSE
+的作图规范（法线、入射角的量法、透镜三条特殊光线）和答题表述。<strong>主要新增点</strong>是：波的一般性质（横波/纵波、波速公式
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">v=f\lambda</annotation></semantics></math>、衍射）和<strong>电磁波谱</strong>——这些在中国课标里属于高二选择性必修内容，你高一未系统学过，需当作全新知识精读。建议自学用时：精讲
+4–5 小时，词汇与练习 2–3 小时，共约 7 小时，分 3 次完成。</p>
+<hr />
+<h2 id="二知识点精讲">二、知识点精讲</h2>
+<h3 id="波的一般性质general-properties-of-waves新增重点">3.1
+波的一般性质（General properties of waves）★新增重点</h3>
+<p><strong>1. 波是什么</strong>
+波（<strong>wave</strong>）传递的是<strong>能量（energy）</strong>而不是物质本身。可用绳子抖动、弹簧（<strong>spring</strong>）和<strong>水波槽（ripple
+tank）</strong>演示。波峰叫 <strong>crest</strong>，波谷叫
+<strong>trough</strong>；水波槽中看到的一条条波纹线叫<strong>波前（wavefront）</strong>，波的传播方向始终与波前垂直。</p>
+<p><strong>2. 两类波</strong> - <strong>横波（transverse
+wave）</strong>：振动方向与传播方向<strong>垂直</strong>（perpendicular）。例：水波、光波、所有电磁波。
+- <strong>纵波（longitudinal
+wave）</strong>：振动方向与传播方向<strong>平行</strong>（parallel）。例：声波。纵波中有<strong>密部（compression）</strong>和<strong>疏部（rarefaction）</strong>。</p>
+<p><strong>3. 描述波的物理量</strong> - <strong>波长（wavelength,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>λ</mi><annotation encoding="application/x-tex">\lambda</annotation></semantics></math>）</strong>：相邻两个波峰（或密部）之间的距离，单位
+m。 - <strong>频率（frequency,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>）</strong>：每秒通过某点的完整波的个数，单位赫兹（<strong>hertz,
+Hz</strong>）。 -
+<strong>振幅（amplitude）</strong>：质点离开平衡位置的最大距离。注意：是从<strong>中线（undisturbed
+position）到波峰</strong>的距离，不是峰到谷！ - <strong>周期（period,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>）</strong>：完成一次完整振动所需时间，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">T = 1/f</annotation></semantics></math>。</p>
+<p><strong>核心公式</strong>（必背，IGCSE 写法）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">v = f\lambda</annotation></semantics></math></p>
+<p>wave speed = frequency × wavelength。例：声波频率 440 Hz、波长 0.75
+m，则
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>440</mn><mo>×</mo><mn>0.75</mn><mo>=</mo><mn>330</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">v = 440 \times 0.75 = 330\ \text{m/s}</annotation></semantics></math>。</p>
+<p><strong>4. 波的三种行为</strong>（水波槽情景，要求会画波前图） -
+<strong>反射（reflection）</strong>：波碰到障碍物返回，波长、频率、波速均不变。
+- <strong>折射（refraction）</strong>：水波从深水（deep
+water）进入浅水（shallow
+water）时<strong>变慢</strong>，波长变短，<strong>频率不变</strong>（频率由波源决定——这是高频考点表述：<em>frequency
+stays the same because it is determined by the
+source</em>），传播方向向法线偏折。 -
+<strong>衍射（diffraction）</strong>：波绕过障碍物或穿过缝隙后散开。<strong>缝宽与波长相近时衍射最明显</strong>；缝远大于波长时波几乎直线通过。中国初中不讲衍射，这是新概念。</p>
+<blockquote>
+<p>⚠️ 与中国教材差异：人教版把”波的图像”分得很细（振动图像 vs
+波形图像），IGCSE 只要求从波形图上读出 amplitude 和
+wavelength，从”位移–时间”图读出 period，不必深究相位。</p>
+</blockquote>
+<h3 id="光light">3.2 光（Light）</h3>
+<h4 id="光的反射reflection-of-light">3.2.1 光的反射（Reflection of
+light）</h4>
+<p><strong>反射定律（law of
+reflection）</strong>：入射角等于反射角，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>i</mi><mo>=</mo><mi>r</mi></mrow><annotation encoding="application/x-tex">i = r</annotation></semantics></math>。注意
+IGCSE 规范：<strong>入射角（angle of incidence）和反射角（angle of
+reflection）都是从法线（normal）量起</strong>，不是从镜面量起——和中国初中一致，但英文答题必须写
+“measured from the normal”。</p>
+<p><strong>平面镜（plane mirror）成像特点</strong>（背诵英文表述）： -
+same size as the object（等大） - same distance behind the mirror as the
+object is in front（像距=物距） -
+<strong>virtual</strong>（虚像——不能成在光屏 screen 上） -
+<strong>laterally inverted</strong>（左右颠倒）</p>
+<p>作图：虚像和反向延长线用<strong>虚线（dashed
+line）</strong>，实际光线用实线并标<strong>箭头</strong>——IGCSE
+作图题没箭头会扣分。</p>
+<h4 id="光的折射refraction-of-light">3.2.2 光的折射（Refraction of
+light）</h4>
+<p>光从空气斜射入玻璃/水时<strong>向法线偏折（bends towards the
+normal）</strong>，因为光在介质中变慢；射出时远离法线。</p>
+<p><strong>折射率（refractive index,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>）</strong>——中国初中没有定量学过，高一也未学，属新增：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mfrac><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>i</mi></mrow><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>r</mi></mrow></mfrac><mspace width="2.0em"></mspace><mi>n</mi><mo>=</mo><mfrac><mi>c</mi><mi>v</mi></mfrac></mrow><annotation encoding="application/x-tex">n = \frac{\sin i}{\sin r} \qquad n = \frac{c}{v}</annotation></semantics></math></p>
+<p>其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+是真空中光速，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+是介质中光速。玻璃
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≈</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">n \approx 1.5</annotation></semantics></math>，水
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>≈</mo><mn>1.33</mn></mrow><annotation encoding="application/x-tex">n \approx 1.33</annotation></semantics></math>。</p>
+<p><strong>全反射（total internal reflection,
+TIR）</strong>：光从光密介质（如玻璃）射向光疏介质（如空气），当入射角大于<strong>临界角（critical
+angle,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>）</strong>时，光全部反射回介质内。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mfrac><mn>1</mn><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mi>c</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">n = \frac{1}{\sin c}</annotation></semantics></math></p>
+<p>应用：<strong>光纤（optical
+fibre）</strong>——用于通信（telecommunications）和内窥镜（endoscope）。这是
+IGCSE 常考的”解释题”：光在纤芯内不断发生全反射前进。</p>
+<h4 id="薄透镜thin-lenses">3.2.3 薄透镜（Thin lenses）</h4>
+<ul>
+<li><strong>凸透镜/会聚透镜（converging
+lens）</strong>：平行光会聚于<strong>主焦点（principal focus / focal
+point, F）</strong>；焦点到光心的距离叫<strong>焦距（focal length,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>f</mi><annotation encoding="application/x-tex">f</annotation></semantics></math>）</strong>。</li>
+<li>IGCSE
+作图三条特殊光线（任画两条即可定像）：①平行于主轴（<strong>principal
+axis</strong>）的光线折射后过 F；②过光心的光线方向不变；③过 F
+的光线折射后平行主轴。</li>
+</ul>
+<p><strong>成像规律</strong>（与中国初中完全一致，记英文结论）： | 物距
+| 像的性质（英文表述） | |—|—| |
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&gt;</mo><mn>2</mn><mi>f</mi></mrow><annotation encoding="application/x-tex">u &gt; 2f</annotation></semantics></math>
+| real, inverted, diminished（实、倒、缩小） | |
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>&lt;</mo><mi>u</mi><mo>&lt;</mo><mn>2</mn><mi>f</mi></mrow><annotation encoding="application/x-tex">f &lt; u &lt; 2f</annotation></semantics></math>
+| real, inverted, enlarged（实、倒、放大） | |
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>u</mi><mo>&lt;</mo><mi>f</mi></mrow><annotation encoding="application/x-tex">u &lt; f</annotation></semantics></math>
+| <strong>virtual, upright,
+enlarged</strong>——即<strong>放大镜（magnifying glass）</strong>原理
+|</p>
+<p><strong>实像（real image）</strong>可成在屏上；<strong>虚像（virtual
+image）</strong>不能。</p>
+<p>补充（Extended
+内容）：视力矫正——<strong>近视（short-sightedness/myopia）</strong>用<strong>发散透镜（diverging
+lens，凹透镜）</strong>矫正；<strong>远视（long-sightedness）</strong>用会聚透镜矫正。</p>
+<h4 id="光的色散dispersion-of-light">3.2.4 光的色散（Dispersion of
+light）</h4>
+<p>白光（white
+light）通过<strong>三棱镜（prism）</strong>分解成光谱（<strong>spectrum</strong>）：red,
+orange, yellow, green, blue, indigo,
+violet（红橙黄绿蓝靛紫）。原因：玻璃对不同频率的光折射率不同，<strong>紫光偏折最大，红光最小</strong>。只含单一频率的光叫<strong>单色光（monochromatic
+light）</strong>，如激光。</p>
+<blockquote>
+<p>⚠️ 注意：IGCSE 光谱是 7 色（含 indigo 靛），中国教材常说 7
+色但考试少考靛色顺序；IGCSE 选择题会考顺序，记口诀 <strong>ROY G
+BIV</strong>。</p>
+</blockquote>
+<h3 id="电磁波谱electromagnetic-spectrum新增重点">3.3
+电磁波谱（Electromagnetic spectrum）★新增重点</h3>
+<p>按波长从长到短（频率从低到高）：</p>
+<p><strong>radio waves → microwaves → infrared → visible light →
+ultraviolet → X-rays → gamma rays</strong> （无线电波 → 微波 → 红外线 →
+可见光 → 紫外线 → X 射线 → γ 射线）</p>
+<p>记忆口诀：<strong>R</strong>ed <strong>M</strong>onkeys
+<strong>I</strong>n <strong>V</strong>ans <strong>U</strong>se
+<strong>X</strong>-ray <strong>G</strong>lasses。</p>
+<p><strong>共性</strong>（必背）： 1. 都是<strong>横波</strong>； 2.
+在真空（vacuum）中都以相同速度传播：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">3.0 \times 10^{8}\ \text{m/s}</annotation></semantics></math>（光速，speed
+of light）——在空气中近似相同； 3.
+都不需要介质（<strong>medium</strong>）。</p>
+<p><strong>典型用途（uses）</strong>：radio——广播电视；microwaves——卫星通信（satellite
+communication）、手机信号、微波炉；infrared——遥控器（remote
+control）、热成像、短距离光纤；visible——照明与视觉、光纤通信；ultraviolet——验钞（detecting
+fake banknotes）、杀菌（sterilisation）；X-rays——医学成像（medical
+imaging）、安检；gamma——杀灭癌细胞（cancer
+treatment）、医疗器械灭菌。</p>
+<p><strong>危害（harmful
+effects）</strong>：微波过量加热人体组织；红外致皮肤灼伤；紫外致皮肤癌（skin
+cancer）和眼损伤；X 与 γ
+射线使细胞<strong>变异（mutation）</strong>、致癌。</p>
+<p>补充（Extended）：通信信号分<strong>模拟信号（analogue
+signal）</strong>（连续变化）与<strong>数字信号（digital
+signal）</strong>（只有 0 和 1
+两个值）。数字信号优点：传输质量更高（可再生 regeneration、抗噪声
+noise）、可传更多信息。</p>
+<h3 id="声sound">3.4 声（Sound）</h3>
+<p><strong>1.
+产生与传播</strong>：声由<strong>振动（vibration）</strong>产生，是<strong>纵波</strong>，传播<strong>需要介质</strong>——真空不能传声（经典实验：真空罩中的电铃
+<em>bell in a vacuum jar</em> 渐听不见）。</p>
+<p><strong>2. 人耳听觉范围（range of audible
+frequencies）</strong>：<strong>20 Hz – 20 000 Hz（20
+kHz）</strong>。高于 20 kHz
+的叫<strong>超声（ultrasound）</strong>，应用：声呐测深（sonar）、医学 B
+超（medical scanning）、探伤。</p>
+<p><strong>3. 声速</strong>：空气中约 <strong>330–350
+m/s</strong>（考试取题给值），液体中更快，固体中最快（与中国初中一致）。对比：声速远小于光速，故先见闪电后闻雷。</p>
+<p><strong>4.
+回声（echo）测距</strong>：声波往返，注意距离要<strong>除以
+2</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mfrac><mrow><mi>v</mi><mi>t</mi></mrow><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">d = \frac{v t}{2}</annotation></semantics></math></p>
+<p><strong>5.
+音调与响度</strong>：<strong>音调（pitch）</strong>由<strong>频率</strong>决定——频率高音调高；<strong>响度（loudness）</strong>由<strong>振幅</strong>决定——振幅大声音响。可用示波器（oscilloscope
+/ CRO）波形比较。</p>
+<blockquote>
+<p>⚠️ 术语对照提醒：中国说”音色”对应 quality/timbre，IGCSE Core
+不要求；另外注意 <strong>pitch 不是”音量”</strong>，别与 loudness
+混。</p>
+</blockquote>
+<blockquote>
+<p>💡 数据口径：本课程取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m/s</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">g = 9.8\ \text{m/s}^2</annotation></semantics></math>（试卷常用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m/s</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10\ \text{m/s}^2</annotation></semantics></math>），真空光速取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">3.0\times10^8\ \text{m/s}</annotation></semantics></math>，声速按题目给定值计算。</p>
+</blockquote>
+<hr />
+<h2 id="三核心词汇表">三、核心词汇表</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>英文</th>
+<th>词性</th>
+<th>中文</th>
+<th>单元内例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>wave</td>
+<td>n.</td>
+<td>波</td>
+<td>Waves transfer energy without transferring matter.</td>
+</tr>
+<tr>
+<td>transverse wave</td>
+<td>n.</td>
+<td>横波</td>
+<td>Light is a transverse wave.</td>
+</tr>
+<tr>
+<td>longitudinal wave</td>
+<td>n.</td>
+<td>纵波</td>
+<td>Sound is a longitudinal wave.</td>
+</tr>
+<tr>
+<td>wavelength</td>
+<td>n.</td>
+<td>波长</td>
+<td>The wavelength is the distance between two crests.</td>
+</tr>
+<tr>
+<td>frequency</td>
+<td>n.</td>
+<td>频率</td>
+<td>Frequency is measured in hertz (Hz).</td>
+</tr>
+<tr>
+<td>amplitude</td>
+<td>n.</td>
+<td>振幅</td>
+<td>Loudness increases with amplitude.</td>
+</tr>
+<tr>
+<td>period</td>
+<td>n.</td>
+<td>周期</td>
+<td>The period T equals 1/f.</td>
+</tr>
+<tr>
+<td>crest</td>
+<td>n.</td>
+<td>波峰</td>
+<td>The top of a wave is the crest.</td>
+</tr>
+<tr>
+<td>trough</td>
+<td>n.</td>
+<td>波谷</td>
+<td>The bottom of a wave is the trough.</td>
+</tr>
+<tr>
+<td>wavefront</td>
+<td>n.</td>
+<td>波前</td>
+<td>Wavefronts are closer together in shallow water.</td>
+</tr>
+<tr>
+<td>compression</td>
+<td>n.</td>
+<td>密部</td>
+<td>A sound wave consists of compressions and rarefactions.</td>
+</tr>
+<tr>
+<td>rarefaction</td>
+<td>n.</td>
+<td>疏部</td>
+<td>A rarefaction is a region of lower pressure.</td>
+</tr>
+<tr>
+<td>vibration</td>
+<td>n.</td>
+<td>振动</td>
+<td>Sound is produced by vibrations.</td>
+</tr>
+<tr>
+<td>reflection</td>
+<td>n.</td>
+<td>反射</td>
+<td>The law of reflection states i = r.</td>
+</tr>
+<tr>
+<td>refraction</td>
+<td>n.</td>
+<td>折射</td>
+<td>Refraction occurs because the wave changes speed.</td>
+</tr>
+<tr>
+<td>diffraction</td>
+<td>n.</td>
+<td>衍射</td>
+<td>Diffraction is greatest when the gap width equals the
+wavelength.</td>
+</tr>
+<tr>
+<td>angle of incidence</td>
+<td>n.</td>
+<td>入射角</td>
+<td>The angle of incidence is measured from the normal.</td>
+</tr>
+<tr>
+<td>normal</td>
+<td>n.</td>
+<td>法线</td>
+<td>Draw the normal at 90° to the mirror.</td>
+</tr>
+<tr>
+<td>plane mirror</td>
+<td>n.</td>
+<td>平面镜</td>
+<td>A plane mirror forms a virtual image.</td>
+</tr>
+<tr>
+<td>virtual image</td>
+<td>n.</td>
+<td>虚像</td>
+<td>A virtual image cannot be formed on a screen.</td>
+</tr>
+<tr>
+<td>real image</td>
+<td>n.</td>
+<td>实像</td>
+<td>A real image is inverted.</td>
+</tr>
+<tr>
+<td>laterally inverted</td>
+<td>adj.</td>
+<td>左右颠倒的</td>
+<td>The image in a mirror is laterally inverted.</td>
+</tr>
+<tr>
+<td>refractive index</td>
+<td>n.</td>
+<td>折射率</td>
+<td>The refractive index of glass is about 1.5.</td>
+</tr>
+<tr>
+<td>critical angle</td>
+<td>n.</td>
+<td>临界角</td>
+<td>Total internal reflection occurs above the critical angle.</td>
+</tr>
+<tr>
+<td>total internal reflection</td>
+<td>n.</td>
+<td>全反射</td>
+<td>Optical fibres use total internal reflection.</td>
+</tr>
+<tr>
+<td>optical fibre</td>
+<td>n.</td>
+<td>光纤</td>
+<td>Optical fibres are used in telecommunications.</td>
+</tr>
+<tr>
+<td>converging lens</td>
+<td>n.</td>
+<td>会聚（凸）透镜</td>
+<td>A converging lens brings parallel rays to a focus.</td>
+</tr>
+<tr>
+<td>diverging lens</td>
+<td>n.</td>
+<td>发散（凹）透镜</td>
+<td>A diverging lens corrects short-sightedness.</td>
+</tr>
+<tr>
+<td>focal length</td>
+<td>n.</td>
+<td>焦距</td>
+<td>The focal length is the distance from the lens to the principal
+focus.</td>
+</tr>
+<tr>
+<td>principal focus</td>
+<td>n.</td>
+<td>主焦点</td>
+<td>Rays parallel to the axis pass through the principal focus.</td>
+</tr>
+<tr>
+<td>principal axis</td>
+<td>n.</td>
+<td>主轴（主光轴）</td>
+<td>Draw the ray through the centre along the principal axis.</td>
+</tr>
+<tr>
+<td>magnifying glass</td>
+<td>n.</td>
+<td>放大镜</td>
+<td>A magnifying glass forms an enlarged virtual image.</td>
+</tr>
+<tr>
+<td>dispersion</td>
+<td>n.</td>
+<td>色散</td>
+<td>Dispersion of white light occurs in a prism.</td>
+</tr>
+<tr>
+<td>prism</td>
+<td>n.</td>
+<td>三棱镜</td>
+<td>A prism splits white light into a spectrum.</td>
+</tr>
+<tr>
+<td>spectrum</td>
+<td>n.</td>
+<td>光谱；波谱</td>
+<td>Violet light is refracted most in the visible spectrum.</td>
+</tr>
+<tr>
+<td>monochromatic</td>
+<td>adj.</td>
+<td>单色的</td>
+<td>Laser light is monochromatic.</td>
+</tr>
+<tr>
+<td>electromagnetic spectrum</td>
+<td>n.</td>
+<td>电磁波谱</td>
+<td>Gamma rays have the shortest wavelength in the electromagnetic
+spectrum.</td>
+</tr>
+<tr>
+<td>microwave</td>
+<td>n.</td>
+<td>微波</td>
+<td>Microwaves are used for satellite communication.</td>
+</tr>
+<tr>
+<td>infrared</td>
+<td>n./adj.</td>
+<td>红外线（的）</td>
+<td>Remote controls use infrared radiation.</td>
+</tr>
+<tr>
+<td>ultraviolet</td>
+<td>n./adj.</td>
+<td>紫外线（的）</td>
+<td>Ultraviolet radiation can cause skin cancer.</td>
+</tr>
+<tr>
+<td>gamma ray</td>
+<td>n.</td>
+<td>γ 射线</td>
+<td>Gamma rays are used to treat cancer.</td>
+</tr>
+<tr>
+<td>vacuum</td>
+<td>n.</td>
+<td>真空</td>
+<td>Sound cannot travel through a vacuum.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>n.</td>
+<td>介质</td>
+<td>Sound needs a medium to travel through.</td>
+</tr>
+<tr>
+<td>ultrasound</td>
+<td>n.</td>
+<td>超声</td>
+<td>Ultrasound has a frequency above 20 kHz.</td>
+</tr>
+<tr>
+<td>echo</td>
+<td>n.</td>
+<td>回声</td>
+<td>An echo is a reflected sound wave.</td>
+</tr>
+<tr>
+<td>pitch</td>
+<td>n.</td>
+<td>音调</td>
+<td>A higher frequency gives a higher pitch.</td>
+</tr>
+<tr>
+<td>loudness</td>
+<td>n.</td>
+<td>响度</td>
+<td>Loudness depends on amplitude.</td>
+</tr>
+<tr>
+<td>oscilloscope</td>
+<td>n.</td>
+<td>示波器</td>
+<td>The waveform is displayed on an oscilloscope.</td>
+</tr>
+<tr>
+<td>analogue signal</td>
+<td>n.</td>
+<td>模拟信号</td>
+<td>An analogue signal varies continuously.</td>
+</tr>
+<tr>
+<td>digital signal</td>
+<td>n.</td>
+<td>数字信号</td>
+<td>A digital signal has only two values.</td>
+</tr>
+</tbody>
+</table>
+<p>（共 50 词）</p>
+<hr />
+<h2 id="四单元练习">四、单元练习</h2>
+<h3 id="section-a-multiple-choice-paper-2-style">Section A: Multiple
+Choice (Paper 2 style)</h3>
+<p><strong>Q1.</strong> Which quantity is transferred by a wave? A.
+matter B. energy C. mass D. the medium</p>
+<p><strong>Q2.</strong> A wave has a frequency of 5.0 Hz and a
+wavelength of 2.0 m. What is its speed? A. 0.4 m/s B. 2.5 m/s C. 7.0 m/s
+D. 10 m/s</p>
+<p><strong>Q3.</strong> Which statement about a sound wave is correct?
+A. It is a transverse wave. B. It can travel through a vacuum. C. It
+consists of compressions and rarefactions. D. Its speed in air is
+greater than the speed of light.</p>
+<p><strong>Q4.</strong> A ray of light hits a plane mirror. The angle
+between the ray and the mirror surface is 30°. What is the angle of
+reflection? A. 30° B. 60° C. 90° D. 120°</p>
+<p><strong>Q5.</strong> Which describes the image formed by a plane
+mirror? A. real and upright B. real and inverted C. virtual and
+laterally inverted D. virtual and inverted</p>
+<p><strong>Q6.</strong> Water waves pass from deep water into shallow
+water. Which row is correct?</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>speed</th>
+<th>wavelength</th>
+<th>frequency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>decreases</td>
+<td>decreases</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>B</td>
+<td>decreases</td>
+<td>unchanged</td>
+<td>decreases</td>
+</tr>
+<tr>
+<td>C</td>
+<td>unchanged</td>
+<td>decreases</td>
+<td>decreases</td>
+</tr>
+<tr>
+<td>D</td>
+<td>increases</td>
+<td>increases</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q7.</strong> Which list shows electromagnetic waves in order
+of increasing wavelength? A. radio, infrared, ultraviolet, gamma B.
+gamma, ultraviolet, infrared, radio C. ultraviolet, gamma, radio,
+infrared D. infrared, radio, gamma, ultraviolet</p>
+<p><strong>Q8.</strong> Which radiation is commonly used for
+communication with satellites? A. gamma rays B. microwaves C.
+ultraviolet D. X-rays</p>
+<p><strong>Q9.</strong> An object is placed at a distance less than the
+focal length from a converging lens. The image is A. real, inverted and
+enlarged. B. real, upright and diminished. C. virtual, upright and
+enlarged. D. virtual, inverted and diminished.</p>
+<p><strong>Q10.</strong> What is the approximate range of frequencies
+audible to a healthy human ear? A. 2 Hz – 2 kHz B. 20 Hz – 20 kHz C. 200
+Hz – 200 kHz D. 20 kHz – 200 kHz</p>
+<h3 id="section-b-structured-questions-paper-4-style">Section B:
+Structured Questions (Paper 4 style)</h3>
+<p><strong>Q11.</strong> A student watches sea waves passing a post. She
+counts 12 complete waves passing in 30 s. The distance between adjacent
+crests is 5.0 m. (a) Calculate the frequency of the waves. [2] (b)
+Calculate the speed of the waves. [2]</p>
+<p><strong>Q12.</strong> A ray of monochromatic light travels from air
+into a glass block. The angle of incidence is 45° and the angle of
+refraction is 28°. (a) Calculate the refractive index of the glass. [2]
+(b) The speed of light in air is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">3.0 \times 10^{8}</annotation></semantics></math>
+m/s. Calculate the speed of light in the glass. [2] (c) State what
+happens to the frequency of the light as it enters the glass. [1]</p>
+<p><strong>Q13.</strong> The critical angle of a certain glass is 42°.
+(a) Explain what is meant by <em>critical angle</em>. [2] (b) A ray
+inside the glass hits the boundary at an angle of incidence of 60°.
+State and explain what happens to the ray. [2] (c) State one use of this
+effect in telecommunications. [1]</p>
+<p><strong>Q14.</strong> A ship sends a pulse of ultrasound vertically
+downwards to measure the depth of the sea. The echo from the seabed is
+received 0.80 s after the pulse is sent. The speed of sound in sea water
+is 1500 m/s. (a) Explain why ultrasound cannot be heard by humans. [1]
+(b) Calculate the depth of the sea. [3]</p>
+<p><strong>Q15.</strong> (a) State <strong>two</strong> properties that
+all electromagnetic waves have in common. [2] (b) Name one
+electromagnetic radiation that is harmful to human skin and describe the
+harm it can cause. [2] (c) State <strong>one</strong> advantage of
+transmitting signals digitally rather than as analogue signals. [1]</p>
+<hr />
+<h2 id="五练习答案与解析">五、练习答案与解析</h2>
+<p><strong>Q1. B</strong> —
+波传递能量而非物质，介质质点只在原位附近振动。</p>
+<p><strong>Q2. D</strong> —
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi><mo>=</mo><mn>5.0</mn><mo>×</mo><mn>2.0</mn><mo>=</mo><mn>10</mn></mrow><annotation encoding="application/x-tex">v=f\lambda=5.0\times2.0=10</annotation></semantics></math>
+m/s。直接代公式，注意单位。</p>
+<p><strong>Q3. C</strong> — 声是纵波（A 错），需介质（B
+错），声速远小于光速（D 错），纵波由密部疏部组成（C 对）。</p>
+<p><strong>Q4. B</strong> — 易错题！光线与<strong>镜面</strong>成
+30°，则入射角（从法线量）= 90°−30°=60°，反射角=入射角=60°。IGCSE
+专爱挖这个坑。</p>
+<p><strong>Q5. C</strong> — 平面镜像是虚像且左右颠倒（laterally
+inverted），等大正立但选项中只有 C 正确。</p>
+<p><strong>Q6. A</strong> — 进入浅水波速变慢，频率由波源决定不变，由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">v=f\lambda</annotation></semantics></math>
+知波长变短。</p>
+<p><strong>Q7. B</strong> —
+波长递增即频率递减：γ→紫外→红外→无线电。注意题目问的是 increasing
+wavelength，别按习惯的”频率递增”顺序选 A。</p>
+<p><strong>Q8. B</strong> — 微波用于卫星通信和手机信号；γ 和 X
+射线用于医疗，紫外用于验钞杀菌。</p>
+<p><strong>Q9. C</strong> —
+物距小于焦距时成正立放大虚像，即放大镜原理。</p>
+<p><strong>Q10. B</strong> — 人耳听觉范围 20 Hz–20 kHz，必背数字。</p>
+<p><strong>Q11.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>f</mi><mo>=</mo><mn>12</mn><mo>÷</mo><mn>30</mn><mo>=</mo><mn>0.40</mn></mrow><annotation encoding="application/x-tex">f = 12 \div 30 = 0.40</annotation></semantics></math>
+Hz。频率=个数/时间。 (b) 相邻波峰间距即波长
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>λ</mi><mo>=</mo><mn>5.0</mn></mrow><annotation encoding="application/x-tex">\lambda=5.0</annotation></semantics></math>
+m，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi><mo>=</mo><mn>0.40</mn><mo>×</mo><mn>5.0</mn><mo>=</mo><mn>2.0</mn></mrow><annotation encoding="application/x-tex">v=f\lambda=0.40\times5.0=2.0</annotation></semantics></math>
+m/s。</p>
+<p><strong>Q12.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>45</mn><mi>°</mi></mrow><mrow><mrow><mi mathvariant="normal">sin</mi><mo>&#8289;</mo></mrow><mn>28</mn><mi>°</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>0.707</mn><mn>0.469</mn></mfrac></mstyle><mo>≈</mo><mn>1.5</mn></mrow><annotation encoding="application/x-tex">n=\dfrac{\sin 45°}{\sin 28°}=\dfrac{0.707}{0.469}\approx1.5</annotation></semantics></math>。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi><mo>=</mo><mi>c</mi><mi>/</mi><mi>v</mi><mo>⇒</mo><mi>v</mi><mo>=</mo><mi>c</mi><mi>/</mi><mi>n</mi><mo>=</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mo>÷</mo><mn>1.5</mn><mo>=</mo><mn>2.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">n=c/v \Rightarrow v=c/n=3.0\times10^{8}\div1.5=2.0\times10^{8}</annotation></semantics></math>
+m/s。 (c)
+频率<strong>不变</strong>（unchanged）——频率由光源决定，变的是速度和波长。</p>
+<p><strong>Q13.</strong> (a)
+临界角：光从光密介质射向光疏介质时，使<strong>折射角恰好等于
+90°</strong> 的入射角（the angle of incidence for which the angle of
+refraction is 90°）。 (b) 60° &gt;
+42°（入射角大于临界角），发生<strong>全反射</strong>：光全部反射回玻璃内，且反射角=60°。
+(c) 光纤（optical fibres）传输信号。</p>
+<p><strong>Q14.</strong> (a) 超声频率高于 20 kHz，超出人耳听觉上限。 (b)
+总路程
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>v</mi><mi>t</mi><mo>=</mo><mn>1500</mn><mo>×</mo><mn>0.80</mn><mo>=</mo><mn>1200</mn></mrow><annotation encoding="application/x-tex">=vt=1500\times0.80=1200</annotation></semantics></math>
+m；声波往返，深度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mn>1200</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>600</mn></mrow><annotation encoding="application/x-tex">d=1200\div2=600</annotation></semantics></math>
+m。<strong>忘记除以 2 是最常见失分点</strong>。</p>
+<p><strong>Q15.</strong> (a) 任答两条：都是横波；在真空中以相同速度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">3.0\times10^{8}</annotation></semantics></math>
+m/s 传播；都不需要介质（写出任意两条即得分）。 (b)
+紫外线（ultraviolet）——可导致皮肤癌/皮肤晒伤（skin cancer /
+sunburn）。答 X-rays 或 gamma rays 致细胞变异/癌症也可。 (c)
+任答一条：信号质量更高（噪声影响小、可再生）/
+单位时间可传输更多信息。</p>
+<hr />
+<h2 id="六自学检查清单self-check-list">六、自学检查清单（Self-check
+List）</h2>
+<ul class="task-list">
+<li><label><input type="checkbox" />我能区分横波与纵波并各举一例。 <em>I
+can distinguish transverse and longitudinal waves and give an example of
+each.</em></label></li>
+<li><label><input type="checkbox" />我能熟练运用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mi>f</mi><mi>λ</mi></mrow><annotation encoding="application/x-tex">v=f\lambda</annotation></semantics></math>
+和
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>1</mn><mi>/</mi><mi>f</mi></mrow><annotation encoding="application/x-tex">T=1/f</annotation></semantics></math>
+进行计算。 <em>I can use v = fλ and T = 1/f in
+calculations.</em></label></li>
+<li><label><input type="checkbox" />我能按 IGCSE
+规范画反射、折射光路图（法线、虚线、箭头齐全），并从法线量角。 <em>I can
+draw correct ray diagrams for reflection and refraction, measuring
+angles from the normal.</em></label></li>
+<li><label><input
+type="checkbox" />我能计算折射率并解释全反射与光纤的工作原理。 <em>I can
+calculate refractive index and explain total internal reflection and
+optical fibres.</em></label></li>
+<li><label><input
+type="checkbox" />我能用两条特殊光线作出凸透镜成像图并描述像的性质。
+<em>I can draw lens ray diagrams using two construction rays and
+describe the image.</em></label></li>
+<li><label><input
+type="checkbox" />我能按波长顺序默写电磁波谱七个波段，并说出各自一项用途和危害。
+<em>I can list the electromagnetic spectrum in order and state a use and
+a harm for each region.</em></label></li>
+<li><label><input
+type="checkbox" />我能说出人耳听觉范围，并用回声法计算距离（记得除以
+2）。 <em>I can state the audible range and do echo calculations
+(remembering to divide by 2).</em></label></li>
+<li><label><input type="checkbox" />我能用英文解释为什么折射时频率不变。
+<em>I can explain in English why frequency does not change during
+refraction.</em></label></li>
+</ul>
+</body>
+</html>

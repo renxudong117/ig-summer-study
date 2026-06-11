@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>P6__Space_physics</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">P6__Space_physics</h1>
+</header>
+<h1 id="unit-6-space-physics-第六单元-空间物理">Unit 6 Space Physics ｜
+第六单元 空间物理</h1>
+<blockquote>
+<p>适用大纲：Cambridge IGCSE Physics 0625（Core + Supplement
+均覆盖，Supplement 内容以【拓展】标注） 考试常数约定：重力场强度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">N/kg</mtext></mrow><annotation encoding="application/x-tex">g = 9.8\ \text{N/kg}</annotation></semantics></math>，考试计算中常取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">N/kg</mtext></mrow><annotation encoding="application/x-tex">10\ \text{N/kg}</annotation></semantics></math>；光速
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">c = 3.0 \times 10^8\ \text{m/s}</annotation></semantics></math></p>
+</blockquote>
+<hr />
+<h2 id="一单元导读">一、单元导读</h2>
+<p>本单元学习地球与太阳系（<strong>the Earth and the Solar
+System</strong>）、恒星与宇宙（<strong>Stars and the
+Universe</strong>）两大板块。与中国课内的衔接点主要在人教版必修二”万有引力与宇宙航行”：你已掌握的圆周轨道速度思路可直接迁移到
+IGCSE 的轨道速度公式
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">v = 2\pi r / T</annotation></semantics></math>。但恒星生命周期（<strong>life
+cycle of
+stars</strong>）、红移（<strong>redshift</strong>）、宇宙大爆炸（<strong>Big
+Bang</strong>）与哈勃常数（<strong>Hubble
+constant</strong>）在中国高中几乎不涉及，属全新内容——好消息是这些内容以记忆性、定性描述为主，计算量小。本单元也是
+0625
+六大单元中篇幅最短的一个，重点是把”叙事链条”背熟：星云如何变成恒星、恒星如何死亡、红移如何证明宇宙膨胀。建议自学用时：精讲
+3–4 小时 + 词汇与练习 2 小时，共约 6 小时。</p>
+<hr />
+<h2 id="二知识点精讲">二、知识点精讲</h2>
+<h3 id="地球与太阳系-the-earth-and-the-solar-system">6.1 地球与太阳系
+The Earth and the Solar System</h3>
+<h4 id="地球-the-earth">6.1.1 地球 The Earth</h4>
+<p><strong>（1）地球的自转与昼夜 Rotation and day/night</strong></p>
+<p>地球绕自身的轴（<strong>axis</strong>）自转（<strong>rotate /
+rotation</strong>），周期约 <strong>24
+小时</strong>，这造成了昼夜交替（<strong>day and
+night</strong>）以及太阳在天空中的视运动（<strong>apparent motion of the
+Sun</strong>）——太阳东升西落其实是地球自转的结果。</p>
+<p><strong>（2）地球的公转与一年 Orbit around the Sun</strong></p>
+<p>地球绕太阳公转（<strong>orbit</strong>），周期约 <strong>365
+天</strong>（一年，<strong>one
+year</strong>）。地轴相对公转轨道面是倾斜的（<strong>tilted
+axis</strong>，约
+23.5°），这导致了四季（<strong>seasons</strong>）：夏季时所在半球朝向太阳，白昼更长、太阳更高。</p>
+<blockquote>
+<p>与中国课内差异提示：中国高中地理讲过四季成因，物理课没讲；IGCSE
+把它放在物理大纲里，考法是定性解释，不要求计算太阳高度角。</p>
+</blockquote>
+<p><strong>（3）月球 The Moon</strong></p>
+<p>月球（<strong>the Moon</strong>）绕地球公转，周期约 <strong>1
+个月（约 27–30 天）</strong>。我们看到的月相（<strong>phases of the
+Moon</strong>，如新月 <strong>new moon</strong>、满月 <strong>full
+moon</strong>）是因为月球被太阳照亮的一面朝向地球的比例随位置变化。</p>
+<p><strong>（4）平均轨道速度 Average orbital speed</strong></p>
+<p>对近似圆轨道，平均轨道速度：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><mi>T</mi></mfrac></mrow><annotation encoding="application/x-tex">v = \frac{2\pi r}{T}</annotation></semantics></math></p>
+<p>其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>r</mi><annotation encoding="application/x-tex">r</annotation></semantics></math>
+为轨道平均半径（<strong>average radius of
+orbit</strong>），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>T</mi><annotation encoding="application/x-tex">T</annotation></semantics></math>
+为轨道周期（<strong>orbital period</strong>）。</p>
+<blockquote>
+<p>衔接点：这就是你在必修二里用过的”线速度 = 周长 ÷ 周期”，只是 IGCSE
+不要求由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>G</mi><mi>M</mi><mi>m</mi></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><mrow><mi>m</mi><msup><mi>v</mi><mn>2</mn></msup></mrow><mi>r</mi></mfrac></mrow><annotation encoding="application/x-tex">\frac{GMm}{r^2} = \frac{mv^2}{r}</annotation></semantics></math>
+推导，直接给公式使用。</p>
+</blockquote>
+<p><strong>例题</strong>：地球轨道半径
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>r</mi><mo>=</mo><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m</mtext></mrow><annotation encoding="application/x-tex">r = 1.5 \times 10^{11}\ \text{m}</annotation></semantics></math>，周期
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>365</mn></mrow><annotation encoding="application/x-tex">T = 365</annotation></semantics></math>
+天
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>≈</mo><mn>3.15</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext></mrow><annotation encoding="application/x-tex">\approx 3.15 \times 10^7\ \text{s}</annotation></semantics></math>，则
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mfrac><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><mrow><mn>3.15</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow></mfrac><mo>≈</mo><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">v = \frac{2\pi \times 1.5 \times 10^{11}}{3.15 \times 10^7} \approx 3.0 \times 10^4\ \text{m/s}</annotation></semantics></math></p>
+<h4 id="太阳系-the-solar-system">6.1.2 太阳系 The Solar System</h4>
+<p><strong>（1）太阳系的组成 Components</strong></p>
+<p>太阳系包含：</p>
+<ul>
+<li>一颗恒星（<strong>star</strong>）——太阳（<strong>the
+Sun</strong>）；</li>
+<li>八大行星（<strong>planets</strong>），由近到远：水星
+<strong>Mercury</strong>、金星 <strong>Venus</strong>、地球
+<strong>Earth</strong>、火星 <strong>Mars</strong>、木星
+<strong>Jupiter</strong>、土星 <strong>Saturn</strong>、天王星
+<strong>Uranus</strong>、海王星
+<strong>Neptune</strong>（记忆口诀：<strong>M</strong>y
+<strong>V</strong>ery <strong>E</strong>asy <strong>M</strong>ethod
+<strong>J</strong>ust <strong>S</strong>peeds <strong>U</strong>p
+<strong>N</strong>aming）；</li>
+<li>矮行星（<strong>dwarf planets</strong>，如冥王星
+Pluto）与小行星（<strong>asteroids</strong>，多位于火星与木星之间的小行星带
+<strong>asteroid belt</strong>）；</li>
+<li>卫星（<strong>moons / satellites</strong>），绕行星运行；</li>
+<li>彗星（<strong>comets</strong>），沿扁长的椭圆轨道（<strong>elliptical
+orbit</strong>）绕太阳运行。</li>
+</ul>
+<p><strong>（2）内行星与外行星 Rocky vs. gaseous planets</strong></p>
+<ul>
+<li>内侧四颗是岩质行星（<strong>rocky
+planets</strong>）：体积小、密度大；</li>
+<li>外侧四颗是气态巨行星（<strong>gaseous planets / gas
+giants</strong>）：体积大、密度小。</li>
+</ul>
+<p>成因（吸积模型 <strong>accretion
+model</strong>）：太阳系由一团星际气体尘埃云——星云（<strong>nebula</strong>）在引力（<strong>gravitational
+attraction /
+gravity</strong>）作用下坍缩（<strong>collapse</strong>）形成。靠近年轻太阳处温度高，易挥发的气体被”吹”向外侧，只留下岩石与金属，故内行星为岩质；外侧温度低，气体和冰得以聚集，形成气态巨行星。</p>
+<p><strong>（3）引力与轨道 Gravity and orbits</strong></p>
+<ul>
+<li>行星表面的重力场强度（<strong>gravitational field
+strength</strong>，符号
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>，单位
+N/kg）取决于行星的质量（质量越大，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>
+越大）。</li>
+<li>太阳的引力场随距离增大而减弱（<strong>decreases with
+distance</strong>）。</li>
+<li>太阳集中了太阳系绝大部分质量（超过
+99%），因此其引力主导（<strong>dominates</strong>），行星都绕太阳转。</li>
+<li>距太阳越远的行星：轨道周期越长，轨道速度越小。</li>
+</ul>
+<blockquote>
+<p>与中国课内差异提示：IGCSE 中
+<strong>weight（重量）</strong>定义为”重力作用在物体上的力”，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>W</mi><mo>=</mo><mi>m</mi><mi>g</mi></mrow><annotation encoding="application/x-tex">W = mg</annotation></semantics></math>，单位牛顿（N）——这与中文日常语境把”重量”当质量用不同，也与中国教材的”重力”一词对应。答题时
+weight 一律按”力”处理。</p>
+</blockquote>
+<p><strong>（4）【拓展】椭圆轨道与能量 Elliptical orbits and
+energy</strong></p>
+<p>行星与彗星的轨道是椭圆（<strong>ellipse</strong>），太阳不在椭圆中心（<strong>not
+at the
+centre</strong>），而在一个焦点上。彗星靠近太阳时速度变快、远离时变慢——这是引力势能（<strong>gravitational
+potential energy</strong>）与动能（<strong>kinetic
+energy</strong>）相互转化的结果：靠近太阳时势能减小、动能增大。</p>
+<p><strong>（5）光的传播时间 Light travel time</strong></p>
+<p>光从太阳到地球约需 <strong>500 s</strong>（约 8 分钟）。计算用：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mfrac><mi>d</mi><mi>v</mi></mfrac><mo>=</mo><mfrac><mrow><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow></mfrac><mo>=</mo><mn>500</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext></mrow><annotation encoding="application/x-tex">t = \frac{d}{v} = \frac{1.5 \times 10^{11}}{3.0 \times 10^8} = 500\ \text{s}</annotation></semantics></math></p>
+<p>这说明我们看到的天体都是它们”过去的样子”。</p>
+<hr />
+<h3 id="恒星与宇宙-stars-and-the-universe">6.2 恒星与宇宙 Stars and the
+Universe</h3>
+<h4 id="作为恒星的太阳-the-sun-as-a-star">6.2.1 作为恒星的太阳 The Sun
+as a star</h4>
+<ul>
+<li>太阳是一颗中等大小的恒星（<strong>medium-sized
+star</strong>）。</li>
+<li>主要成分是氢（<strong>hydrogen</strong>）和氦（<strong>helium</strong>）。</li>
+<li>太阳辐射的能量大部分位于红外（<strong>infrared</strong>）、可见光（<strong>visible
+light</strong>）和紫外（<strong>ultraviolet</strong>）波段。</li>
+<li>【拓展】恒星的能源是核聚变（<strong>nuclear
+fusion</strong>）：氢核聚变为氦核，释放巨大能量。</li>
+</ul>
+<blockquote>
+<p>注意：是聚变 fusion，不是裂变
+fission（核电站用的才是裂变）。这是高频混淆点。</p>
+</blockquote>
+<h4 id="恒星-stars">6.2.2 恒星 Stars</h4>
+<p><strong>（1）星系与光年 Galaxies and the light-year</strong></p>
+<ul>
+<li>星系（<strong>galaxy</strong>）由数以千亿计的恒星组成；太阳是银河系（<strong>the
+Milky Way</strong>）中的一颗恒星。</li>
+<li>其他恒星离我们的距离远大于太阳到地球的距离。</li>
+<li>光年（<strong>light-year</strong>）：光在真空中一年走过的距离，
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">light-year</mtext><mo>=</mo><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m</mtext></mrow><annotation encoding="application/x-tex">1\ \text{light-year} = 9.5 \times 10^{15}\ \text{m}</annotation></semantics></math>
+注意光年是距离单位，不是时间单位。</li>
+</ul>
+<p><strong>（2）恒星的稳定 Stable stars</strong></p>
+<p>【拓展】稳定期（主序期）的恒星之所以稳定，是因为向内的引力（<strong>inward
+gravitational
+force</strong>）与核心高温产生的向外的辐射/压力（<strong>outward force
+due to the high temperature in the core</strong>）相平衡。</p>
+<p><strong>（3）恒星的生命周期 Life cycle of a star</strong>【拓展】</p>
+<p>统一的开端：星云（<strong>nebula</strong>，星际气体尘埃云）在引力作用下坍缩
+→ 原恒星（<strong>protostar</strong>），温度升高，点燃核聚变 →
+稳定恒星（<strong>stable star / main sequence
+star</strong>）。氢燃料耗尽后，按质量分岔：</p>
+<ul>
+<li><p>类太阳质量的恒星（low-mass star）： 膨胀为红巨星（<strong>red
+giant</strong>）→ 抛出外层形成行星状星云（<strong>planetary
+nebula</strong>）→ 核心留下白矮星（<strong>white
+dwarf</strong>），逐渐冷却。</p></li>
+<li><p>大质量恒星（<strong>massive star</strong>，远大于太阳质量）：
+膨胀为红超巨星（<strong>red supergiant</strong>）→
+发生超新星爆发（<strong>supernova</strong>）→
+核心坍缩为中子星（<strong>neutron
+star</strong>）；若质量足够大，则形成黑洞（<strong>black
+hole</strong>）。</p></li>
+</ul>
+<p>超新星爆发抛出的物质形成新的星云，其中含有聚变产生的较重元素（<strong>heavier
+elements</strong>）——新一代恒星和行星可由此形成（我们身体里的重元素正来自前代恒星）。</p>
+<blockquote>
+<p>记忆主线：nebula → protostar → stable star → ①red giant → planetary
+nebula → white dwarf；②red supergiant → supernova → neutron star / black
+hole。</p>
+</blockquote>
+<h4 id="宇宙-the-universe">6.2.3 宇宙 The Universe</h4>
+<p><strong>（1）银河系与宇宙的尺度</strong></p>
+<ul>
+<li>银河系只是宇宙（<strong>the
+Universe</strong>）中数以千亿计的星系之一。</li>
+<li>银河系直径约 <strong>100 000
+光年</strong>（<strong>light-years</strong>）。</li>
+</ul>
+<p><strong>（2）红移 Redshift</strong></p>
+<p>来自遥远星系的光，其谱线的波长比实验室中观测到的更长，即向光谱红端移动，称为红移（<strong>redshift</strong>——an
+increase in the observed wavelength of light from distant
+galaxies）。星系离我们越远，红移越大，说明它退行（<strong>recede</strong>）得越快。</p>
+<p>红移是宇宙正在膨胀（<strong>the Universe is
+expanding</strong>）的证据，支持大爆炸理论（<strong>Big Bang
+theory</strong>）：宇宙起源于一次极热、极致密状态的膨胀。</p>
+<blockquote>
+<p>与中国课内差异提示：中国高中物理只在选修中略提多普勒效应，红移—膨胀—大爆炸这条证据链是全新内容，但考法是定性叙述，背熟逻辑链即可。</p>
+</blockquote>
+<p><strong>（3）【拓展】微波背景辐射 CMBR</strong></p>
+<p>宇宙微波背景辐射（<strong>cosmic microwave background radiation,
+CMBR</strong>）：大爆炸后不久产生的电磁辐射，随宇宙膨胀其波长被拉长（红移），如今落在微波（<strong>microwave</strong>）波段被探测到。CMBR
+的存在是大爆炸理论的另一关键证据。</p>
+<p><strong>（4）【拓展】哈勃常数与宇宙年龄 Hubble constant and the age
+of the Universe</strong></p>
+<p>哈勃常数（<strong>Hubble constant</strong>
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>）定义为星系退行速度（<strong>speed
+at which a galaxy is moving away</strong>）与其距地球距离之比：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mfrac><mi>v</mi><mi>d</mi></mfrac></mrow><annotation encoding="application/x-tex">H_0 = \frac{v}{d}</annotation></semantics></math></p>
+<p>大纲采用值：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>2.2</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>18</mn></mrow></msup><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">s</mtext><mrow><mi>−</mi><mn>1</mn></mrow></msup></mrow><annotation encoding="application/x-tex">H_0 = 2.2 \times 10^{-18}\ \text{s}^{-1}</annotation></semantics></math>。</p>
+<p>变形
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>v</mi><msub><mi>H</mi><mn>0</mn></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">d = \dfrac{v}{H_0}</annotation></semantics></math>
+可由测得的退行速度估算星系距离；而</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><msub><mi>H</mi><mn>0</mn></msub></mfrac><mo>≈</mo><mn>4.5</mn><mo>×</mo><msup><mn>10</mn><mn>17</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext><mo>≈</mo><mn>1.4</mn><mo>×</mo><msup><mn>10</mn><mn>10</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">年</mtext></mrow><annotation encoding="application/x-tex">\frac{1}{H_0} \approx 4.5 \times 10^{17}\ \text{s} \approx 1.4 \times 10^{10}\ \text{年}</annotation></semantics></math></p>
+<p>给出宇宙年龄的估计值（约 140
+亿年）——这相当于假设所有星系从同一点出发匀速远离至今所需的时间。</p>
+<p><strong>本单元公式小结</strong></p>
+<table>
+<thead>
+<tr>
+<th>公式</th>
+<th>含义</th>
+<th>层级</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><mi>T</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">v = \dfrac{2\pi r}{T}</annotation></semantics></math></td>
+<td>平均轨道速度</td>
+<td>Core</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>d</mi><mi>v</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t = \dfrac{d}{v}</annotation></semantics></math></td>
+<td>光传播时间</td>
+<td>Core</td>
+</tr>
+<tr>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>v</mi><mi>d</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">H_0 = \dfrac{v}{d}</annotation></semantics></math></td>
+<td>哈勃常数</td>
+<td>Supplement</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="三核心词汇表">三、核心词汇表</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>英文</th>
+<th>词性</th>
+<th>中文</th>
+<th>单元内例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Solar System</td>
+<td>n.</td>
+<td>太阳系</td>
+<td>The Solar System contains one star, the Sun.</td>
+</tr>
+<tr>
+<td>axis</td>
+<td>n.</td>
+<td>轴；地轴</td>
+<td>The Earth rotates on its axis once in 24 hours.</td>
+</tr>
+<tr>
+<td>rotate / rotation</td>
+<td>v./n.</td>
+<td>自转；旋转</td>
+<td>The rotation of the Earth causes day and night.</td>
+</tr>
+<tr>
+<td>orbit</td>
+<td>n./v.</td>
+<td>轨道；环绕运行</td>
+<td>The Earth orbits the Sun once a year.</td>
+</tr>
+<tr>
+<td>orbital period</td>
+<td>n.</td>
+<td>轨道周期</td>
+<td>Neptune has the longest orbital period.</td>
+</tr>
+<tr>
+<td>orbital speed</td>
+<td>n.</td>
+<td>轨道速度</td>
+<td>The average orbital speed is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">v = 2\pi r/T</annotation></semantics></math>.</td>
+</tr>
+<tr>
+<td>tilted</td>
+<td>adj.</td>
+<td>倾斜的</td>
+<td>The Earth’s axis is tilted, causing the seasons.</td>
+</tr>
+<tr>
+<td>season</td>
+<td>n.</td>
+<td>季节</td>
+<td>Seasons result from the tilt of the Earth’s axis.</td>
+</tr>
+<tr>
+<td>the Moon</td>
+<td>n.</td>
+<td>月球</td>
+<td>The Moon orbits the Earth in about one month.</td>
+</tr>
+<tr>
+<td>phases of the Moon</td>
+<td>n.</td>
+<td>月相</td>
+<td>The phases of the Moon repeat every month.</td>
+</tr>
+<tr>
+<td>planet</td>
+<td>n.</td>
+<td>行星</td>
+<td>Eight planets orbit the Sun.</td>
+</tr>
+<tr>
+<td>dwarf planet</td>
+<td>n.</td>
+<td>矮行星</td>
+<td>Pluto is classified as a dwarf planet.</td>
+</tr>
+<tr>
+<td>asteroid</td>
+<td>n.</td>
+<td>小行星</td>
+<td>Most asteroids lie between Mars and Jupiter.</td>
+</tr>
+<tr>
+<td>comet</td>
+<td>n.</td>
+<td>彗星</td>
+<td>A comet moves in a highly elliptical orbit.</td>
+</tr>
+<tr>
+<td>moon / satellite</td>
+<td>n.</td>
+<td>卫星</td>
+<td>Jupiter has many moons.</td>
+</tr>
+<tr>
+<td>elliptical</td>
+<td>adj.</td>
+<td>椭圆的</td>
+<td>Planetary orbits are slightly elliptical.</td>
+</tr>
+<tr>
+<td>gravitational attraction</td>
+<td>n.</td>
+<td>引力</td>
+<td>Orbits are caused by gravitational attraction.</td>
+</tr>
+<tr>
+<td>gravitational field strength</td>
+<td>n.</td>
+<td>重力场强度</td>
+<td>The gravitational field strength depends on the planet’s mass.</td>
+</tr>
+<tr>
+<td>weight</td>
+<td>n.</td>
+<td>重量（指重力，是力）</td>
+<td>Weight is the gravitational force on an object.</td>
+</tr>
+<tr>
+<td>accretion</td>
+<td>n.</td>
+<td>吸积</td>
+<td>The accretion model explains how planets formed.</td>
+</tr>
+<tr>
+<td>nebula</td>
+<td>n.</td>
+<td>星云</td>
+<td>A star forms from a nebula of gas and dust.</td>
+</tr>
+<tr>
+<td>interstellar</td>
+<td>adj.</td>
+<td>星际的</td>
+<td>A nebula is an interstellar cloud of gas and dust.</td>
+</tr>
+<tr>
+<td>collapse</td>
+<td>v./n.</td>
+<td>坍缩</td>
+<td>The cloud collapses under its own gravity.</td>
+</tr>
+<tr>
+<td>rocky planet</td>
+<td>n.</td>
+<td>岩质行星</td>
+<td>The four inner planets are rocky planets.</td>
+</tr>
+<tr>
+<td>gas giant</td>
+<td>n.</td>
+<td>气态巨行星</td>
+<td>Jupiter is the largest gas giant.</td>
+</tr>
+<tr>
+<td>star</td>
+<td>n.</td>
+<td>恒星</td>
+<td>The Sun is a medium-sized star.</td>
+</tr>
+<tr>
+<td>hydrogen</td>
+<td>n.</td>
+<td>氢</td>
+<td>The Sun consists mostly of hydrogen.</td>
+</tr>
+<tr>
+<td>helium</td>
+<td>n.</td>
+<td>氦</td>
+<td>Hydrogen is fused into helium in the core.</td>
+</tr>
+<tr>
+<td>nuclear fusion</td>
+<td>n.</td>
+<td>核聚变</td>
+<td>Stars are powered by nuclear fusion.</td>
+</tr>
+<tr>
+<td>infrared</td>
+<td>n./adj.</td>
+<td>红外线（的）</td>
+<td>The Sun radiates mostly infrared, visible and ultraviolet
+light.</td>
+</tr>
+<tr>
+<td>ultraviolet</td>
+<td>n./adj.</td>
+<td>紫外线（的）</td>
+<td>Ultraviolet radiation can damage the skin.</td>
+</tr>
+<tr>
+<td>galaxy</td>
+<td>n.</td>
+<td>星系</td>
+<td>A galaxy contains many billions of stars.</td>
+</tr>
+<tr>
+<td>the Milky Way</td>
+<td>n.</td>
+<td>银河系</td>
+<td>The Sun is a star in the Milky Way.</td>
+</tr>
+<tr>
+<td>light-year</td>
+<td>n.</td>
+<td>光年</td>
+<td>One light-year is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup></mrow><annotation encoding="application/x-tex">9.5 \times 10^{15}</annotation></semantics></math>
+m.</td>
+</tr>
+<tr>
+<td>protostar</td>
+<td>n.</td>
+<td>原恒星</td>
+<td>A protostar forms when a nebula collapses.</td>
+</tr>
+<tr>
+<td>red giant</td>
+<td>n.</td>
+<td>红巨星</td>
+<td>The Sun will expand into a red giant.</td>
+</tr>
+<tr>
+<td>planetary nebula</td>
+<td>n.</td>
+<td>行星状星云</td>
+<td>A red giant ejects its outer layers as a planetary nebula.</td>
+</tr>
+<tr>
+<td>white dwarf</td>
+<td>n.</td>
+<td>白矮星</td>
+<td>The core left behind is a white dwarf.</td>
+</tr>
+<tr>
+<td>red supergiant</td>
+<td>n.</td>
+<td>红超巨星</td>
+<td>A massive star becomes a red supergiant.</td>
+</tr>
+<tr>
+<td>supernova</td>
+<td>n.</td>
+<td>超新星</td>
+<td>A supernova scatters heavier elements into space.</td>
+</tr>
+<tr>
+<td>neutron star</td>
+<td>n.</td>
+<td>中子星</td>
+<td>The core may collapse into a neutron star.</td>
+</tr>
+<tr>
+<td>black hole</td>
+<td>n.</td>
+<td>黑洞</td>
+<td>The most massive cores form black holes.</td>
+</tr>
+<tr>
+<td>redshift</td>
+<td>n.</td>
+<td>红移</td>
+<td>Redshift is an increase in the observed wavelength.</td>
+</tr>
+<tr>
+<td>wavelength</td>
+<td>n.</td>
+<td>波长</td>
+<td>The wavelength of light from distant galaxies is increased.</td>
+</tr>
+<tr>
+<td>expanding</td>
+<td>adj.</td>
+<td>膨胀的</td>
+<td>Redshift shows that the Universe is expanding.</td>
+</tr>
+<tr>
+<td>Big Bang theory</td>
+<td>n.</td>
+<td>大爆炸理论</td>
+<td>The CMBR supports the Big Bang theory.</td>
+</tr>
+<tr>
+<td>cosmic microwave background radiation (CMBR)</td>
+<td>n.</td>
+<td>宇宙微波背景辐射</td>
+<td>The CMBR was produced shortly after the Big Bang.</td>
+</tr>
+<tr>
+<td>Hubble constant</td>
+<td>n.</td>
+<td>哈勃常数</td>
+<td><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msub><mi>H</mi><mn>0</mn></msub><annotation encoding="application/x-tex">H_0</annotation></semantics></math>
+is defined as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mi>/</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">v/d</annotation></semantics></math>.</td>
+</tr>
+<tr>
+<td>recede</td>
+<td>v.</td>
+<td>退行；远离</td>
+<td>Distant galaxies are receding from us.</td>
+</tr>
+</tbody>
+</table>
+<p>（共 49 个词条）</p>
+<hr />
+<h2 id="四单元练习">四、单元练习</h2>
+<h3 id="part-a-multiple-choice仿-paper-2每题选一项">Part A — Multiple
+Choice（仿 Paper 2，每题选一项）</h3>
+<p><strong>Q1.</strong> The Earth rotates on its axis. What does this
+cause? A. the seasons B. day and night C. the phases of the Moon D. the
+tides</p>
+<p><strong>Q2.</strong> Approximately how long does the Moon take to
+orbit the Earth? A. 24 hours B. one week C. one month D. one year</p>
+<p><strong>Q3.</strong> Which row lists the planets in order of
+increasing distance from the Sun? A. Mercury, Venus, Mars, Earth B.
+Venus, Mercury, Earth, Mars C. Mercury, Venus, Earth, Mars D. Mercury,
+Earth, Venus, Mars</p>
+<p><strong>Q4.</strong> Which statement about the four planets nearest
+the Sun is correct? A. They are rocky and have small mass compared with
+the gas giants. B. They are gaseous and have small mass compared with
+the gas giants. C. They are rocky and have large mass compared with the
+gas giants. D. They are gaseous and have large mass compared with the
+gas giants.</p>
+<p><strong>Q5.</strong> Why do the planets orbit the Sun? A. The Sun is
+the hottest object in the Solar System. B. The Sun contains most of the
+mass of the Solar System, so its gravitational attraction dominates. C.
+The planets are pushed by the solar wind. D. The planets are attracted
+by the Milky Way.</p>
+<p><strong>Q6.</strong> The Sun radiates most of its energy in which
+regions of the electromagnetic spectrum? A. radio waves, microwaves and
+infrared B. infrared, visible light and ultraviolet C. visible light,
+X-rays and gamma rays D. microwaves, visible light and X-rays</p>
+<p><strong>Q7.</strong> What is one light-year? A. the time taken for
+light to travel from the Sun to the Earth B. the distance travelled by
+light in one year C. the time taken for the Earth to orbit the Sun D.
+the distance from the Earth to the Sun</p>
+<p><strong>Q8.</strong> A comet moves in a highly elliptical orbit
+around the Sun. At which point is its speed greatest? A. at the point
+farthest from the Sun B. at the point nearest to the Sun C. its speed is
+constant everywhere D. at the point where it crosses the Earth’s
+orbit</p>
+<p><strong>Q9.</strong> Light from a distant galaxy is observed.
+Compared with light from the same source in a laboratory, the wavelength
+is found to be longer. What does this show? A. The galaxy is moving
+towards the Earth. B. The galaxy is moving away from the Earth. C. The
+galaxy is not moving. D. The galaxy is becoming hotter.</p>
+<h3 id="part-b-structured-questions仿-paper-4">Part B — Structured
+Questions（仿 Paper 4）</h3>
+<p><strong>Q10.</strong> The Earth orbits the Sun in a path that is
+approximately circular, with an average radius of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><annotation encoding="application/x-tex">1.5 \times 10^{11}</annotation></semantics></math>
+m. (a) Write down the equation for the average orbital speed of a
+planet. [1] (b) Calculate the average orbital speed of the Earth. Take
+one year =
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.2</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">3.2 \times 10^7</annotation></semantics></math>
+s. [3] (c) Light travels at
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow><annotation encoding="application/x-tex">3.0 \times 10^8</annotation></semantics></math>
+m/s. Calculate the time taken for light to travel from the Sun to the
+Earth. [2]</p>
+<p><strong>Q11.</strong> Describe the accretion model for the formation
+of the Solar System, and use it to explain why the inner planets are
+rocky while the outer planets are gaseous. [4]</p>
+<p><strong>Q12.</strong> (a) State what is meant by a <em>stable
+star</em>, in terms of the forces acting within it. [2] (b) Describe the
+life cycle of a star that has a mass much larger than the mass of the
+Sun, starting from the stable star stage. [4]</p>
+<p><strong>Q13.</strong> (a) State what is meant by <em>redshift</em>.
+[2] (b) Explain how redshift of light from distant galaxies provides
+evidence for the Big Bang theory. [3] (c) State one other piece of
+evidence that supports the Big Bang theory. [1]</p>
+<p><strong>Q14.</strong> Light from a distant galaxy shows that the
+galaxy is moving away from the Earth at a speed of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.0</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow><annotation encoding="application/x-tex">2.0 \times 10^7</annotation></semantics></math>
+m/s. The Hubble constant
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mn>2.2</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>18</mn></mrow></msup></mrow><annotation encoding="application/x-tex">H_0 = 2.2 \times 10^{-18}</annotation></semantics></math>
+s<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><msup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow></msup><annotation encoding="application/x-tex">^{-1}</annotation></semantics></math>.
+(a) Write down the equation that defines the Hubble constant. [1] (b)
+Calculate the distance of the galaxy from the Earth. [3] (c) Explain how
+the quantity
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mn>1</mn><msub><mi>H</mi><mn>0</mn></msub></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{H_0}</annotation></semantics></math>
+is related to the age of the Universe. [2]</p>
+<hr />
+<h2 id="五练习答案与解析">五、练习答案与解析</h2>
+<p><strong>Q1. B</strong> ——
+自转（rotation）造成昼夜；四季由地轴倾斜+公转造成（A
+错），月相由月球绕地球位置变化造成（C 错）。</p>
+<p><strong>Q2. C</strong> —— 月球公转周期约一个月。注意区分：地球自转 24
+h、地球公转 1 年、月球公转约 1 个月。</p>
+<p><strong>Q3. C</strong> —— 由近到远前四颗：Mercury, Venus, Earth,
+Mars。用口诀 “My Very Easy Method Just Speeds Up Naming”
+记全部八颗。</p>
+<p><strong>Q4. A</strong> ——
+内侧四颗是岩质行星（rocky），与气态巨行星相比质量小。“rocky +
+小质量”必须同时正确。</p>
+<p><strong>Q5. B</strong> —— 太阳占太阳系总质量 99%
+以上，引力主导，故行星绕其运行。这是大纲明确要求的表述。</p>
+<p><strong>Q6. B</strong> —— 太阳辐射主要在
+infrared、visible、ultraviolet 三个波段，原句直接出自大纲。</p>
+<p><strong>Q7. B</strong> ——
+光年是距离单位（distance），定义为光一年走的路程，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup></mrow><annotation encoding="application/x-tex">9.5 \times 10^{15}</annotation></semantics></math>
+m。最常见陷阱是把它当时间单位（A、C 均为时间）。</p>
+<p><strong>Q8. B</strong> ——
+彗星离太阳最近时引力势能最小、动能最大，速度最快。能量转化角度作答即可。</p>
+<p><strong>Q9. B</strong> —— 波长变长 =
+红移（redshift），说明光源（星系）在远离地球。</p>
+<p><strong>Q10.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mi>π</mi><mi>r</mi></mrow><mi>T</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">v = \dfrac{2\pi r}{T}</annotation></semantics></math>。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2</mn><mi>π</mi><mo>×</mo><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><mrow><mn>3.2</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow></mfrac></mstyle><mo>≈</mo><mn>2.9</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m/s</mtext></mrow><annotation encoding="application/x-tex">v = \dfrac{2\pi \times 1.5 \times 10^{11}}{3.2 \times 10^7} \approx 2.9 \times 10^4\ \text{m/s}</annotation></semantics></math>。解析：代入数据
+1 分、计算 1 分、结果带单位 1 分；保留 2 位有效数字即可。 (c)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>d</mi><mi>v</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>1.5</mn><mo>×</mo><msup><mn>10</mn><mn>11</mn></msup></mrow><mrow><mn>3.0</mn><mo>×</mo><msup><mn>10</mn><mn>8</mn></msup></mrow></mfrac></mstyle><mo>=</mo><mn>500</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">s</mtext></mrow><annotation encoding="application/x-tex">t = \dfrac{d}{v} = \dfrac{1.5 \times 10^{11}}{3.0 \times 10^8} = 500\ \text{s}</annotation></semantics></math>（约
+8.3 分钟）。</p>
+<p><strong>Q11.</strong> 参考要点（每点 1
+分）：①太阳系由星云（nebula，星际气体尘埃云）形成；②星云在自身引力作用下坍缩（collapse），中心形成太阳，周围物质通过吸积（accretion）形成行星；③靠近太阳处温度高，易挥发的气体无法凝聚/被驱散，只留下岩石和金属，故内行星为岩质；④远离太阳处温度低，气体和冰能聚集，故外行星为气态巨行星。解析：这是叙述题，按”星云→坍缩→温度差异→两类行星”四步写全即可。</p>
+<p><strong>Q12.</strong> (a) 稳定恒星中，向内的引力（inward
+gravitational force）与核心高温产生的向外的力/压力（outward force due to
+high core temperature）相平衡。两个力各 1 分。 (b)
+大质量恒星：稳定期氢耗尽后膨胀为红超巨星（red supergiant）→
+发生超新星爆发（supernova）→ 核心坍缩为中子星（neutron
+star），若质量足够大则形成黑洞（black
+hole）；超新星抛出的物质形成含重元素的星云，可孕育新恒星。解析：按顺序写出
+4 个阶段名称即可得分，顺序错误会扣分。</p>
+<p><strong>Q13.</strong> (a)
+红移指来自遥远星系的光的观测波长变长（增大），谱线向光谱红端移动。“波长增大”是给分关键词。
+(b)
+①几乎所有遥远星系的光都发生红移，说明星系都在远离我们（receding）；②越远的星系红移越大，退行速度越大；③这表明宇宙在膨胀（expanding），倒推回去，宇宙过去曾集中于一点并由一次”大爆炸”开始膨胀。
+(c)
+宇宙微波背景辐射（CMBR）——大爆炸后不久产生的辐射经宇宙膨胀红移到微波波段，今天仍能探测到。</p>
+<p><strong>Q14.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>v</mi><mi>d</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">H_0 = \dfrac{v}{d}</annotation></semantics></math>。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>d</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>v</mi><msub><mi>H</mi><mn>0</mn></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2.0</mn><mo>×</mo><msup><mn>10</mn><mn>7</mn></msup></mrow><mrow><mn>2.2</mn><mo>×</mo><msup><mn>10</mn><mrow><mi>−</mi><mn>18</mn></mrow></msup></mrow></mfrac></mstyle><mo>≈</mo><mn>9.1</mn><mo>×</mo><msup><mn>10</mn><mn>24</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">m</mtext></mrow><annotation encoding="application/x-tex">d = \dfrac{v}{H_0} = \dfrac{2.0 \times 10^7}{2.2 \times 10^{-18}} \approx 9.1 \times 10^{24}\ \text{m}</annotation></semantics></math>。解析：公式变形
+1 分、代入 1 分、结果带单位 1 分。 (c) 若假设星系自大爆炸以来以恒定速度
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>v</mi><annotation encoding="application/x-tex">v</annotation></semantics></math>
+远离，走过距离
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>d</mi><annotation encoding="application/x-tex">d</annotation></semantics></math>
+所需时间
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>d</mi><mi>v</mi></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1</mn><msub><mi>H</mi><mn>0</mn></msub></mfrac></mstyle></mrow><annotation encoding="application/x-tex">t = \dfrac{d}{v} = \dfrac{1}{H_0}</annotation></semantics></math>，因此
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mstyle displaystyle="true"><mfrac><mn>1</mn><msub><mi>H</mi><mn>0</mn></msub></mfrac></mstyle><annotation encoding="application/x-tex">\dfrac{1}{H_0}</annotation></semantics></math>
+给出宇宙年龄的估计值（约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4.5</mn><mo>×</mo><msup><mn>10</mn><mn>17</mn></msup></mrow><annotation encoding="application/x-tex">4.5 \times 10^{17}</annotation></semantics></math>
+s，约 140 亿年）。</p>
+<hr />
+<h2 id="六自学检查清单-self-check-list">六、自学检查清单 Self-check
+List</h2>
+<p>完成本单元后，请逐条自查（能做到打 √）：</p>
+<ol type="1">
+<li>我能解释地球自转造成昼夜、公转与地轴倾斜造成四季。 / I can explain
+how the Earth’s rotation causes day and night, and how its tilted axis
+causes the seasons.</li>
+<li>我能按顺序说出八大行星，并区分岩质行星与气态巨行星及其成因（吸积模型）。
+/ I can list the eight planets in order and explain the difference
+between rocky and gaseous planets using the accretion model.</li>
+<li>我能使用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">v = 2\pi r/T</annotation></semantics></math>
+计算平均轨道速度，并用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>d</mi><mi>/</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">t = d/v</annotation></semantics></math>
+计算光的传播时间。 / I can use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>v</mi><mo>=</mo><mn>2</mn><mi>π</mi><mi>r</mi><mi>/</mi><mi>T</mi></mrow><annotation encoding="application/x-tex">v = 2\pi r/T</annotation></semantics></math>
+to calculate average orbital speed and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>t</mi><mo>=</mo><mi>d</mi><mi>/</mi><mi>v</mi></mrow><annotation encoding="application/x-tex">t = d/v</annotation></semantics></math>
+for light travel time.</li>
+<li>我知道太阳是一颗主要由氢和氦组成的中等大小恒星，其能量来自核聚变，辐射主要在红外、可见与紫外波段。
+/ I know the Sun is a medium-sized star made mostly of hydrogen and
+helium, powered by nuclear fusion, radiating mainly in the infrared,
+visible and ultraviolet.</li>
+<li>我能完整叙述两条恒星生命周期路径（类太阳质量 → 白矮星；大质量 →
+中子星/黑洞）。 / I can describe both star life-cycle paths: Sun-like
+stars ending as white dwarfs, and massive stars ending as neutron stars
+or black holes.</li>
+<li>我能说出光年的定义（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup></mrow><annotation encoding="application/x-tex">9.5 \times 10^{15}</annotation></semantics></math>
+m）并知道银河系直径约 10 万光年。 / I can define the light-year
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>9.5</mn><mo>×</mo><msup><mn>10</mn><mn>15</mn></msup></mrow><annotation encoding="application/x-tex">9.5 \times 10^{15}</annotation></semantics></math>
+m) and state that the Milky Way is about 100 000 light-years
+across.</li>
+<li>我能解释红移和 CMBR 如何为大爆炸理论提供证据。 / I can explain how
+redshift and the CMBR provide evidence for the Big Bang theory.</li>
+<li>我能用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mi>v</mi><mi>/</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">H_0 = v/d</annotation></semantics></math>
+计算星系距离，并解释
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">1/H_0</annotation></semantics></math>
+为何代表宇宙年龄的估计值。 / I can use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>H</mi><mn>0</mn></msub><mo>=</mo><mi>v</mi><mi>/</mi><mi>d</mi></mrow><annotation encoding="application/x-tex">H_0 = v/d</annotation></semantics></math>
+to find the distance of a galaxy and explain why
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mi>/</mi><msub><mi>H</mi><mn>0</mn></msub></mrow><annotation encoding="application/x-tex">1/H_0</annotation></semantics></math>
+estimates the age of the Universe.</li>
+</ol>
+</body>
+</html>

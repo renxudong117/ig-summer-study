@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>P2__Thermal_physics</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">P2__Thermal_physics</h1>
+</header>
+<h1 id="unit-2-thermal-physics热学">Unit 2 Thermal Physics（热学）</h1>
+<blockquote>
+<p>Cambridge IGCSE Physics 0625 自学讲义 · 第 2/6 单元 对应大纲条目：2.1
+Kinetic particle model of matter ｜ 2.2 Thermal properties and
+temperature ｜ 2.3 Transfer of thermal energy</p>
+</blockquote>
+<hr />
+<h2 id="一单元导读">一、单元导读</h2>
+<p>本单元学习热学三大块：<strong>分子动理论（kinetic particle
+model）</strong>、<strong>热学性质与温度（thermal properties and
+temperature）</strong>、<strong>热能传递（transfer of thermal
+energy）</strong>。</p>
+<p>与中国课内的衔接：比热容、熔化沸腾、热传递三种方式你在初中物理学过，本单元相当于”初中内容的英文升级版”，但讲得更细（如蒸发的微观解释、辐射与表面颜色的关系）。分子动理论和气体压强、玻意耳定律在中国属于选择性必修三，高一没学过，是本单元真正的新内容——好消息是
+IGCSE
+只要求定性理解加简单计算（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>V</mi><mo>=</mo></mrow><annotation encoding="application/x-tex">pV=</annotation></semantics></math>
+常量），不涉及理想气体状态方程的完整形式。</p>
+<p>另一个新概念是<strong>热力学温标（Kelvin
+scale）</strong>和<strong>绝对零度（absolute zero,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>273</mn><msup><mspace width="0.167em"></mspace><mo>∘</mo></msup><mi mathvariant="normal">C</mi></mrow><annotation encoding="application/x-tex">-273\,^\circ\mathrm{C}</annotation></semantics></math>）</strong>。</p>
+<p>自学预计用时：6–8 小时（精讲 3 小时 + 词汇 1 小时 + 练习与订正 2–3
+小时）。</p>
+<hr />
+<h2 id="二知识点精讲">二、知识点精讲</h2>
+<h3 id="kinetic-particle-model-of-matter物质的分子动理论">2.1 Kinetic
+Particle Model of Matter（物质的分子动理论）</h3>
+<h4 id="states-of-matter物态">2.1.1 States of matter（物态）</h4>
+<p>物质有三种状态：<strong>固体（solid）</strong>、<strong>液体（liquid）</strong>、<strong>气体（gas）</strong>。</p>
+<p>你需要掌握各物态的宏观性质（properties）：</p>
+<table>
+<thead>
+<tr>
+<th>物态</th>
+<th>形状 shape</th>
+<th>体积 volume</th>
+<th>可压缩性 compressibility</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>solid</strong> 固体</td>
+<td>固定 fixed</td>
+<td>固定 fixed</td>
+<td>几乎不可压缩</td>
+</tr>
+<tr>
+<td><strong>liquid</strong> 液体</td>
+<td>随容器变化</td>
+<td>固定 fixed</td>
+<td>几乎不可压缩</td>
+</tr>
+<tr>
+<td><strong>gas</strong> 气体</td>
+<td>充满容器</td>
+<td>不固定</td>
+<td>容易压缩 compressible</td>
+</tr>
+</tbody>
+</table>
+<p>物态变化的英文术语必须记牢（考试常直接考词义）：</p>
+<ul>
+<li><strong>melting</strong>（熔化）：solid → liquid，发生在<strong>熔点
+melting point</strong></li>
+<li><strong>freezing / solidification</strong>（凝固）：liquid →
+solid</li>
+<li><strong>boiling</strong>（沸腾）：liquid → gas，发生在<strong>沸点
+boiling point</strong></li>
+<li><strong>condensation</strong>（液化/凝结）：gas → liquid</li>
+<li><strong>evaporation</strong>（蒸发）：液体表面在任何温度下都可发生的汽化</li>
+</ul>
+<blockquote>
+<p>⚠️ 中英差异提醒：中文初中把”汽化”分为蒸发和沸腾两种方式；IGCSE 中
+<strong>boiling</strong> 和 <strong>evaporation</strong>
+是两个并列概念，考试常要求对比二者区别（见 2.2.3）。另外中文”液化”在
+IGCSE 中对应 <strong>condensation</strong>，不要直译成
+liquefaction。</p>
+</blockquote>
+<h4 id="particle-model粒子模型">2.1.2 Particle model（粒子模型）</h4>
+<p>用<strong>粒子（particles）</strong>的排列（arrangement）、间距（separation）和运动（motion）解释三态：</p>
+<ul>
+<li><strong>固体</strong>：粒子排列规则紧密（regular, closely
+packed），只能在固定位置附近<strong>振动（vibrate）</strong>，粒子间作用力（<strong>forces
+between particles / intermolecular
+forces</strong>）很强。固体有固定形状正是因为强作用力把粒子锁定在晶格位置。</li>
+<li><strong>液体</strong>：粒子间距略大、排列不规则（irregular），粒子可以滑动（slide
+past each
+other），作用力较强但不足以固定位置——所以液体能流动但体积固定。</li>
+<li><strong>气体</strong>：粒子间距很大（far
+apart），做<strong>快速无规则运动（random
+motion）</strong>，粒子间作用力可忽略（negligible）。</li>
+</ul>
+<p><strong>温度的微观本质</strong>：温度升高意味着粒子平均动能（<strong>average
+kinetic energy</strong>）增大。IGCSE 的标准表述是：<em>The temperature
+of a gas is a measure of the average kinetic energy of its
+particles.</em>（气体温度是粒子平均动能的量度。）</p>
+<p><strong>布朗运动（Brownian
+motion）</strong>：显微镜下观察到烟雾微粒（smoke
+particles）在空气中做无规则运动。解释（Extended
+要求）：肉眼可见的微粒（microscopic
+particles）受到大量肉眼不可见的、运动很快的轻小气体分子（fast-moving air
+molecules）的不均衡碰撞（unequal
+bombardment），所以路径无规则。这是分子永不停息做无规则运动的证据（evidence
+for the kinetic particle model）。</p>
+<p><strong>气体压强的微观解释（gas
+pressure）</strong>：气体分子不断撞击容器壁（collide with the container
+walls），每次碰撞对壁施加力；压强 = 单位面积上的力。标准表述：<em>Gas
+molecules collide with the walls, exerting a force; pressure = force per
+unit area.</em></p>
+<h4 id="gases-and-the-absolute-scale-of-temperature气体与绝对温标">2.1.3
+Gases and the absolute scale of temperature（气体与绝对温标）</h4>
+<p><strong>定性关系</strong>（Core 要求，固定质量 fixed mass
+的气体）：</p>
+<ol type="1">
+<li>体积不变时，温度升高 →
+压强增大（分子运动更快，撞壁更频繁、更猛烈）。</li>
+<li>温度不变时，体积减小 → 压强增大（单位面积撞壁次数更多）。</li>
+</ol>
+<p><strong>绝对零度（absolute
+zero）</strong>：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>−</mi><mn>273</mn><msup><mspace width="0.167em"></mspace><mo>∘</mo></msup><mi mathvariant="normal">C</mi></mrow><annotation encoding="application/x-tex">-273\,^\circ\mathrm{C}</annotation></semantics></math>，是理论上的最低温度，此时粒子动能最小。<strong>热力学温标（Kelvin
+scale）</strong>以绝对零度为零点，换算公式：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mspace width="0.167em"></mspace><mo stretchy="false" form="prefix">(</mo><mi mathvariant="normal">K</mi><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mi>θ</mi><mspace width="0.167em"></mspace><msup><mo stretchy="false" form="prefix">(</mo><mo>∘</mo></msup><mi mathvariant="normal">C</mi><mo stretchy="false" form="postfix">)</mo><mo>+</mo><mn>273</mn></mrow><annotation encoding="application/x-tex">T\,(\mathrm{K}) = \theta\,(^\circ\mathrm{C}) + 273</annotation></semantics></math></p>
+<p>例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>25</mn><msup><mspace width="0.167em"></mspace><mo>∘</mo></msup><mi mathvariant="normal">C</mi><mo>=</mo><mn>298</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">K</mi></mrow><annotation encoding="application/x-tex">25\,^\circ\mathrm{C} = 298\ \mathrm{K}</annotation></semantics></math>。注意开尔文（kelvin）不加”度”，写作
+K 而非 °K。</p>
+<p><strong>玻意耳定律（Boyle’s law，Extended
+要求）</strong>：固定质量的气体在<strong>恒温（constant
+temperature）</strong>下：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>p</mi><mi>V</mi><mo>=</mo><mtext mathvariant="normal">constant</mtext><mspace width="1.0em"></mspace><mo>⇒</mo><mspace width="1.0em"></mspace><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">pV = \text{constant} \quad\Longrightarrow\quad p_1 V_1 = p_2 V_2</annotation></semantics></math></p>
+<blockquote>
+<p>⚠️ 与中国课内差异：选择性必修三会学
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mi>p</mi><mi>V</mi></mrow><mi>T</mi></mfrac><mo>=</mo><mi>C</mi></mrow><annotation encoding="application/x-tex">\frac{pV}{T}=C</annotation></semantics></math>
+的完整气体方程；IGCSE 0625 只考恒温下的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">p_1V_1 = p_2V_2</annotation></semantics></math>，不要求把温度代入计算（温度只出现在定性讨论和
+K/°C 换算中）。</p>
+</blockquote>
+<p><strong>例题</strong>：一定质量气体，体积
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>200</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mn mathvariant="normal">3</mn></msup></mrow></mrow><annotation encoding="application/x-tex">200\ \mathrm{cm^3}</annotation></semantics></math>、压强
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1.0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">1.0\times10^5\ \mathrm{Pa}</annotation></semantics></math>，恒温压缩到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mn mathvariant="normal">3</mn></msup></mrow></mrow><annotation encoding="application/x-tex">80\ \mathrm{cm^3}</annotation></semantics></math>，求新压强。
+<math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub></mrow><msub><mi>V</mi><mn>2</mn></msub></mfrac><mo>=</mo><mfrac><mrow><mn>1.0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mo>×</mo><mn>200</mn></mrow><mn>80</mn></mfrac><mo>=</mo><mn>2.5</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">p_2 = \frac{p_1 V_1}{V_2} = \frac{1.0\times10^5 \times 200}{80} = 2.5\times10^5\ \mathrm{Pa}</annotation></semantics></math></p>
+<h3 id="thermal-properties-and-temperature热学性质与温度">2.2 Thermal
+Properties and Temperature（热学性质与温度）</h3>
+<h4 id="thermal-expansion热膨胀">2.2.1 Thermal expansion（热膨胀）</h4>
+<p>固、液、气受热都会<strong>膨胀（expand）</strong>，遇冷<strong>收缩（contract）</strong>。微观解释：温度升高
+→ 粒子振动/运动加剧 →
+平均间距增大（注意：是<strong>间距</strong>增大，<strong>粒子本身不变大</strong>——这是经典考点陷阱）。</p>
+<p>相同温升下膨胀程度：<strong>气体 ≫ 液体 &gt;
+固体</strong>（因为气体粒子间作用力可忽略）。</p>
+<p>应用与防范（applications and consequences）： -
+铁路轨道留<strong>伸缩缝（expansion
+gaps）</strong>、桥梁用滚动支座，防止热膨胀导致弯曲变形； -
+液体温度计（liquid-in-glass thermometer）利用液体受热膨胀； -
+双金属片（bimetallic strip）用于恒温器（不超纲，作为应用了解即可）。</p>
+<h4 id="specific-heat-capacity比热容">2.2.2 Specific heat
+capacity（比热容）</h4>
+<p><strong>内能（internal
+energy）</strong>：物体内所有粒子动能与势能的总和。温度升高 =
+粒子平均动能增大 = 内能增大。</p>
+<p><strong>比热容（specific heat capacity,
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>）</strong>的定义：单位质量物质温度升高
+1 °C（或 1 K）所需的能量。</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><mrow><mi>m</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow></mfrac><mspace width="2.0em"></mspace><mtext mathvariant="normal">即</mtext><mspace width="2.0em"></mspace><mi mathvariant="normal">Δ</mi><mi>E</mi><mo>=</mo><mi>m</mi><mi>c</mi><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">c = \frac{\Delta E}{m\,\Delta\theta} \qquad \text{即} \qquad \Delta E = m c \Delta\theta</annotation></semantics></math></p>
+<p>其中
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\Delta E</annotation></semantics></math>
+为吸收/放出的热能（J），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>
+为质量（kg），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">\Delta\theta</annotation></semantics></math>
+为温度变化（°C 或
+K，两者数值相同）。单位：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">J</mi><mi mathvariant="normal">/</mi><mo stretchy="false" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi><msup><mspace width="0.167em"></mspace><mo mathvariant="normal">∘</mo></msup><mi mathvariant="normal">C</mi><mo stretchy="false" form="postfix" mathvariant="normal">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{J/(kg\,^\circ C)}</annotation></semantics></math>
+或
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">J</mi><mi mathvariant="normal">/</mi><mo stretchy="false" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi><mspace width="0.167em"></mspace><mi mathvariant="normal">K</mi><mo stretchy="false" form="postfix" mathvariant="normal">)</mo></mrow><annotation encoding="application/x-tex">\mathrm{J/(kg\,K)}</annotation></semantics></math>。</p>
+<blockquote>
+<p>⚠️ 符号差异：中国课本写
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Q</mi><mo>=</mo><mi>c</mi><mi>m</mi><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">Q=cm\Delta t</annotation></semantics></math>；IGCSE
+用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\Delta E</annotation></semantics></math>
+表示能量、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">\Delta\theta</annotation></semantics></math>
+表示温度变化，本质相同。水的比热容约
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>4200</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">J</mi><mi mathvariant="normal">/</mi><mo stretchy="false" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi><msup><mspace width="0.167em"></mspace><mo mathvariant="normal">∘</mo></msup><mi mathvariant="normal">C</mi><mo stretchy="false" form="postfix" mathvariant="normal">)</mo></mrow></mrow><annotation encoding="application/x-tex">4200\ \mathrm{J/(kg\,^\circ C)}</annotation></semantics></math>，数值与国内一致。</p>
+</blockquote>
+<p><strong>实验（required practical
+思路）</strong>：用电加热器（electric
+heater）加热已知质量的水或金属块，用温度计测温升，由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi>P</mi><mi>t</mi></mrow><mrow><mi>m</mi><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">c = \dfrac{Pt}{m\Delta\theta}</annotation></semantics></math>
+计算（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>P</mi><annotation encoding="application/x-tex">P</annotation></semantics></math>
+为加热器功率）。误差来源：热量散失到环境（<strong>energy lost to the
+surroundings</strong>）使测得的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+偏大；改进：加隔热层（<strong>insulation / lagging</strong>）。</p>
+<h4 id="melting-boiling-and-evaporation熔化沸腾与蒸发">2.2.3 Melting,
+boiling and evaporation（熔化、沸腾与蒸发）</h4>
+<p><strong>关键事实</strong>：熔化和沸腾过程中<strong>温度不变（no
+change in
+temperature）</strong>，但仍需持续吸热——这部分能量用于克服粒子间作用力、改变粒子排列（增大势能），而不是增大动能。水在标准大气压下：melting
+point =
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>0</mn><msup><mspace width="0.167em"></mspace><mo>∘</mo></msup><mi mathvariant="normal">C</mi></mrow><annotation encoding="application/x-tex">0\,^\circ\mathrm{C}</annotation></semantics></math>，boiling
+point =
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>100</mn><msup><mspace width="0.167em"></mspace><mo>∘</mo></msup><mi mathvariant="normal">C</mi></mrow><annotation encoding="application/x-tex">100\,^\circ\mathrm{C}</annotation></semantics></math>。</p>
+<p>冷凝（condensation）和凝固（solidification）则放出能量。</p>
+<p><strong>蒸发（evaporation）的微观解释</strong>：液体表面能量最高（most
+energetic）的分子挣脱（escape）液面离开液体。由于离开的是高能分子，剩余分子的平均动能下降
+→ <strong>蒸发致冷（evaporation causes
+cooling）</strong>。这解释了出汗散热。</p>
+<p><strong>加快蒸发的三因素</strong>：温度升高（higher
+temperature）、表面积增大（larger surface area）、表面气流（draught /
+air flow across the surface）。</p>
+<p><strong>boiling vs evaporation 对比</strong>（高频简答题）：</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th></th>
+<th>Boiling 沸腾</th>
+<th>Evaporation 蒸发</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>发生位置</td>
+<td>液体内部和表面（throughout the liquid，有气泡 bubbles）</td>
+<td>仅液体表面（only at the surface）</td>
+</tr>
+<tr>
+<td>温度条件</td>
+<td>只在沸点发生</td>
+<td>任何温度都可发生</td>
+</tr>
+<tr>
+<td>速度</td>
+<td>快</td>
+<td>慢</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>📌 大纲口径说明：现行 0625 大纲已不要求”比潜热（specific latent
+heat）“的计算公式，只需定性理解物态变化中能量的吸收/放出。若你用旧版教材看到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>m</mi><mi>L</mi></mrow><annotation encoding="application/x-tex">E = mL</annotation></semantics></math>，了解即可，不必投入大量练习。</p>
+</blockquote>
+<h3 id="transfer-of-thermal-energy热能的传递">2.3 Transfer of Thermal
+Energy（热能的传递）</h3>
+<p>热能总是自发地从高温物体传向低温物体。三种方式：<strong>传导（conduction）</strong>、<strong>对流（convection）</strong>、<strong>辐射（radiation）</strong>。</p>
+<h4 id="conduction传导">2.3.1 Conduction（传导）</h4>
+<p>发生在固体中（也可在液体中但很弱）。两种微观机制（Extended
+要求区分）： 1. <strong>晶格振动传递（atomic/molecular lattice
+vibrations）</strong>：高温端粒子振动剧烈，通过粒子间作用力把振动传给相邻粒子——所有固体都有此机制，但传递慢；
+2. <strong>自由电子传递（free / delocalised electron
+movement）</strong>：金属中自由电子获得动能后快速移动，把能量带到低温端——这就是<strong>金属是良导体（good
+thermal conductors）</strong>的原因。</p>
+<p>非金属固体（玻璃、木头、塑料）缺乏自由电子，是<strong>不良导体/绝热体（poor
+conductors /
+insulators）</strong>。几乎所有液体和气体都是热的不良导体（被困空气
+<strong>trapped air</strong> 是优良绝热材料的核心，如羽绒、泡沫）。</p>
+<p>实验：不同金属棒一端加热，用蜡粘住的图钉脱落先后比较导热性（compare
+thermal conductivities）。</p>
+<h4 id="convection对流">2.3.2 Convection（对流）</h4>
+<p>只发生在<strong>流体（fluids，即液体和气体）</strong>中，固体不能对流。机制（标准答题模板，务必会用英文写）：</p>
+<p><em>The fluid near the heat source is heated, expands, becomes less
+dense and rises; cooler, denser fluid sinks to take its place, forming a
+convection current.</em>
+（热源附近流体受热膨胀、密度变小而上升；较冷、密度较大的流体下沉补充，形成<strong>对流环流
+convection current</strong>。）</p>
+<blockquote>
+<p>⚠️ 答题禁忌：不能写 “heat
+rises”（热上升）——上升的是<strong>变热的流体</strong>，不是热本身。这是
+IGCSE 阅卷的著名扣分点。</p>
+</blockquote>
+<p>应用：暖气片（radiator，名字虽叫 radiator
+但主要靠对流加热房间）、海陆风、冰箱冷冻室在上部。</p>
+<h4 id="radiation辐射">2.3.3 Radiation（辐射）</h4>
+<p>热辐射是<strong>红外辐射（infrared
+radiation）</strong>，属于电磁波（electromagnetic
+wave），<strong>不需要介质（does not require a
+medium）</strong>——太阳的能量正是通过辐射穿过真空（vacuum）到达地球。</p>
+<p>表面性质对辐射的影响（高频考点）：</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>表面</th>
+<th>吸收 absorb</th>
+<th>发射 emit</th>
+<th>反射 reflect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>dull black</strong>（粗糙黑色）</td>
+<td>好 good absorber</td>
+<td>好 good emitter</td>
+<td>差</td>
+</tr>
+<tr>
+<td><strong>shiny silver/white</strong>（光亮银白）</td>
+<td>差 poor absorber</td>
+<td>差 poor emitter</td>
+<td>好 good reflector</td>
+</tr>
+</tbody>
+</table>
+<p>影响辐射功率的因素（Extended）：表面温度（temperature）越高、表面积（surface
+area）越大，辐射越强。物体温度恒定时，吸收辐射的功率 =
+发射辐射的功率；若发射 &gt;
+吸收，物体降温。地球平均温度与吸收/发射辐射的平衡有关（大纲明确提到这一点）。</p>
+<h4 id="consequences-of-thermal-energy-transfer热传递的综合应用">2.3.4
+Consequences of thermal energy transfer（热传递的综合应用）</h4>
+<p>会用三种方式综合解释日常现象与装置： - <strong>保温瓶（vacuum
+flask）</strong>：真空夹层阻断传导和对流（真空中无粒子），镀银内壁（silvered
+surfaces）减少辐射，瓶塞减少对流和蒸发； - 汽车散热器涂黑（good
+emitter）；夏季白色衣服（poor absorber）； - 房屋保温：双层玻璃（double
+glazing，夹层空气阻断传导）、阁楼隔热层（loft insulation）。</p>
+<p>答题策略：这类题按”逐条结构 + 指明方式”作答，例如 “The vacuum
+prevents conduction and convection because both need particles.”</p>
+<hr />
+<h2 id="三核心词汇表">三、核心词汇表</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>英文</th>
+<th>词性</th>
+<th>中文</th>
+<th>单元内例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>solid</td>
+<td>n.</td>
+<td>固体</td>
+<td>A solid has a fixed shape and volume.</td>
+</tr>
+<tr>
+<td>liquid</td>
+<td>n.</td>
+<td>液体</td>
+<td>A liquid takes the shape of its container.</td>
+</tr>
+<tr>
+<td>gas</td>
+<td>n.</td>
+<td>气体</td>
+<td>A gas can be compressed easily.</td>
+</tr>
+<tr>
+<td>particle</td>
+<td>n.</td>
+<td>粒子</td>
+<td>Particles in a solid vibrate about fixed positions.</td>
+</tr>
+<tr>
+<td>molecule</td>
+<td>n.</td>
+<td>分子</td>
+<td>Air molecules move randomly at high speeds.</td>
+</tr>
+<tr>
+<td>state of matter</td>
+<td>n.</td>
+<td>物态</td>
+<td>Melting is a change of state of matter.</td>
+</tr>
+<tr>
+<td>melting</td>
+<td>n.</td>
+<td>熔化</td>
+<td>Melting occurs at the melting point.</td>
+</tr>
+<tr>
+<td>boiling</td>
+<td>n.</td>
+<td>沸腾</td>
+<td>Boiling happens throughout the liquid.</td>
+</tr>
+<tr>
+<td>evaporation</td>
+<td>n.</td>
+<td>蒸发</td>
+<td>Evaporation occurs only at the surface.</td>
+</tr>
+<tr>
+<td>condensation</td>
+<td>n.</td>
+<td>液化，凝结</td>
+<td>Condensation releases thermal energy.</td>
+</tr>
+<tr>
+<td>solidification</td>
+<td>n.</td>
+<td>凝固</td>
+<td>Solidification is the reverse of melting.</td>
+</tr>
+<tr>
+<td>melting point</td>
+<td>n.</td>
+<td>熔点</td>
+<td>The melting point of ice is 0 °C.</td>
+</tr>
+<tr>
+<td>boiling point</td>
+<td>n.</td>
+<td>沸点</td>
+<td>Water boils at 100 °C at standard pressure.</td>
+</tr>
+<tr>
+<td>kinetic energy</td>
+<td>n.</td>
+<td>动能</td>
+<td>Temperature measures the average kinetic energy of particles.</td>
+</tr>
+<tr>
+<td>internal energy</td>
+<td>n.</td>
+<td>内能</td>
+<td>Heating a body increases its internal energy.</td>
+</tr>
+<tr>
+<td>Brownian motion</td>
+<td>n.</td>
+<td>布朗运动</td>
+<td>Brownian motion is evidence for the particle model.</td>
+</tr>
+<tr>
+<td>random motion</td>
+<td>n.</td>
+<td>无规则运动</td>
+<td>Gas particles are in constant random motion.</td>
+</tr>
+<tr>
+<td>vibrate</td>
+<td>v.</td>
+<td>振动</td>
+<td>Particles in a solid vibrate faster when heated.</td>
+</tr>
+<tr>
+<td>collide</td>
+<td>v.</td>
+<td>碰撞</td>
+<td>Gas molecules collide with the container walls.</td>
+</tr>
+<tr>
+<td>pressure</td>
+<td>n.</td>
+<td>压强</td>
+<td>Gas pressure is caused by molecular collisions.</td>
+</tr>
+<tr>
+<td>absolute zero</td>
+<td>n.</td>
+<td>绝对零度</td>
+<td>Absolute zero is −273 °C.</td>
+</tr>
+<tr>
+<td>Kelvin scale</td>
+<td>n.</td>
+<td>热力学温标</td>
+<td>On the Kelvin scale, 0 °C equals 273 K.</td>
+</tr>
+<tr>
+<td>Boyle’s law</td>
+<td>n.</td>
+<td>玻意耳定律</td>
+<td>Boyle’s law applies at constant temperature.</td>
+</tr>
+<tr>
+<td>constant</td>
+<td>adj./n.</td>
+<td>恒定的；常量</td>
+<td>pV is constant for a fixed mass of gas.</td>
+</tr>
+<tr>
+<td>thermal expansion</td>
+<td>n.</td>
+<td>热膨胀</td>
+<td>Thermal expansion is greatest in gases.</td>
+</tr>
+<tr>
+<td>expand</td>
+<td>v.</td>
+<td>膨胀</td>
+<td>Most substances expand when heated.</td>
+</tr>
+<tr>
+<td>contract</td>
+<td>v.</td>
+<td>收缩</td>
+<td>A metal rod contracts as it cools.</td>
+</tr>
+<tr>
+<td>specific heat capacity</td>
+<td>n.</td>
+<td>比热容</td>
+<td>Water has a high specific heat capacity.</td>
+</tr>
+<tr>
+<td>thermometer</td>
+<td>n.</td>
+<td>温度计</td>
+<td>A liquid-in-glass thermometer uses expansion.</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>n.</td>
+<td>温度</td>
+<td>The temperature stays constant during melting.</td>
+</tr>
+<tr>
+<td>thermal energy</td>
+<td>n.</td>
+<td>热能</td>
+<td>Thermal energy flows from hot to cold.</td>
+</tr>
+<tr>
+<td>conduction</td>
+<td>n.</td>
+<td>传导</td>
+<td>Conduction is the main transfer in solids.</td>
+</tr>
+<tr>
+<td>convection</td>
+<td>n.</td>
+<td>对流</td>
+<td>Convection occurs only in fluids.</td>
+</tr>
+<tr>
+<td>convection current</td>
+<td>n.</td>
+<td>对流环流</td>
+<td>A convection current forms above the heater.</td>
+</tr>
+<tr>
+<td>radiation</td>
+<td>n.</td>
+<td>辐射</td>
+<td>Radiation can travel through a vacuum.</td>
+</tr>
+<tr>
+<td>infrared</td>
+<td>adj./n.</td>
+<td>红外（线）</td>
+<td>Thermal radiation is infrared radiation.</td>
+</tr>
+<tr>
+<td>conductor</td>
+<td>n.</td>
+<td>导体</td>
+<td>Copper is a good thermal conductor.</td>
+</tr>
+<tr>
+<td>insulator</td>
+<td>n.</td>
+<td>绝热体，绝缘体</td>
+<td>Trapped air is an excellent insulator.</td>
+</tr>
+<tr>
+<td>free electron</td>
+<td>n.</td>
+<td>自由电子</td>
+<td>Free electrons make metals good conductors.</td>
+</tr>
+<tr>
+<td>density</td>
+<td>n.</td>
+<td>密度</td>
+<td>Hot air rises because its density decreases.</td>
+</tr>
+<tr>
+<td>dense</td>
+<td>adj.</td>
+<td>密度大的</td>
+<td>Cooler, denser water sinks.</td>
+</tr>
+<tr>
+<td>fluid</td>
+<td>n.</td>
+<td>流体</td>
+<td>Convection takes place in fluids.</td>
+</tr>
+<tr>
+<td>medium</td>
+<td>n.</td>
+<td>介质</td>
+<td>Radiation does not require a medium.</td>
+</tr>
+<tr>
+<td>vacuum</td>
+<td>n.</td>
+<td>真空</td>
+<td>A vacuum prevents conduction and convection.</td>
+</tr>
+<tr>
+<td>emit</td>
+<td>v.</td>
+<td>发射，发出</td>
+<td>A dull black surface emits radiation well.</td>
+</tr>
+<tr>
+<td>absorb</td>
+<td>v.</td>
+<td>吸收</td>
+<td>Shiny surfaces absorb little radiation.</td>
+</tr>
+<tr>
+<td>reflect</td>
+<td>v.</td>
+<td>反射</td>
+<td>Silver surfaces reflect infrared radiation.</td>
+</tr>
+<tr>
+<td>surface area</td>
+<td>n.</td>
+<td>表面积</td>
+<td>A larger surface area speeds up evaporation.</td>
+</tr>
+<tr>
+<td>draught</td>
+<td>n.</td>
+<td>（穿堂）气流</td>
+<td>A draught increases the rate of evaporation.</td>
+</tr>
+<tr>
+<td>insulation</td>
+<td>n.</td>
+<td>隔热（材料）</td>
+<td>Loft insulation reduces energy loss.</td>
+</tr>
+</tbody>
+</table>
+<p>（共 50 个词汇）</p>
+<hr />
+<h2 id="四单元练习">四、单元练习</h2>
+<h3 id="part-a-multiple-choice-paper-2-style">Part A: Multiple Choice
+(Paper 2 style)</h3>
+<p><strong>Q1.</strong> Which statement about the particles in a solid
+is correct? A. They move randomly throughout the solid. B. They vibrate
+about fixed positions. C. They are far apart with negligible forces
+between them. D. They slide past each other easily.</p>
+<p><strong>Q2.</strong> Which change of state is called condensation? A.
+solid → liquid B. liquid → gas C. gas → liquid D. liquid → solid</p>
+<p><strong>Q3.</strong> A temperature of 27 °C is equal to A. 246 K B.
+273 K C. 300 K D. 327 K</p>
+<p><strong>Q4.</strong> What causes the pressure of a gas on the walls
+of its container? A. The weight of the gas molecules. B. The attraction
+between gas molecules. C. Gas molecules colliding with the walls. D. Gas
+molecules vibrating about fixed positions.</p>
+<p><strong>Q5.</strong> Smoke particles in air are observed through a
+microscope. They move in a random, jerky way. What causes this motion?
+A. Convection currents in the air. B. Collisions with fast-moving air
+molecules. C. The smoke particles repelling each other. D. Evaporation
+of the smoke particles.</p>
+<p><strong>Q6.</strong> Equal masses of two liquids X and Y are given
+the same amount of thermal energy. The temperature rise of X is twice
+that of Y. Which statement is correct? A. X has twice the specific heat
+capacity of Y. B. X has half the specific heat capacity of Y. C. X and Y
+have the same specific heat capacity. D. X has a higher boiling point
+than Y.</p>
+<p><strong>Q7.</strong> During boiling, energy is supplied to the water
+but its temperature does not change. What is this energy used for? A.
+Increasing the average kinetic energy of the molecules. B. Increasing
+the speed of the water molecules. C. Breaking the bonds (overcoming
+forces) between molecules. D. Increasing the pressure of the water.</p>
+<p><strong>Q8.</strong> Which factor does NOT increase the rate of
+evaporation of water in an open dish? A. Increasing the temperature of
+the water. B. Increasing the surface area of the water. C. Blowing air
+across the surface. D. Increasing the depth of the water in the
+dish.</p>
+<p><strong>Q9.</strong> Why are metals good conductors of thermal
+energy? A. Their atoms are far apart. B. They contain free electrons
+that transfer energy. C. They have shiny surfaces. D. Convection
+currents form inside them.</p>
+<p><strong>Q10.</strong> Two identical cans are filled with hot water.
+Can P has a dull black surface; can Q has a shiny silver surface. Which
+row is correct about which can cools faster and why? A. P, because dull
+black surfaces are good emitters of radiation. B. P, because dull black
+surfaces are good reflectors of radiation. C. Q, because shiny surfaces
+are good emitters of radiation. D. Q, because shiny surfaces are good
+absorbers of radiation.</p>
+<h3 id="part-b-structured-questions-paper-4-style">Part B: Structured
+Questions (Paper 4 style)</h3>
+<p><strong>Q11.</strong> A fixed mass of gas has a volume of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>150</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mn mathvariant="normal">3</mn></msup></mrow></mrow><annotation encoding="application/x-tex">150\ \mathrm{cm^3}</annotation></semantics></math>
+at a pressure of
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">2.0\times10^5\ \mathrm{Pa}</annotation></semantics></math>.
+The gas is compressed slowly at constant temperature until its volume is
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>60</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">c</mi><msup><mi mathvariant="normal">m</mi><mn mathvariant="normal">3</mn></msup></mrow></mrow><annotation encoding="application/x-tex">60\ \mathrm{cm^3}</annotation></semantics></math>.
+(a) Calculate the new pressure of the gas. [3] (b) Explain, in terms of
+molecules, why the pressure increases when the volume decreases at
+constant temperature. [2]</p>
+<p><strong>Q12.</strong> A 2.0 kg block of aluminium is heated by a 500
+W electric heater for 3.0 minutes. The temperature of the block rises
+from 20 °C to 69 °C. Assume no energy is lost to the surroundings. (a)
+Calculate the energy supplied by the heater. [2] (b) Calculate the
+specific heat capacity of aluminium. [3] (c) In a real experiment,
+energy is lost to the surroundings. State and explain how this affects
+the calculated value of the specific heat capacity. [2]</p>
+<p><strong>Q13.</strong> A puddle of water dries up on a warm, windy
+day, even though the temperature never reaches 100 °C. (a) Name this
+process. [1] (b) Explain, in terms of molecules, how this process
+happens and why it causes the remaining water to cool. [3] (c) State two
+differences between this process and boiling. [2]</p>
+<p><strong>Q14.</strong> A room is heated by a hot ‘radiator’ fixed to
+one wall. (a) Explain, in terms of density, how the radiator heats the
+air in the whole room. [3] (b) The radiator also transfers some energy
+by infrared radiation. State two properties of a surface that make it a
+good emitter of radiation. [2]</p>
+<p><strong>Q15.</strong> A vacuum flask keeps a hot drink hot for
+several hours. The flask has a double glass wall with a vacuum between
+the walls; the glass surfaces are silvered; the flask is closed with a
+plastic stopper. Explain how each of these three features reduces the
+transfer of thermal energy. In your answer, name the methods of energy
+transfer involved. [6]</p>
+<hr />
+<h2 id="五练习答案与解析">五、练习答案与解析</h2>
+<p><strong>Q1. B</strong> —— 固体粒子在固定位置附近振动。A 描述气体，C
+描述气体，D 描述液体。</p>
+<p><strong>Q2. C</strong> —— condensation（液化/凝结）是气→液。A 是
+melting，B 是 boiling/evaporation，D 是 freezing/solidification。</p>
+<p><strong>Q3. C</strong> ——
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mn>27</mn><mo>+</mo><mn>273</mn><mo>=</mo><mn>300</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">K</mi></mrow><annotation encoding="application/x-tex">T = 27 + 273 = 300\ \mathrm{K}</annotation></semantics></math>。换算只加
+273，别做其他运算。</p>
+<p><strong>Q4. C</strong> —— 气体压强来源于分子与器壁的碰撞。A
+是常见错误：压强不是分子”重量”压出来的。</p>
+<p><strong>Q5. B</strong> ——
+布朗运动的标准解释：快速运动的空气分子从各方向不均衡地撞击烟雾微粒。注意运动的”肇事者”是看不见的气体分子。</p>
+<p><strong>Q6. B</strong> —— 同样的能量
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi><mo>=</mo><mi>m</mi><mi>c</mi><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow><annotation encoding="application/x-tex">\Delta E = mc\Delta\theta</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>m</mi><annotation encoding="application/x-tex">m</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><annotation encoding="application/x-tex">\Delta E</annotation></semantics></math>
+相同，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="normal">Δ</mi><msub><mi>θ</mi><mi>X</mi></msub><mo>=</mo><mn>2</mn><mi mathvariant="normal">Δ</mi><msub><mi>θ</mi><mi>Y</mi></msub></mrow><annotation encoding="application/x-tex">\Delta\theta_X = 2\Delta\theta_Y</annotation></semantics></math>，所以
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>c</mi><mi>X</mi></msub><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><msub><mi>c</mi><mi>Y</mi></msub></mrow><annotation encoding="application/x-tex">c_X = \frac{1}{2}c_Y</annotation></semantics></math>。温升大说明”存热能力”小。</p>
+<p><strong>Q7. C</strong> ——
+沸腾时温度（即平均动能）不变，吸收的能量用于克服分子间作用力（增大势能），实现物态变化。A、B
+都等价于”温度升高”，与题干矛盾。</p>
+<p><strong>Q8. D</strong> ——
+蒸发只发生在表面，增大深度不影响蒸发速率。其余三项都是加快蒸发的标准因素。</p>
+<p><strong>Q9. B</strong> ——
+金属导热好的本质是自由电子能快速把能量传到低温端。C
+项的光亮表面与辐射有关，不是传导。</p>
+<p><strong>Q10. A</strong> —— 粗糙黑色表面是良好的辐射发射体（good
+emitter），所以 P 散热快、先冷。记忆口诀：黑色”吸得好也放得好”。</p>
+<p><strong>Q11.</strong> (a)
+恒温下用玻意耳定律：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>2</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub></mrow><msub><mi>V</mi><mn>2</mn></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>2.0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mo>×</mo><mn>150</mn></mrow><mn>60</mn></mfrac></mstyle><mo>=</mo><mn>5.0</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">P</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">p_2 = \dfrac{p_1V_1}{V_2} = \dfrac{2.0\times10^5 \times 150}{60} = 5.0\times10^5\ \mathrm{Pa}</annotation></semantics></math>。（体积单位一致即可，不必换成
+m³。） (b) 温度不变 → 分子平均速率不变；体积减小 →
+单位时间内分子撞击单位面积器壁的次数增多（more frequent collisions per
+unit area）→ 压强增大。两个要点各 1 分。</p>
+<p><strong>Q12.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>P</mi><mi>t</mi><mo>=</mo><mn>500</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>3.0</mn><mo>×</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>90</mn><mspace width="0.167em"></mspace><mn>000</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">J</mi><mo>=</mo><mn>9.0</mn><mo>×</mo><msup><mn>10</mn><mn>4</mn></msup><mspace width="0.222em"></mspace><mi mathvariant="normal">J</mi></mrow><annotation encoding="application/x-tex">E = Pt = 500 \times (3.0\times60) = 90\,000\ \mathrm{J} = 9.0\times10^4\ \mathrm{J}</annotation></semantics></math>。注意时间要换成秒。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><mrow><mi>m</mi><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>90</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><mrow><mn>2.0</mn><mo>×</mo><mo stretchy="false" form="prefix">(</mo><mn>69</mn><mo>−</mo><mn>20</mn><mo stretchy="false" form="postfix">)</mo></mrow></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>90</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><mn>98</mn></mfrac></mstyle><mo>≈</mo><mn>920</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">J</mi><mi mathvariant="normal">/</mi><mo stretchy="false" form="prefix" mathvariant="normal">(</mo><mi mathvariant="normal">k</mi><mi mathvariant="normal">g</mi><msup><mspace width="0.167em"></mspace><mo mathvariant="normal">∘</mo></msup><mi mathvariant="normal">C</mi><mo stretchy="false" form="postfix" mathvariant="normal">)</mo></mrow></mrow><annotation encoding="application/x-tex">c = \dfrac{\Delta E}{m\Delta\theta} = \dfrac{90\,000}{2.0\times(69-20)} = \dfrac{90\,000}{98} \approx 920\ \mathrm{J/(kg\,^\circ C)}</annotation></semantics></math>。
+(c) 散失能量后实际进入铝块的能量小于
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">Pt</annotation></semantics></math>，但计算时仍用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">Pt</annotation></semantics></math>
+作分子，导致算出的
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>c</mi><annotation encoding="application/x-tex">c</annotation></semantics></math>
+<strong>偏大</strong>（too large）。要”判断+解释”两步才能拿满分。</p>
+<p><strong>Q13.</strong> (a) Evaporation（蒸发）。 (b)
+液面附近能量最高（most
+energetic）的分子克服其他分子的吸引、从表面逃逸进入空气；剩下的分子平均动能降低，因此剩余水温下降（蒸发致冷）。三个得分点：高能分子、从表面逃逸、剩余平均动能下降。
+(c)
+任答两条：蒸发只在表面发生而沸腾在液体内部各处发生；蒸发在任何温度都能发生而沸腾只在沸点发生；蒸发慢、沸腾快（无气泡
+vs 有气泡也可）。</p>
+<p><strong>Q14.</strong> (a)
+散热器附近空气受热膨胀、密度变小而上升；较冷、密度较大的空气下沉补位，被加热后再上升，形成对流环流（convection
+current），把热空气循环送到整个房间。切忌写 “heat rises”。 (b)
+表面粗糙暗黑（dull and
+black）；温度高、表面积大也可作为影响发射功率的因素（任答两点）。</p>
+<p><strong>Q15.</strong> 满分答案逐条对应（每条”措施+方式+原因”）： 1.
+真空夹层（vacuum）：传导和对流都需要粒子（particles/medium），真空中没有粒子，因此阻断
+<strong>conduction</strong> 和 <strong>convection</strong>； 2.
+镀银表面（silvered
+surfaces）：银亮表面是不良发射体和不良吸收体、良好反射体，把红外辐射反射回去，减少
+<strong>radiation</strong> 损失； 3. 塑料瓶塞（plastic
+stopper）：塑料是热的不良导体，减少传导；同时封住瓶口，阻止热空气上升逸出（减少对流）和水的蒸发（evaporation）带走能量。</p>
+<hr />
+<h2 id="六自学检查清单can-do-checklist">六、自学检查清单（Can-do
+Checklist）</h2>
+<ul class="task-list">
+<li><label><input
+type="checkbox" />我能用粒子的排列、间距、运动描述固液气三态，并解释其宏观性质。
+I can describe the three states of matter in terms of particle
+arrangement, separation and motion.</label></li>
+<li><label><input
+type="checkbox" />我能用分子碰撞器壁解释气体压强，并定性说明压强与温度、体积的关系。
+I can explain gas pressure by molecular collisions and describe
+qualitatively how it depends on temperature and volume.</label></li>
+<li><label><input
+type="checkbox" />我能进行摄氏度与开尔文的换算（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>T</mi><mo>=</mo><mi>θ</mi><mo>+</mo><mn>273</mn></mrow><annotation encoding="application/x-tex">T = \theta + 273</annotation></semantics></math>），并说出绝对零度的含义。
+I can convert between °C and K and state the meaning of absolute
+zero.</label></li>
+<li><label><input type="checkbox" />我能用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">p_1V_1 = p_2V_2</annotation></semantics></math>
+解恒温气体计算题。 I can use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">p_1V_1 = p_2V_2</annotation></semantics></math>
+for a fixed mass of gas at constant temperature.</label></li>
+<li><label><input type="checkbox" />我能用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>c</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi>E</mi></mrow><mrow><mi>m</mi><mi mathvariant="normal">Δ</mi><mi>θ</mi></mrow></mfrac></mstyle></mrow><annotation encoding="application/x-tex">c = \dfrac{\Delta E}{m\Delta\theta}</annotation></semantics></math>
+完成比热容计算，并分析实验中散热带来的误差。 I can calculate specific
+heat capacity and discuss experimental energy losses.</label></li>
+<li><label><input
+type="checkbox" />我能用英文写出蒸发的微观解释和蒸发致冷的原因，并列出加快蒸发的三个因素。
+I can explain evaporation and its cooling effect in terms of molecules,
+and list the factors affecting its rate.</label></li>
+<li><label><input
+type="checkbox" />我能区分并解释传导、对流、辐射，包括金属导热的自由电子机制和黑色/光亮表面的辐射差异。
+I can describe and explain conduction, convection and radiation,
+including free electrons in metals and the effect of surface colour and
+texture.</label></li>
+<li><label><input
+type="checkbox" />我能用三种热传递方式综合解释保温瓶等日常装置。 I can
+explain everyday applications such as the vacuum flask using all three
+methods of thermal energy transfer.</label></li>
+</ul>
+</body>
+</html>

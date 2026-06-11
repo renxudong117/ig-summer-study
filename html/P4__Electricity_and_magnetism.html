@@ -1,0 +1,828 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>P4__Electricity_and_magnetism</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">P4__Electricity_and_magnetism</h1>
+</header>
+<h1 id="第四单元-电与磁unit-4-electricity-and-magnetism">第四单元
+电与磁（Unit 4: Electricity and Magnetism）</h1>
+<blockquote>
+<p>Cambridge IGCSE Physics 0625 自学讲义 · 第 4/6 单元
+说明：本讲义中重力加速度按 IGCSE 惯例取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m/s</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">g = 9.8\ \text{m/s}^2</annotation></semantics></math>（考试中常按题目要求取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.222em"></mspace><msup><mtext mathvariant="normal">m/s</mtext><mn>2</mn></msup></mrow><annotation encoding="application/x-tex">10\ \text{m/s}^2</annotation></semantics></math>）。本单元极少用到
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>g</mi><annotation encoding="application/x-tex">g</annotation></semantics></math>，但请记住这一口径。</p>
+</blockquote>
+<hr />
+<h2 id="一单元导读">一、单元导读</h2>
+<p>本单元是 0625
+中分值最重的单元之一，分为五大块：磁现象（magnetism）、电学量（electrical
+quantities）、电路（electric circuits）、用电安全（electrical
+safety）和电磁效应（electromagnetic
+effects）。其中电荷、电流、欧姆定律、串并联电路、电功率你在初中已经学过，IGCSE
+的深度不超过中国必修三（你高二才会系统学），所以前半部分主要任务是”用英文重学一遍”，重点积累术语。真正的新内容在
+4.5：电磁感应、交流发电机、直流电动机和变压器，这些在中国属于选择性必修二的超前内容，但
+IGCSE 只要求<strong>定性理解 +
+简单计算（变压器公式）</strong>，不涉及法拉第定律的定量计算，难度可控。建议自学用时：精讲
+6–8 小时，练习与订正 2–3 小时，电磁效应部分至少占一半时间。</p>
+<hr />
+<h2 id="二知识点精讲">二、知识点精讲</h2>
+<h3 id="磁的简单现象simple-phenomena-of-magnetism">4.1
+磁的简单现象（Simple Phenomena of Magnetism）</h3>
+<p><strong>磁极（magnetic poles）</strong>：磁体两端磁性最强处，分北极
+<strong>N pole (north pole)</strong> 与南极 <strong>S pole (south
+pole)</strong>。同名磁极相斥（<strong>repel</strong>），异名磁极相吸（<strong>attract</strong>）。</p>
+<p><strong>判断是否为磁体的唯一可靠方法是”排斥”</strong>：吸引（attraction）可能发生在磁体与普通铁块之间，但排斥（repulsion）只可能发生在两个磁体之间。这是
+IGCSE 经典考点。</p>
+<p><strong>磁性材料（magnetic
+materials）</strong>：铁（iron）、钢（steel）、镍（nickel）、钴（cobalt）。区分两类：</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>类型</th>
+<th>代表</th>
+<th>特点</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>软磁材料 soft magnetic material</strong></td>
+<td>软铁 soft iron</td>
+<td>易磁化、易退磁</td>
+<td>电磁铁铁芯、变压器铁芯</td>
+</tr>
+<tr>
+<td><strong>硬磁材料 hard magnetic material</strong></td>
+<td>钢 steel</td>
+<td>难磁化、磁性持久</td>
+<td>永磁体 <strong>permanent magnet</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>感应磁化（induced magnetism / magnetic
+induction）</strong>：铁钉靠近磁体时被磁化，靠近磁体 N 极的一端变成 S
+极（所以被吸引）。注意：这里的 induction 与后面 4.5 的 electromagnetic
+induction（电磁感应）是两个不同概念，英文撞词，别混淆。</p>
+<p><strong>磁场（magnetic
+field）</strong>：磁体周围存在磁场，用<strong>磁感线（magnetic field
+lines）</strong>描述。规定：磁感线在磁体外部由 <strong>N 极指向 S
+极</strong>；线越密（closer together）表示磁场越强（stronger
+field）。磁场方向定义为该点对 N
+极所受力的方向。实验上可用小磁针（<strong>plotting
+compass</strong>）逐点描出磁感线，或撒铁屑（<strong>iron
+filings</strong>）显示磁场形状。</p>
+<p><strong>电磁铁（electromagnet）</strong>：通电螺线管加软铁芯。与永磁体相比，优点是磁性可通断、强弱可调（改变电流或匝数）。</p>
+<blockquote>
+<p>与中国课内差异：中国初中说”磁感线”，IGCSE 写作 magnetic field
+lines；中国教材也用”N 极指向 S 极”的约定，口径一致。</p>
+</blockquote>
+<h3 id="电学量electrical-quantities">4.2 电学量（Electrical
+Quantities）</h3>
+<h4 id="电荷electric-charge">4.2.1 电荷（Electric Charge）</h4>
+<p>电荷分正电荷（<strong>positive
+charge</strong>）与负电荷（<strong>negative
+charge</strong>），单位是库仑（<strong>coulomb,
+C</strong>）。同种电荷相斥，异种相吸。</p>
+<p><strong>摩擦起电（charging by
+friction）</strong>：摩擦使<strong>电子（electrons）</strong>从一个物体转移到另一个物体。失去电子的带正电，得到电子的带负电。<strong>只有电子移动，正电荷（原子核）不移动</strong>——这是必考表述。</p>
+<p><strong>导体与绝缘体（conductors and
+insulators）</strong>：导体（如金属）中存在可自由移动的电子（<strong>free
+electrons / mobile
+electrons</strong>）；绝缘体（如塑料、橡胶）中电子不能自由移动。</p>
+<p><strong>电场（electric
+field）</strong>：带电体周围存在电场，电场方向定义为<strong>正电荷在该点所受力的方向</strong>。需要会画三种电场线（field
+lines）图样：正点电荷（向外辐射）、负点电荷（向内汇聚）、两块平行带电板之间（匀强电场，平行等距直线，由正板指向负板）。</p>
+<h4 id="电流electric-current">4.2.2 电流（Electric Current）</h4>
+<p><strong>电流（current）</strong>是电荷的流动速率：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mfrac><mi>Q</mi><mi>t</mi></mfrac></mrow><annotation encoding="application/x-tex">I = \frac{Q}{t}</annotation></semantics></math></p>
+<p>单位安培（<strong>ampere,
+A</strong>），<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext><mo>=</mo><mn>1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">C/s</mtext></mrow><annotation encoding="application/x-tex">1\ \text{A} = 1\ \text{C/s}</annotation></semantics></math>。用<strong>电流表（ammeter）</strong>测量，串联接入电路。</p>
+<p><strong>惯用电流方向（conventional
+current）</strong>：从电源正极经外电路流向负极，与电子流（<strong>electron
+flow</strong>）方向相反。中国教材同样如此规定，但 IGCSE
+答题时常要求明确写出 “conventional current is from + to −, opposite to
+electron flow”。</p>
+<p><strong>直流与交流</strong>：<strong>direct current (d.c.)</strong>
+方向不变；<strong>alternating current (a.c.)</strong>
+方向周期性反转。</p>
+<h4
+id="电动势与电势差electromotive-force-and-potential-difference">4.2.3
+电动势与电势差（Electromotive Force and Potential Difference）</h4>
+<p>这是中国高一学生最需要注意的新概念（中国要到必修三才讲电动势）：</p>
+<ul>
+<li><strong>电动势（electromotive force, e.m.f., 符号
+E）</strong>：电源对<strong>单位电荷</strong>所做的功，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>W</mi><mi>Q</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">E = \dfrac{W}{Q}</annotation></semantics></math>，单位伏特（<strong>volt,
+V</strong>）。描述”电源提供能量的本领”。</li>
+<li><strong>电势差（potential difference, p.d., 符号
+V）</strong>：电荷通过电路元件时，<strong>单位电荷</strong>转移（耗散）的能量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><mi>W</mi><mi>Q</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">V = \dfrac{W}{Q}</annotation></semantics></math>。即中国课内所说的”电压”。</li>
+</ul>
+<blockquote>
+<p>差异提示：中国初中习惯说”电压（voltage）“，IGCSE 正式术语是
+<strong>potential difference (p.d.)</strong>，答卷建议用 p.d.。e.m.f.
+针对电源（source），p.d.
+针对用电器（component），两者单位相同但物理含义不同。</p>
+</blockquote>
+<p>用<strong>电压表（voltmeter）</strong>测量，与被测元件<strong>并联（in
+parallel）</strong>。</p>
+<h4 id="电阻resistance">4.2.4 电阻（Resistance）</h4>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mfrac><mi>V</mi><mi>I</mi></mfrac></mrow><annotation encoding="application/x-tex">R = \frac{V}{I}</annotation></semantics></math></p>
+<p>单位欧姆（<strong>ohm,
+Ω</strong>）。测量方法：电流表串联、电压表并联，由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>V</mi><mi>/</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">R = V/I</annotation></semantics></math>
+算出（伏安法，IGCSE 常考实验描述）。</p>
+<p><strong>I–V 图像</strong>： - <strong>电阻丝/定值电阻（fixed
+resistor）</strong>：温度不变时 I–V
+为过原点直线，电流与电压成正比——即<strong>欧姆定律（Ohm’s
+law）</strong>行为； - <strong>灯丝（filament
+lamp）</strong>：温度升高电阻增大，I–V 曲线向 V
+轴弯曲（电流增长变慢）。</p>
+<p><strong>电阻与导线几何关系</strong>（Extended 要求定量、Core
+定性）：电阻与长度成正比，与横截面积成反比：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>∝</mo><mfrac><mi>L</mi><mi>A</mi></mfrac></mrow><annotation encoding="application/x-tex">R \propto \frac{L}{A}</annotation></semantics></math></p>
+<h4 id="电能与电功率electrical-energy-and-electrical-power">4.2.5
+电能与电功率（Electrical Energy and Electrical Power）</h4>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mi>V</mi><mo>,</mo><mspace width="2.0em"></mspace><mi>E</mi><mo>=</mo><mi>I</mi><mi>V</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">P = IV, \qquad E = IVt</annotation></semantics></math></p>
+<p>结合
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">V = IR</annotation></semantics></math>
+可得
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi><mo>=</mo><mstyle displaystyle="true"><mfrac><msup><mi>V</mi><mn>2</mn></msup><mi>R</mi></mfrac></mstyle></mrow><annotation encoding="application/x-tex">P = I^2R = \dfrac{V^2}{R}</annotation></semantics></math>。功率单位瓦特（<strong>watt,
+W</strong>），能量单位焦耳（<strong>joule, J</strong>）。</p>
+<p>生活用电计量单位：<strong>千瓦时（kilowatt-hour,
+kWh）</strong>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kWh</mtext><mo>=</mo><mn>3.6</mn><mo>×</mo><msup><mn>10</mn><mn>6</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">J</mtext></mrow><annotation encoding="application/x-tex">1\ \text{kWh} = 3.6 \times 10^6\ \text{J}</annotation></semantics></math>。电费
+= 功率(kW) × 时间(h) × 单价。</p>
+<h3 id="电路electric-circuits">4.3 电路（Electric Circuits）</h3>
+<h4 id="电路图与元件circuit-diagrams-and-components">4.3.1
+电路图与元件（Circuit Diagrams and Components）</h4>
+<p>必须认识并会画的<strong>电路符号（circuit symbols）</strong>：电池
+<strong>cell</strong>、电池组 <strong>battery</strong>、电源
+<strong>power supply</strong>、开关 <strong>switch</strong>、定值电阻
+<strong>fixed resistor</strong>、变阻器 <strong>variable
+resistor</strong>、灯 <strong>lamp</strong>、电流表 ammeter、电压表
+voltmeter、保险丝 <strong>fuse</strong>、热敏电阻
+<strong>thermistor</strong>、光敏电阻 <strong>light-dependent resistor
+(LDR)</strong>、二极管 <strong>diode</strong>、发光二极管
+<strong>LED</strong>、继电器 <strong>relay</strong>、电磁铁
+electromagnet、电动机 <strong>motor</strong>、发电机
+<strong>generator</strong>、变压器 <strong>transformer</strong>。</p>
+<h4 id="串联与并联series-and-parallel-circuits">4.3.2 串联与并联（Series
+and Parallel Circuits）</h4>
+<p><strong>串联（series）</strong>：电流处处相等；总电压等于各元件电压之和；总电阻</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow><annotation encoding="application/x-tex">R = R_1 + R_2</annotation></semantics></math></p>
+<p><strong>并联（parallel）</strong>：各支路两端电压相等；干路电流等于各支路电流之和；总电阻</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>R</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>1</mn></msub></mfrac><mo>+</mo><mfrac><mn>1</mn><msub><mi>R</mi><mn>2</mn></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{R} = \frac{1}{R_1} + \frac{1}{R_2}</annotation></semantics></math></p>
+<p>关键结论（常考定性判断）：<strong>两电阻并联后的总电阻小于其中任何一个</strong>（combined
+resistance of two resistors in parallel is less than either resistor by
+itself）。</p>
+<p>家庭电路用并联的优点：各用电器独立工作、可独立开关、均获得全额电源电压。</p>
+<h4 id="元件的作用与应用action-and-use-of-circuit-components">4.3.3
+元件的作用与应用（Action and Use of Circuit Components）</h4>
+<ul>
+<li><strong>变阻器（variable resistor /
+rheostat）</strong>：改变电路电流，如调光。</li>
+<li><strong>热敏电阻（thermistor）</strong>：温度升高 →
+电阻<strong>减小</strong>（IGCSE 只考 NTC 型）。用于温度传感电路。</li>
+<li><strong>光敏电阻（LDR）</strong>：光照增强 →
+电阻<strong>减小</strong>。用于光控电路（路灯）。</li>
+<li><strong>二极管（diode）</strong>：只允许电流单向通过（one-way），用于整流（rectification，Extended）。</li>
+<li><strong>继电器（relay）</strong>：用小电流电路控制大电流电路的电磁开关。</li>
+<li><strong>分压器（potential
+divider）</strong>：两个电阻串联分配电压，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><mstyle displaystyle="true"><mfrac><msub><mi>R</mi><mn>1</mn></msub><mrow><msub><mi>R</mi><mn>1</mn></msub><mo>+</mo><msub><mi>R</mi><mn>2</mn></msub></mrow></mfrac></mstyle><mo>×</mo><msub><mi>V</mi><mrow><mi>t</mi><mi>o</mi><mi>t</mi><mi>a</mi><mi>l</mi></mrow></msub></mrow><annotation encoding="application/x-tex">V_1 = \dfrac{R_1}{R_1+R_2} \times V_{total}</annotation></semantics></math>（Extended）。配合
+thermistor/LDR 实现自动控制，是 Paper 4 高频考点。</li>
+</ul>
+<h3 id="用电安全electrical-safety">4.4 用电安全（Electrical
+Safety）</h3>
+<p><strong>常见危险（hazards）</strong>：绝缘层破损（<strong>damaged
+insulation</strong>）、电缆过热（<strong>overheating
+cables</strong>）、潮湿环境（<strong>damp
+conditions</strong>）、插座过载/电流过大（<strong>excess current from
+overloading</strong>）。</p>
+<p><strong>保护装置</strong>： -
+<strong>保险丝（fuse）</strong>：电流超过额定值（<strong>rated
+value</strong>）时熔断（melt），切断电路。选择保险丝额定电流应<strong>略大于</strong>用电器正常工作电流。保险丝必须接在<strong>火线（live
+wire）</strong>上——这样熔断后用电器与高电位断开。 -
+<strong>断路器（circuit breaker / trip
+switch）</strong>：作用同保险丝，可复位（reset）、动作更快。 -
+<strong>接地（earthing / earth
+wire）</strong>：金属外壳用电器须接地线；若火线碰壳，大电流经地线流走并熔断保险丝，防止人触电（<strong>electric
+shock</strong>）。 - <strong>双重绝缘（double
+insulation）</strong>：塑料外壳电器无需地线，符号为回字形（双层方框）。</p>
+<blockquote>
+<p>术语对照：live wire 火线、neutral wire 零线、earth wire
+地线。中国家庭电压 220 V，英国 230 V，IGCSE 题目常用 230 V。</p>
+</blockquote>
+<h3 id="电磁效应electromagnetic-effects本单元重点新内容">4.5
+电磁效应（Electromagnetic Effects）——本单元重点新内容</h3>
+<h4 id="电磁感应electromagnetic-induction">4.5.1
+电磁感应（Electromagnetic Induction）</h4>
+<p>核心规律（定性）：当导体<strong>切割磁感线（cuts magnetic field
+lines）</strong>，或穿过线圈的磁场发生<strong>变化（changing magnetic
+field）</strong>时，导体/线圈中会产生<strong>感应电动势（induced
+e.m.f.）</strong>；若电路闭合，则产生<strong>感应电流（induced
+current）</strong>。</p>
+<p>增大感应电动势的方法（必背三条）： 1. 更快地运动/更快地改变磁场（move
+faster）； 2. 使用更强的磁体（stronger magnet）； 3. 增加线圈匝数（more
+<strong>turns</strong> on the coil）。</p>
+<p>方向（Extended）：感应电流的方向总是<strong>反抗引起它的变化</strong>（the
+induced current opposes the change causing it，即楞次定律 <strong>Lenz’s
+law</strong> 的思想）。例：磁铁 N 极插入线圈，线圈靠近磁铁的一端变为 N
+极以阻碍插入。</p>
+<blockquote>
+<p>衔接提示：这是中国选择性必修二内容，你尚未学过，但 IGCSE 不要求
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>ε</mi><mo>=</mo><mi>n</mi><mfrac><mrow><mi mathvariant="normal">Δ</mi><mi mathvariant="normal">Φ</mi></mrow><mrow><mi mathvariant="normal">Δ</mi><mi>t</mi></mrow></mfrac></mrow><annotation encoding="application/x-tex">\varepsilon = n\frac{\Delta\Phi}{\Delta t}</annotation></semantics></math>
+这类定量计算，只需定性判断”有没有感应、怎样变大、什么方向”。</p>
+</blockquote>
+<h4 id="交流发电机the-a.c.-generator">4.5.2 交流发电机（The a.c.
+Generator）</h4>
+<p>结构：在磁场中<strong>旋转的线圈（rotating coil）</strong> +
+<strong>滑环（slip rings）</strong> +
+电刷（<strong>brushes</strong>）。线圈转动切割磁感线产生交变电动势。</p>
+<p>输出电压随时间的图像为正弦式曲线，必须会对应： -
+线圈平面<strong>与磁场平行</strong>（即线圈边切割磁感线最快）时，e.m.f.
+<strong>最大（peak / maximum）</strong>； -
+线圈平面<strong>与磁场垂直</strong>时，e.m.f. 为 <strong>零</strong>； -
+线圈每转一周，e.m.f. 方向反转两次。</p>
+<h4 id="电流的磁效应magnetic-effect-of-a-current">4.5.3
+电流的磁效应（Magnetic Effect of a Current）</h4>
+<p>通电导体周围存在磁场。要求会画三种磁场图样： 1.
+<strong>长直导线（straight
+wire）</strong>：以导线为圆心的同心圆，用<strong>右手螺旋定则（right-hand
+grip rule）</strong>判断方向； 2. <strong>平面线圈（flat circular
+coil）</strong>； 3.
+<strong>螺线管（solenoid）</strong>：外部磁场形似条形磁体，内部为近似匀强磁场。</p>
+<p>电流越大磁场越强；电流反向则磁场反向。应用：继电器（relay）中用小电流通电螺线管吸合衔铁，闭合大电流电路。</p>
+<h4 id="通电导体在磁场中受力force-on-a-current-carrying-conductor">4.5.4
+通电导体在磁场中受力（Force on a Current-Carrying Conductor）</h4>
+<p>磁场中的通电导体受力——电动机的原理基础。实验现象：导体在磁场中通电时发生运动；<strong>电流反向或磁场反向，力的方向都反向</strong>。</p>
+<p>方向判断用<strong>弗莱明左手定则（Fleming’s left-hand
+rule）</strong>（Extended）：左手拇指、食指、中指互相垂直，<strong>食指（First
+finger）指磁场 Field</strong>，<strong>中指（seCond finger）指电流
+Current</strong>，<strong>拇指（thuMb）指受力/运动 Motion</strong>。</p>
+<blockquote>
+<p>重要差异：中国课内的”左手定则”是让磁感线<strong>穿入手心</strong>、四指指电流、拇指指受力——与
+Fleming 左手定则结论一致但手势不同。考 IGCSE 请改用 Fleming
+版本，答题时按 F-B、C-I、M-F 三指表述。</p>
+</blockquote>
+<p>Extended 还要求：磁场对运动的<strong>带电粒子（charged
+particles）</strong>也有力的作用（如电子束在磁场中偏转），方向判断同样用左手定则（注意电子流方向与电流方向相反）。</p>
+<h4 id="直流电动机the-d.c.-motor">4.5.5 直流电动机（The d.c.
+Motor）</h4>
+<p>磁场中的通电线圈受到<strong>转动力偶（turning
+effect）</strong>：线圈两条平行于转轴的边电流方向相反，受力方向相反，形成转动。</p>
+<p>关键部件：<strong>换向器（split-ring
+commutator）</strong>——每转半圈使线圈中电流方向反转一次，保证线圈持续朝同一方向转动。这是与发电机滑环（slip
+rings）的本质区别，必考辨析。</p>
+<p>增大转动效果的三种方法：增加匝数（more turns）、增大电流（greater
+current）、使用更强磁场（stronger magnetic field）。</p>
+<h4 id="变压器the-transformer">4.5.6 变压器（The Transformer）</h4>
+<p>结构：<strong>原线圈（primary
+coil）</strong>、<strong>副线圈（secondary
+coil）</strong>绕在同一<strong>软铁芯（soft iron
+core）</strong>上。原理：原线圈通入交流电 → 铁芯中产生变化的磁场 →
+副线圈中磁场变化 → 产生感应电动势。<strong>变压器只能用于交流（a.c.
+only）</strong>——直流不产生变化磁场，无感应。</p>
+<p>电压与匝数关系：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><msub><mi>V</mi><mi>p</mi></msub><msub><mi>V</mi><mi>s</mi></msub></mfrac><mo>=</mo><mfrac><msub><mi>N</mi><mi>p</mi></msub><msub><mi>N</mi><mi>s</mi></msub></mfrac></mrow><annotation encoding="application/x-tex">\frac{V_p}{V_s} = \frac{N_p}{N_s}</annotation></semantics></math></p>
+<p><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>s</mi></msub><mo>&gt;</mo><msub><mi>N</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">N_s &gt; N_p</annotation></semantics></math>
+为升压变压器（<strong>step-up
+transformer</strong>）；<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>s</mi></msub><mo>&lt;</mo><msub><mi>N</mi><mi>p</mi></msub></mrow><annotation encoding="application/x-tex">N_s &lt; N_p</annotation></semantics></math>
+为降压变压器（<strong>step-down transformer</strong>）。</p>
+<p>理想变压器（100% 效率，Extended）：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>I</mi><mi>p</mi></msub><msub><mi>V</mi><mi>p</mi></msub><mo>=</mo><msub><mi>I</mi><mi>s</mi></msub><msub><mi>V</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">I_p V_p = I_s V_s</annotation></semantics></math></p>
+<p><strong>高压输电（high-voltage
+transmission）</strong>的原因（高频简答）：输送同样功率
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">P=IV</annotation></semantics></math>，电压越高则电流越小，输电线上的发热损耗
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>l</mi><mi>o</mi><mi>s</mi><mi>s</mi></mrow></msub><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">P_{loss} = I^2 R</annotation></semantics></math>
+越小，效率越高。</p>
+<hr />
+<h2 id="三核心词汇表">三、核心词汇表</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>英文</th>
+<th>词性</th>
+<th>中文</th>
+<th>单元内例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>magnet</td>
+<td>n.</td>
+<td>磁体</td>
+<td>A permanent magnet is made of steel.</td>
+</tr>
+<tr>
+<td>magnetic pole</td>
+<td>n.</td>
+<td>磁极</td>
+<td>Like magnetic poles repel each other.</td>
+</tr>
+<tr>
+<td>attract / repel</td>
+<td>v.</td>
+<td>吸引 / 排斥</td>
+<td>Only two magnets can repel each other.</td>
+</tr>
+<tr>
+<td>magnetic field</td>
+<td>n.</td>
+<td>磁场</td>
+<td>The magnetic field is strongest at the poles.</td>
+</tr>
+<tr>
+<td>field line</td>
+<td>n.</td>
+<td>磁感线/电场线</td>
+<td>Field lines point from N to S outside a magnet.</td>
+</tr>
+<tr>
+<td>soft iron</td>
+<td>n.</td>
+<td>软铁</td>
+<td>The core of an electromagnet is made of soft iron.</td>
+</tr>
+<tr>
+<td>electromagnet</td>
+<td>n.</td>
+<td>电磁铁</td>
+<td>An electromagnet can be switched on and off.</td>
+</tr>
+<tr>
+<td>induced magnetism</td>
+<td>n.</td>
+<td>感应磁化</td>
+<td>The nail is attracted because of induced magnetism.</td>
+</tr>
+<tr>
+<td>charge</td>
+<td>n./v.</td>
+<td>电荷；充电/起电</td>
+<td>Charge is measured in coulombs.</td>
+</tr>
+<tr>
+<td>electron</td>
+<td>n.</td>
+<td>电子</td>
+<td>Friction transfers electrons between objects.</td>
+</tr>
+<tr>
+<td>coulomb (C)</td>
+<td>n.</td>
+<td>库仑</td>
+<td>One coulomb passes when 1 A flows for 1 s.</td>
+</tr>
+<tr>
+<td>conductor</td>
+<td>n.</td>
+<td>导体</td>
+<td>A conductor contains free electrons.</td>
+</tr>
+<tr>
+<td>insulator</td>
+<td>n.</td>
+<td>绝缘体</td>
+<td>Plastic is a good insulator.</td>
+</tr>
+<tr>
+<td>current</td>
+<td>n.</td>
+<td>电流</td>
+<td>Current is the rate of flow of charge.</td>
+</tr>
+<tr>
+<td>conventional current</td>
+<td>n.</td>
+<td>惯用电流方向</td>
+<td>Conventional current flows from + to −.</td>
+</tr>
+<tr>
+<td>ammeter</td>
+<td>n.</td>
+<td>电流表</td>
+<td>Connect the ammeter in series.</td>
+</tr>
+<tr>
+<td>voltmeter</td>
+<td>n.</td>
+<td>电压表</td>
+<td>Connect the voltmeter in parallel with the lamp.</td>
+</tr>
+<tr>
+<td>potential difference (p.d.)</td>
+<td>n.</td>
+<td>电势差（电压）</td>
+<td>The p.d. across the resistor is 6 V.</td>
+</tr>
+<tr>
+<td>electromotive force (e.m.f.)</td>
+<td>n.</td>
+<td>电动势</td>
+<td>The e.m.f. of the cell is 1.5 V.</td>
+</tr>
+<tr>
+<td>resistance</td>
+<td>n.</td>
+<td>电阻</td>
+<td>Resistance is calculated by R = V/I.</td>
+</tr>
+<tr>
+<td>ohm (Ω)</td>
+<td>n.</td>
+<td>欧姆</td>
+<td>The resistor has a resistance of 10 Ω.</td>
+</tr>
+<tr>
+<td>resistor</td>
+<td>n.</td>
+<td>电阻器</td>
+<td>Add a resistor to reduce the current.</td>
+</tr>
+<tr>
+<td>filament lamp</td>
+<td>n.</td>
+<td>白炽灯（灯丝灯）</td>
+<td>The resistance of a filament lamp increases as it heats up.</td>
+</tr>
+<tr>
+<td>series</td>
+<td>n./adj.</td>
+<td>串联</td>
+<td>In a series circuit the current is the same everywhere.</td>
+</tr>
+<tr>
+<td>parallel</td>
+<td>adj.</td>
+<td>并联</td>
+<td>Lamps at home are connected in parallel.</td>
+</tr>
+<tr>
+<td>circuit diagram</td>
+<td>n.</td>
+<td>电路图</td>
+<td>Draw the circuit diagram using standard symbols.</td>
+</tr>
+<tr>
+<td>switch</td>
+<td>n.</td>
+<td>开关</td>
+<td>The switch breaks the circuit.</td>
+</tr>
+<tr>
+<td>variable resistor</td>
+<td>n.</td>
+<td>变阻器</td>
+<td>A variable resistor controls the brightness.</td>
+</tr>
+<tr>
+<td>thermistor</td>
+<td>n.</td>
+<td>热敏电阻</td>
+<td>The resistance of a thermistor decreases as temperature rises.</td>
+</tr>
+<tr>
+<td>light-dependent resistor (LDR)</td>
+<td>n.</td>
+<td>光敏电阻</td>
+<td>An LDR is used in a street-light circuit.</td>
+</tr>
+<tr>
+<td>diode</td>
+<td>n.</td>
+<td>二极管</td>
+<td>A diode allows current in one direction only.</td>
+</tr>
+<tr>
+<td>relay</td>
+<td>n.</td>
+<td>继电器</td>
+<td>A relay uses a small current to switch a large current.</td>
+</tr>
+<tr>
+<td>potential divider</td>
+<td>n.</td>
+<td>分压器</td>
+<td>The potential divider shares the p.d. between two resistors.</td>
+</tr>
+<tr>
+<td>fuse</td>
+<td>n.</td>
+<td>保险丝</td>
+<td>The fuse melts if the current is too large.</td>
+</tr>
+<tr>
+<td>circuit breaker</td>
+<td>n.</td>
+<td>断路器</td>
+<td>A circuit breaker can be reset after it trips.</td>
+</tr>
+<tr>
+<td>live wire</td>
+<td>n.</td>
+<td>火线</td>
+<td>The fuse must be fitted in the live wire.</td>
+</tr>
+<tr>
+<td>earth wire</td>
+<td>n.</td>
+<td>地线</td>
+<td>The earth wire is connected to the metal case.</td>
+</tr>
+<tr>
+<td>insulation</td>
+<td>n.</td>
+<td>绝缘（层）</td>
+<td>Damaged insulation can cause electric shock.</td>
+</tr>
+<tr>
+<td>electromagnetic induction</td>
+<td>n.</td>
+<td>电磁感应</td>
+<td>An e.m.f. is induced when the wire cuts field lines.</td>
+</tr>
+<tr>
+<td>induced e.m.f.</td>
+<td>n.</td>
+<td>感应电动势</td>
+<td>A faster movement gives a larger induced e.m.f.</td>
+</tr>
+<tr>
+<td>generator</td>
+<td>n.</td>
+<td>发电机</td>
+<td>An a.c. generator uses slip rings.</td>
+</tr>
+<tr>
+<td>slip rings</td>
+<td>n.</td>
+<td>滑环</td>
+<td>Slip rings keep the coil connected as it rotates.</td>
+</tr>
+<tr>
+<td>split-ring commutator</td>
+<td>n.</td>
+<td>换向器</td>
+<td>The commutator reverses the current every half turn.</td>
+</tr>
+<tr>
+<td>brush</td>
+<td>n.</td>
+<td>电刷</td>
+<td>The brushes press against the commutator.</td>
+</tr>
+<tr>
+<td>solenoid</td>
+<td>n.</td>
+<td>螺线管</td>
+<td>The field inside a solenoid is almost uniform.</td>
+</tr>
+<tr>
+<td>Fleming’s left-hand rule</td>
+<td>n.</td>
+<td>弗莱明左手定则</td>
+<td>Use Fleming’s left-hand rule to find the force direction.</td>
+</tr>
+<tr>
+<td>transformer</td>
+<td>n.</td>
+<td>变压器</td>
+<td>A transformer only works with a.c.</td>
+</tr>
+<tr>
+<td>primary / secondary coil</td>
+<td>n.</td>
+<td>原/副线圈</td>
+<td>The secondary coil has more turns in a step-up transformer.</td>
+</tr>
+<tr>
+<td>step-up / step-down</td>
+<td>adj.</td>
+<td>升压 / 降压</td>
+<td>A step-down transformer reduces the voltage.</td>
+</tr>
+<tr>
+<td>turn (of a coil)</td>
+<td>n.</td>
+<td>（线圈的）匝</td>
+<td>Increase the number of turns to strengthen the field.</td>
+</tr>
+</tbody>
+</table>
+<p>（共 50 个词条）</p>
+<hr />
+<h2 id="四单元练习">四、单元练习</h2>
+<h3 id="part-a-multiple-choice-paper-2-style">Part A: Multiple Choice
+(Paper 2 style)</h3>
+<p><strong>Q1.</strong> Two metal bars are brought close together end to
+end. They repel each other. What can be concluded? A. Both bars are
+magnets. B. Only one bar is a magnet. C. Neither bar is a magnet. D. One
+bar is iron and the other is steel.</p>
+<p><strong>Q2.</strong> A polythene rod becomes negatively charged when
+rubbed with a cloth. What has happened? A. Electrons move from the cloth
+to the rod. B. Electrons move from the rod to the cloth. C. Protons move
+from the cloth to the rod. D. Protons move from the rod to the
+cloth.</p>
+<p><strong>Q3.</strong> A charge of 60 C passes a point in a circuit in
+2.0 minutes. What is the current? A. 0.5 A B. 2.0 A C. 30 A D. 120 A</p>
+<p><strong>Q4.</strong> Which statement about a series circuit
+containing two lamps is correct? A. The current in each lamp is
+different. B. The p.d. across each lamp equals the e.m.f. of the supply.
+C. If one lamp breaks, the other stays lit. D. The current is the same
+at every point in the circuit.</p>
+<p><strong>Q5.</strong> Two resistors of 6 Ω and 3 Ω are connected in
+parallel. What is their combined resistance? A. 2 Ω B. 4.5 Ω C. 9 Ω D.
+18 Ω</p>
+<p><strong>Q6.</strong> The temperature of a thermistor increases. What
+happens to its resistance and to the current in the circuit (supply
+voltage constant)? A. resistance increases, current increases B.
+resistance increases, current decreases C. resistance decreases, current
+increases D. resistance decreases, current decreases</p>
+<p><strong>Q7.</strong> Why is a fuse fitted in the live wire of a mains
+plug? A. So the appliance works at a lower voltage. B. So that, when the
+fuse melts, the appliance is disconnected from the high voltage. C. To
+stop the neutral wire from overheating. D. To increase the current to
+the appliance.</p>
+<p><strong>Q8.</strong> A magnet is pushed into a coil connected to a
+sensitive ammeter. Which change would NOT increase the induced e.m.f.?
+A. pushing the magnet in faster B. using a stronger magnet C. using a
+coil with more turns D. using thicker insulation on the coil wire</p>
+<p><strong>Q9.</strong> A transformer has 200 turns on the primary coil
+and 1000 turns on the secondary coil. The input voltage is 12 V a.c.
+What is the output voltage? A. 2.4 V B. 12 V C. 60 V D. 240 V</p>
+<h3 id="part-b-structured-questions-paper-4-style">Part B: Structured
+Questions (Paper 4 style)</h3>
+<p><strong>Q10.</strong> A kettle is rated 230 V, 8.0 A. (a) Calculate
+the power of the kettle. [2] (b) Calculate the energy transferred when
+the kettle is used for 3.0 minutes. [2] (c) Fuses of 5 A and 13 A are
+available. State and explain which fuse should be used. [2]</p>
+<p><strong>Q11.</strong> A 12 V battery is connected to a 4.0 Ω resistor
+in series with an 8.0 Ω resistor. (a) Calculate the combined resistance.
+[1] (b) Calculate the current in the circuit. [2] (c) Calculate the p.d.
+across the 8.0 Ω resistor. [2] (d) The two resistors are now reconnected
+in parallel across the same battery. State whether the current from the
+battery increases or decreases, and explain why. [2]</p>
+<p><strong>Q12.</strong> A student holds a bar magnet above a coil of
+wire connected to a sensitive voltmeter. (a) The student drops the
+magnet so that it falls through the coil. Explain why the voltmeter
+gives a reading. [2] (b) State two ways of increasing the reading. [2]
+(c) The magnet is now held stationary inside the coil. State the
+voltmeter reading and explain your answer. [2]</p>
+<p><strong>Q13.</strong> The diagram of a simple d.c. motor shows a
+rectangular coil in a magnetic field, connected through a split-ring
+commutator. (a) Explain why the coil experiences a turning effect when
+current flows. [2] (b) State the function of the split-ring commutator.
+[2] (c) State two ways of increasing the turning effect of the motor.
+[2]</p>
+<p><strong>Q14.</strong> Electricity is transmitted from a power station
+along cables at very high voltage. (a) A step-up transformer at the
+power station has 4000 turns on its primary coil and an input of 25 000
+V. The output voltage is 400 000 V. Calculate the number of turns on the
+secondary coil. [2] (b) Explain why electrical power is transmitted at
+high voltage. [3] (c) Explain why a transformer does not work with
+direct current. [2]</p>
+<hr />
+<h2 id="五练习答案与解析">五、练习答案与解析</h2>
+<p><strong>Q1. A</strong> ——
+排斥只能发生在两个磁体之间；吸引则不能下结论。经典考点。</p>
+<p><strong>Q2. A</strong> ——
+摩擦起电只转移电子；棒带负电说明它<strong>得到</strong>电子，电子由布转移到棒。质子（原子核）永不移动。</p>
+<p><strong>Q3. A</strong> ——
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mi>Q</mi><mi>/</mi><mi>t</mi><mo>=</mo><mn>60</mn><mo>÷</mo><mo stretchy="false" form="prefix">(</mo><mn>2.0</mn><mo>×</mo><mn>60</mn><mo stretchy="false" form="postfix">)</mo><mo>=</mo><mn>0.5</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">I = Q/t = 60 \div (2.0 \times 60) = 0.5\ \text{A}</annotation></semantics></math>。注意把分钟化成秒，单位换算是
+Paper 2 常设陷阱。</p>
+<p><strong>Q4. D</strong> —— 串联电路电流处处相等。A 错；B
+错（两灯分压）；C 错（串联一断全断）。</p>
+<p><strong>Q5. A</strong> ——
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mn>1</mn><mi>R</mi></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>6</mn></mfrac><mo>+</mo><mfrac><mn>1</mn><mn>3</mn></mfrac><mo>=</mo><mfrac><mn>1</mn><mn>2</mn></mfrac></mrow><annotation encoding="application/x-tex">\frac{1}{R} = \frac{1}{6} + \frac{1}{3} = \frac{1}{2}</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>2</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R = 2\ \Omega</annotation></semantics></math>。并联总电阻必小于最小的那个电阻（&lt;
+3 Ω），可用此规律快速排除 B、C、D。</p>
+<p><strong>Q6. C</strong> —— 热敏电阻温度升高电阻减小；电压不变时由
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mi>V</mi><mi>/</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">I = V/R</annotation></semantics></math>
+知电流增大。</p>
+<p><strong>Q7. B</strong> ——
+保险丝接火线，熔断后用电器与高电位（火线）断开，人触碰也不会触电。</p>
+<p><strong>Q8. D</strong> ——
+增大感应电动势的三种方法：更快、更强磁体、更多匝数。导线绝缘层厚度与感应无关。</p>
+<p><strong>Q9. C</strong> ——
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><msub><mi>V</mi><mi>s</mi></msub><msub><mi>V</mi><mi>p</mi></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><msub><mi>N</mi><mi>s</mi></msub><msub><mi>N</mi><mi>p</mi></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mn>1000</mn><mn>200</mn></mfrac></mstyle><mo>=</mo><mn>5</mn></mrow><annotation encoding="application/x-tex">\dfrac{V_s}{V_p} = \dfrac{N_s}{N_p} = \dfrac{1000}{200} = 5</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>s</mi></msub><mo>=</mo><mn>12</mn><mo>×</mo><mn>5</mn><mo>=</mo><mn>60</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">V_s = 12 \times 5 = 60\ \text{V}</annotation></semantics></math>。</p>
+<p><strong>Q10.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mi>V</mi><mo>=</mo><mn>8.0</mn><mo>×</mo><mn>230</mn><mo>=</mo><mn>1840</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">W</mtext><mo>≈</mo><mn>1.8</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">kW</mtext></mrow><annotation encoding="application/x-tex">P = IV = 8.0 \times 230 = 1840\ \text{W} \approx 1.8\ \text{kW}</annotation></semantics></math>。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>P</mi><mi>t</mi><mo>=</mo><mn>1840</mn><mo>×</mo><mn>180</mn><mo>=</mo><mn>3.3</mn><mo>×</mo><msup><mn>10</mn><mn>5</mn></msup><mspace width="0.222em"></mspace><mtext mathvariant="normal">J</mtext></mrow><annotation encoding="application/x-tex">E = Pt = 1840 \times 180 = 3.3 \times 10^5\ \text{J}</annotation></semantics></math>（时间化为
+180 s）。 (c) 选 <strong>13
+A</strong>：保险丝额定电流须略大于正常工作电流 8 A；5 A
+会在正常使用时熔断。解析：fuse rating slightly above normal current
+是标准答案表述。</p>
+<p><strong>Q11.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mn>4.0</mn><mo>+</mo><mn>8.0</mn><mo>=</mo><mn>12</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">R = 4.0 + 8.0 = 12\ \Omega</annotation></semantics></math>。
+(b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mi>V</mi><mi>/</mi><mi>R</mi><mo>=</mo><mn>12</mn><mi>/</mi><mn>12</mn><mo>=</mo><mn>1.0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">A</mtext></mrow><annotation encoding="application/x-tex">I = V/R = 12/12 = 1.0\ \text{A}</annotation></semantics></math>。
+(c)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>I</mi><mi>R</mi><mo>=</mo><mn>1.0</mn><mo>×</mo><mn>8.0</mn><mo>=</mo><mn>8.0</mn><mspace width="0.222em"></mspace><mtext mathvariant="normal">V</mtext></mrow><annotation encoding="application/x-tex">V = IR = 1.0 \times 8.0 = 8.0\ \text{V}</annotation></semantics></math>。
+(d)
+电流<strong>增大（increases）</strong>。并联总电阻（<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mfrac><mrow><mn>4</mn><mo>×</mo><mn>8</mn></mrow><mrow><mn>4</mn><mo>+</mo><mn>8</mn></mrow></mfrac><mo>≈</mo><mn>2.7</mn><mspace width="0.222em"></mspace><mi mathvariant="normal">Ω</mi></mrow><annotation encoding="application/x-tex">\frac{4 \times 8}{4+8} \approx 2.7\ \Omega</annotation></semantics></math>）小于串联（12
+Ω），电压不变时电流增大。答题要点：写出”combined resistance decreases,
+so current increases”。</p>
+<p><strong>Q12.</strong> (a)
+磁铁下落穿过线圈时，穿过线圈的磁场发生变化（线圈切割磁感线），线圈中产生感应电动势，电压表偏转。关键词：<strong>changing
+magnetic field / cutting field lines → induced e.m.f.</strong>。 (b)
+任答两条：用更强的磁体；增加线圈匝数；让磁铁更快地穿过（从更高处落下）。
+(c)
+读数为<strong>零</strong>。磁铁静止时穿过线圈的磁场不变化，没有切割磁感线，故无感应电动势。“变化”才是产生感应的根本条件。</p>
+<p><strong>Q13.</strong> (a)
+线圈两条边中电流方向相反，在磁场中所受的力方向相反（用 Fleming
+左手定则判断），两个反向的力形成转动力偶，使线圈转动。 (b)
+换向器每转半圈将线圈中的电流方向反转一次，使线圈受到的转动力矩方向始终相同，保证连续同向旋转。注意与发电机的
+slip rings 区分。 (c)
+任答两条：增加线圈匝数；增大电流；使用更强的磁场（也可答：加装软铁芯）。</p>
+<p><strong>Q14.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mstyle displaystyle="true"><mfrac><msub><mi>N</mi><mi>s</mi></msub><msub><mi>N</mi><mi>p</mi></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><msub><mi>V</mi><mi>s</mi></msub><msub><mi>V</mi><mi>p</mi></msub></mfrac></mstyle><mo>=</mo><mstyle displaystyle="true"><mfrac><mrow><mn>400</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><mrow><mn>25</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow></mfrac></mstyle><mo>=</mo><mn>16</mn></mrow><annotation encoding="application/x-tex">\dfrac{N_s}{N_p} = \dfrac{V_s}{V_p} = \dfrac{400\,000}{25\,000} = 16</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>N</mi><mi>s</mi></msub><mo>=</mo><mn>4000</mn><mo>×</mo><mn>16</mn><mo>=</mo><mn>64</mn><mspace width="0.167em"></mspace><mn>000</mn></mrow><annotation encoding="application/x-tex">N_s = 4000 \times 16 = 64\,000</annotation></semantics></math>
+匝。 (b) 输送功率
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">P = IV</annotation></semantics></math>
+一定时，电压越高电流越小；输电线发热损耗
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>P</mi><mrow><mi>l</mi><mi>o</mi><mi>s</mi><mi>s</mi></mrow></msub><mo>=</mo><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">P_{loss} = I^2R</annotation></semantics></math>，电流减小使热损耗大幅降低，输电效率更高。三个采分点：high
+V → small I → small
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">I^2R</annotation></semantics></math>
+loss。 (c)
+直流电流恒定，铁芯中磁场不变化；副线圈中没有变化的磁场就不会产生感应电动势。变压器依赖<strong>变化的磁场</strong>工作，故只能用交流。</p>
+<hr />
+<h2 id="六自学检查清单self-check-list">六、自学检查清单（Self-Check
+List）</h2>
+<ul class="task-list">
+<li><label><input
+type="checkbox" />我能解释为什么”排斥”是检验磁体的唯一可靠方法，并画出条形磁体的磁感线。
+I can explain why repulsion is the only sure test for a magnet and draw
+the field lines of a bar magnet.</label></li>
+<li><label><input type="checkbox" />我能区分 e.m.f. 与 p.d.，并用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>W</mi><mi>/</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">E=W/Q</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>W</mi><mi>/</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">V=W/Q</annotation></semantics></math>
+进行计算。 I can distinguish e.m.f. from p.d. and use
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>W</mi><mi>/</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">E=W/Q</annotation></semantics></math>
+and
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>V</mi><mo>=</mo><mi>W</mi><mi>/</mi><mi>Q</mi></mrow><annotation encoding="application/x-tex">V=W/Q</annotation></semantics></math>.</label></li>
+<li><label><input type="checkbox" />我能熟练运用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>I</mi><mo>=</mo><mi>Q</mi><mi>/</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">I=Q/t</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi><mo>=</mo><mi>V</mi><mi>/</mi><mi>I</mi></mrow><annotation encoding="application/x-tex">R=V/I</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi><mo>=</mo><mi>I</mi><mi>V</mi></mrow><annotation encoding="application/x-tex">P=IV</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>E</mi><mo>=</mo><mi>I</mi><mi>V</mi><mi>t</mi></mrow><annotation encoding="application/x-tex">E=IVt</annotation></semantics></math>
+解题，并正确换算单位。 I can use the formulas for current, resistance,
+power and energy with correct units.</label></li>
+<li><label><input
+type="checkbox" />我能计算串联和并联电路的总电阻，并说明并联总电阻小于任一支路电阻。
+I can calculate combined resistance in series and parallel
+circuits.</label></li>
+<li><label><input type="checkbox" />我能描述
+thermistor、LDR、diode、relay 的特性及其在控制电路中的应用。 I can
+describe the action and use of thermistors, LDRs, diodes and
+relays.</label></li>
+<li><label><input
+type="checkbox" />我能解释保险丝接火线和金属外壳接地的原因。 I can
+explain why the fuse is in the live wire and why metal cases are
+earthed.</label></li>
+<li><label><input
+type="checkbox" />我能说出增大感应电动势的三种方法，并区分发电机的滑环与电动机的换向器。
+I can state three ways to increase an induced e.m.f. and distinguish
+slip rings from a split-ring commutator.</label></li>
+<li><label><input type="checkbox" />我能用变压器公式
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msub><mi>V</mi><mi>p</mi></msub><mi>/</mi><msub><mi>V</mi><mi>s</mi></msub><mo>=</mo><msub><mi>N</mi><mi>p</mi></msub><mi>/</mi><msub><mi>N</mi><mi>s</mi></msub></mrow><annotation encoding="application/x-tex">V_p/V_s = N_p/N_s</annotation></semantics></math>
+计算，并解释高压输电减少
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msup><mi>I</mi><mn>2</mn></msup><mi>R</mi></mrow><annotation encoding="application/x-tex">I^2R</annotation></semantics></math>
+损耗的原理。 I can use the transformer equation and explain high-voltage
+transmission.</label></li>
+</ul>
+<hr />
+<p><em>下一单元预告：Unit 5 Nuclear
+physics（核物理）——原子模型与放射性，对中国高一学生几乎全是新内容，请预留充足时间。</em></p>
+</body>
+</html>

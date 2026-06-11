@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="zh-CN" xml:lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>P5__Nuclear_physics</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/style.css" />
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">P5__Nuclear_physics</h1>
+</header>
+<h1 id="unit-5-nuclear-physics-核物理cambridge-igcse-physics-0625">Unit
+5 Nuclear Physics 核物理（Cambridge IGCSE Physics 0625）</h1>
+<hr />
+<h2 id="一单元导读">一、单元导读</h2>
+<p>本单元学习<strong>核物理（Nuclear Physics）</strong>，是 0625
+大纲六大单元中的第五单元，内容包括：原子的核式结构模型、核子数与质子数、同位素、核裂变与核聚变、放射性的探测、α/β/γ
+三种核辐射、放射性衰变方程、半衰期计算以及辐射安全防护。</p>
+<p>与中国课内的衔接：这部分在中国属于<strong>选择性必修三</strong>（高二/高三）内容，你在高一物理中完全没学过；但你在化学必修课中已掌握”质子、中子、电子、质量数、同位素”等概念，这正是本单元
+5.1 节的全部基础，可直接迁移。IGCSE 对本单元只要求<strong>定性理解 +
+半衰期的简单计算</strong>，不涉及质能方程和复杂运算，入门难度不高。</p>
+<p>建议自学用时：精讲 3–4 小时 + 词汇与练习 2 小时，共约 6
+小时，可分两天完成。</p>
+<hr />
+<h2 id="二知识点精讲">二、知识点精讲</h2>
+<h3 id="the-nuclear-model-of-the-atom-原子的核式模型">5.1 The nuclear
+model of the atom 原子的核式模型</h3>
+<h4 id="the-atom-原子">5.1.1 The atom 原子</h4>
+<p><strong>原子结构</strong>：原子（<strong>atom</strong>）由带正电的原子核（<strong>nucleus</strong>，复数
+nuclei）和绕核运动的电子（<strong>electron</strong>）组成。原子核集中了原子几乎全部的质量，但体积极小。电子带负电，质子带正电，中性原子中两者数目相等。</p>
+<p>这与你化学课学的原子结构完全一致，只是要记住英文表述：原子核外的电子处于不同<strong>能级（energy
+levels）</strong>，IGCSE 中常画成同心圆轨道示意图。</p>
+<p><strong>核式模型的实验证据——α 粒子散射实验（alpha particle scattering
+experiment）</strong>：卢瑟福（Rutherford）团队用 α
+粒子轰击极薄的金箔（<strong>gold foil</strong>），观察到：</p>
+<ol type="1">
+<li>绝大多数 α 粒子直接穿过 —— 说明原子内部大部分是<strong>空的（mostly
+empty space）</strong>；</li>
+<li>少数 α 粒子发生大角度偏转（<strong>deflected</strong>）——
+说明原子内存在带正电的核，对带正电的 α 粒子产生排斥；</li>
+<li>极少数 α 粒子被反弹回来（<strong>bounced back / deflected through
+more than 90°</strong>）——
+说明正电荷和质量集中在一个<strong>极小、极重、带正电的核（small, dense,
+positively charged nucleus）</strong>里。</li>
+</ol>
+<blockquote>
+<p>考试常考：要求你把三条观察现象（observations）和三条结论（conclusions）一一对应。这是
+Extended（深层卷）重点。</p>
+</blockquote>
+<p><strong>电离（ionisation）</strong>：原子失去或获得电子后变成<strong>离子（ion）</strong>，这个过程叫电离。核辐射之所以危险，正是因为它能使人体组织中的原子电离。</p>
+<h4 id="the-nucleus-原子核">5.1.2 The nucleus 原子核</h4>
+<p><strong>核子（nucleon）</strong>：质子（<strong>proton</strong>）和中子（<strong>neutron</strong>）统称核子。</p>
+<ul>
+<li><strong>质子数（proton number / atomic number）</strong>，符号
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>：核内质子的数目，决定元素种类。</li>
+<li><strong>核子数（nucleon number / mass number）</strong>，符号
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>：质子数与中子数之和。</li>
+<li>中子数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>A</mi><mo>−</mo><mi>Z</mi></mrow><annotation encoding="application/x-tex">= A - Z</annotation></semantics></math>。</li>
+</ul>
+<blockquote>
+<p>与中国课内说法的差异：中国教材叫”质量数”，IGCSE 标准说法是
+<strong>nucleon number</strong>（核子数），符号都是
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>；“原子序数”对应
+<strong>proton number</strong>。考卷上两套英文名都可能出现。</p>
+</blockquote>
+<p><strong>核素记号（nuclide notation）</strong>：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mi>Z</mi><mi>A</mi></msubsup><mi mathvariant="normal">X</mi></mrow><annotation encoding="application/x-tex">^{A}_{Z}\mathrm{X}</annotation></semantics></math></p>
+<p>例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>92</mn><mn>235</mn></msubsup><mi mathvariant="normal">U</mi></mrow><annotation encoding="application/x-tex">^{235}_{92}\mathrm{U}</annotation></semantics></math>
+表示铀-235：92
+个质子、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>235</mn><mo>−</mo><mn>92</mn><mo>=</mo><mn>143</mn></mrow><annotation encoding="application/x-tex">235-92=143</annotation></semantics></math>
+个中子。</p>
+<p><strong>同位素（isotope）</strong>：质子数相同、中子数不同的同一元素的不同核素。例如
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>1</mn><mn>1</mn></msubsup><mi mathvariant="normal">H</mi></mrow><annotation encoding="application/x-tex">^{1}_{1}\mathrm{H}</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>1</mn><mn>2</mn></msubsup><mi mathvariant="normal">H</mi></mrow><annotation encoding="application/x-tex">^{2}_{1}\mathrm{H}</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>1</mn><mn>3</mn></msubsup><mi mathvariant="normal">H</mi></mrow><annotation encoding="application/x-tex">^{3}_{1}\mathrm{H}</annotation></semantics></math>。这与化学课定义一致。</p>
+<p><strong>核裂变（nuclear
+fission）</strong>：一个重核（如铀-235）吸收一个中子后分裂成两个较轻的核，同时放出
+2–3 个中子和大量能量。新放出的中子可引发<strong>链式反应（chain
+reaction）</strong>，这是核电站（nuclear power station）的能量来源。</p>
+<p><strong>核聚变（nuclear
+fusion）</strong>：两个轻核（如氢的同位素）结合成一个较重的核并释放能量，是<strong>太阳和恒星的能量来源（energy
+source of the Sun and stars）</strong>。</p>
+<p>裂变与聚变方程都要满足：<strong>等号两边
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+之和相等、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+之和相等</strong>（守恒）。例：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>92</mn><mn>235</mn></msubsup><mi mathvariant="normal">U</mi><mo>+</mo><msubsup><mrow></mrow><mn>0</mn><mn>1</mn></msubsup><mi mathvariant="normal">n</mi><mo>→</mo><msubsup><mrow></mrow><mn>56</mn><mn>144</mn></msubsup><mrow><mi mathvariant="normal">B</mi><mi mathvariant="normal">a</mi></mrow><mo>+</mo><msubsup><mrow></mrow><mn>36</mn><mn>90</mn></msubsup><mrow><mi mathvariant="normal">K</mi><mi mathvariant="normal">r</mi></mrow><mo>+</mo><mn>2</mn><mspace width="0.167em"></mspace><msubsup><mrow></mrow><mn>0</mn><mn>1</mn></msubsup><mi mathvariant="normal">n</mi></mrow><annotation encoding="application/x-tex">^{235}_{92}\mathrm{U} + {}^{1}_{0}\mathrm{n} \rightarrow {}^{144}_{56}\mathrm{Ba} + {}^{90}_{36}\mathrm{Kr} + 2\,{}^{1}_{0}\mathrm{n}</annotation></semantics></math></p>
+<hr />
+<h3 id="radioactivity-放射性">5.2 Radioactivity 放射性</h3>
+<h4 id="detection-of-radioactivity-放射性的探测">5.2.1 Detection of
+radioactivity 放射性的探测</h4>
+<p><strong>本底辐射（background
+radiation）</strong>：即使没有放射源，环境中也始终存在微弱辐射。主要来源：</p>
+<ul>
+<li>天然来源：岩石和建筑物中的<strong>氡气（radon
+gas）</strong>、地壳岩石（rocks）、食物和饮料（food and
+drink）、<strong>宇宙射线（cosmic rays）</strong>；</li>
+<li>人工来源：医疗照射如 X 光（medical,
+e.g. X-rays）、核武器试验沉降物与核事故（nuclear fallout /
+accidents）。</li>
+</ul>
+<p><strong>探测仪器</strong>：常用<strong>盖革–米勒计数管（Geiger–Müller
+tube / GM tube）</strong>连接计数器（counter）测量<strong>计数率（count
+rate）</strong>，单位通常为每秒计数（counts/s）或每分钟计数（counts/min）。</p>
+<blockquote>
+<p>重要技巧（Extended 常考）：测量放射源前要先测本底计数率，真实计数率 =
+测量值 − 本底值（<strong>corrected count rate</strong>）。</p>
+</blockquote>
+<h4 id="the-three-types-of-nuclear-emission-三种核辐射">5.2.2 The three
+types of nuclear emission 三种核辐射</h4>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>性质</th>
+<th>α 粒子（alpha particle）</th>
+<th>β 粒子（beta particle）</th>
+<th>γ 射线（gamma radiation）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>本质</td>
+<td>氦核
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>2</mn><mn>4</mn></msubsup><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">e</mi></mrow></mrow><annotation encoding="application/x-tex">^{4}_{2}\mathrm{He}</annotation></semantics></math>（2
+质子 + 2 中子）</td>
+<td>高速电子（high-speed electron），来自核内</td>
+<td>高频电磁波（electromagnetic radiation）</td>
+</tr>
+<tr>
+<td>电荷</td>
+<td>+2</td>
+<td>−1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>电离能力（ionising effect）</td>
+<td>最强</td>
+<td>中等</td>
+<td>最弱</td>
+</tr>
+<tr>
+<td>穿透能力（penetrating ability）</td>
+<td>最弱，一张纸（paper）或几厘米空气即可挡住</td>
+<td>中等，几毫米铝板（aluminium）挡住</td>
+<td>最强，需几厘米铅（lead）或厚混凝土才能显著减弱</td>
+</tr>
+<tr>
+<td>在磁场/电场中</td>
+<td>偏转（小）</td>
+<td>偏转（大，方向与 α 相反）</td>
+<td>不偏转（<strong>not deflected</strong>）</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>记忆要点：<strong>电离能力越强，穿透能力越弱</strong>——α
+粒子大、电荷多，沿途疯狂电离，能量很快耗尽，所以穿不远。 Extended
+要求：会用左手/右手定则判断 α、β
+在磁场和电场中的偏转方向，并由偏转大小比较荷质比。注意 β
+是电子，偏转方向与正电荷相反。</p>
+</blockquote>
+<h4 id="radioactive-decay-放射性衰变">5.2.3 Radioactive decay
+放射性衰变</h4>
+<p><strong>衰变的本质</strong>：不稳定的核（<strong>unstable
+nucleus</strong>）自发地（<strong>spontaneous</strong>——不受温度、压强、化学状态影响）、随机地（<strong>random</strong>——无法预测哪个核、何时衰变）放出辐射变成更稳定的核。</p>
+<p><strong>α 衰变（alpha decay）</strong>：核子数减 4，质子数减 2：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mi>Z</mi><mi>A</mi></msubsup><mi mathvariant="normal">X</mi><mo>→</mo><msubsup><mrow></mrow><mrow><mi>Z</mi><mo>−</mo><mn>2</mn></mrow><mrow><mi>A</mi><mo>−</mo><mn>4</mn></mrow></msubsup><mi mathvariant="normal">Y</mi><mo>+</mo><msubsup><mrow></mrow><mn>2</mn><mn>4</mn></msubsup><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">e</mi></mrow></mrow><annotation encoding="application/x-tex">^{A}_{Z}\mathrm{X} \rightarrow {}^{A-4}_{Z-2}\mathrm{Y} + {}^{4}_{2}\mathrm{He}</annotation></semantics></math></p>
+<p>例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>88</mn><mn>226</mn></msubsup><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">a</mi></mrow><mo>→</mo><msubsup><mrow></mrow><mn>86</mn><mn>222</mn></msubsup><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">n</mi></mrow><mo>+</mo><msubsup><mrow></mrow><mn>2</mn><mn>4</mn></msubsup><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">e</mi></mrow></mrow><annotation encoding="application/x-tex">^{226}_{88}\mathrm{Ra} \rightarrow {}^{222}_{86}\mathrm{Rn} + {}^{4}_{2}\mathrm{He}</annotation></semantics></math></p>
+<p><strong>β 衰变（beta
+decay）</strong>：核内一个中子变成一个质子和一个电子，电子被射出。核子数不变，质子数加
+1：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mi>Z</mi><mi>A</mi></msubsup><mi mathvariant="normal">X</mi><mo>→</mo><msubsup><mrow></mrow><mrow><mi>Z</mi><mo>+</mo><mn>1</mn></mrow><mi>A</mi></msubsup><mi mathvariant="normal">Y</mi><mo>+</mo><msubsup><mrow></mrow><mrow><mi>−</mi><mn>1</mn></mrow><mn>0</mn></msubsup><mi mathvariant="normal">e</mi></mrow><annotation encoding="application/x-tex">^{A}_{Z}\mathrm{X} \rightarrow {}^{A}_{Z+1}\mathrm{Y} + {}^{0}_{-1}\mathrm{e}</annotation></semantics></math></p>
+<p>例：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>6</mn><mn>14</mn></msubsup><mi mathvariant="normal">C</mi><mo>→</mo><msubsup><mrow></mrow><mn>7</mn><mn>14</mn></msubsup><mi mathvariant="normal">N</mi><mo>+</mo><msubsup><mrow></mrow><mrow><mi>−</mi><mn>1</mn></mrow><mn>0</mn></msubsup><mi mathvariant="normal">e</mi></mrow><annotation encoding="application/x-tex">^{14}_{6}\mathrm{C} \rightarrow {}^{14}_{7}\mathrm{N} + {}^{0}_{-1}\mathrm{e}</annotation></semantics></math></p>
+<blockquote>
+<p>注意 β 粒子写作
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow><mn>0</mn></msubsup><mi mathvariant="normal">e</mi></mrow><annotation encoding="application/x-tex">^{0}_{-1}\mathrm{e}</annotation></semantics></math>（或
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mrow><mi>−</mi><mn>1</mn></mrow><mn>0</mn></msubsup><mi>β</mi></mrow><annotation encoding="application/x-tex">^{0}_{-1}\beta</annotation></semantics></math>），核子数
+0、电荷数 −1，方程两边
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+仍守恒。</p>
+</blockquote>
+<p><strong>γ 发射（gamma
+emission）</strong>：核释放多余能量，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>Z</mi><annotation encoding="application/x-tex">Z</annotation></semantics></math>
+均不变，常伴随 α 或 β 衰变发生。</p>
+<blockquote>
+<p>与中国教材差异提醒：中国选修教材会提到 β⁺ 衰变和中微子，<strong>IGCSE
+0625 不要求</strong>，β 衰变只考”中子 → 质子 +
+电子”这一种，不要自行加戏。</p>
+</blockquote>
+<h4 id="half-life-半衰期">5.2.4 Half-life 半衰期</h4>
+<p><strong>定义（必须会用英文表述）</strong>：<strong>half-life（半衰期）</strong>是放射性同位素样品中<strong>未衰变核的数目减少到一半所需的时间</strong>（the
+time taken for half the nuclei of that isotope in any sample to
+decay），也可表述为”计数率/活度降为一半所需的时间”。</p>
+<p>常用计算模式——经过
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>n</mi><annotation encoding="application/x-tex">n</annotation></semantics></math>
+个半衰期后：</p>
+<p><math display="block" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>N</mi><mo>=</mo><msub><mi>N</mi><mn>0</mn></msub><mo>×</mo><msup><mrow><mo stretchy="true" form="prefix">(</mo><mfrac><mn>1</mn><mn>2</mn></mfrac><mo stretchy="true" form="postfix">)</mo></mrow><mi>n</mi></msup></mrow><annotation encoding="application/x-tex">N = N_0 \times \left(\frac{1}{2}\right)^{n}</annotation></semantics></math></p>
+<p>例题：某放射源活度（activity）为 800 counts/s，半衰期 5 天，问 15
+天后活度多少？
+解：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>15</mn><mo>÷</mo><mn>5</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">15 \div 5 = 3</annotation></semantics></math>
+个半衰期，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>800</mn><mo>→</mo><mn>400</mn><mo>→</mo><mn>200</mn><mo>→</mo><mn>100</mn></mrow><annotation encoding="application/x-tex">800 \rightarrow 400 \rightarrow 200 \rightarrow 100</annotation></semantics></math>
+counts/s。</p>
+<p><strong>由图像求半衰期</strong>：在衰变曲线（decay
+curve）上任取一个计数率值，找到其降为一半时对应的时间差，即半衰期。建议取两段验证。</p>
+<blockquote>
+<p>Extended
+考法：题目给出的计数率含本底辐射，必须<strong>先减去本底</strong>再做半衰期计算。例如本底
+20 counts/min，测得 180 降到 100：实际是 160 →
+80，恰好一个半衰期。这是最常见的失分陷阱。</p>
+</blockquote>
+<p><strong>半衰期与用途的匹配</strong>（常考论述）：医学示踪剂（medical
+tracer）选半衰期较短、发 γ
+射线的同位素（能穿出体外被探测、且很快衰减不残留伤害）；烟雾报警器（smoke
+detector / smoke alarm）用半衰期很长的 α 源（镅-241）；碳-14
+用于年代测定（carbon dating）。</p>
+<h4 id="safety-precautions-安全防护">5.2.5 Safety precautions
+安全防护</h4>
+<p>电离辐射（ionising
+radiation）的危害：使细胞中的分子电离，可能杀死细胞或引起<strong>突变（mutation）</strong>导致癌症（cancer）。</p>
+<p>减少照射（reduce exposure）的三大原则：</p>
+<ol type="1">
+<li><strong>缩短接触时间（reduce exposure time）</strong>；</li>
+<li><strong>增大与源的距离（increase distance from the
+source）</strong>——用镊子（tongs）夹取放射源，绝不直接用手；</li>
+<li><strong>屏蔽（shielding）</strong>——放射源存放在<strong>铅容器（lead-lined
+container）</strong>中，操作人员佩戴防护服或位于铅/混凝土屏障后。</li>
+</ol>
+<p>放射性废料（radioactive
+waste）须密封后深埋处置；放射源不用时立即放回铅盒并锁存。</p>
+<hr />
+<h2 id="三核心词汇表">三、核心词汇表</h2>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+<col style="width: 25%" />
+</colgroup>
+<thead>
+<tr>
+<th>英文</th>
+<th>词性</th>
+<th>中文</th>
+<th>单元内例句</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>nucleus (pl. nuclei)</td>
+<td>n.</td>
+<td>原子核</td>
+<td>The nucleus contains protons and neutrons.</td>
+</tr>
+<tr>
+<td>proton</td>
+<td>n.</td>
+<td>质子</td>
+<td>A proton has a positive charge.</td>
+</tr>
+<tr>
+<td>neutron</td>
+<td>n.</td>
+<td>中子</td>
+<td>A neutron has no charge.</td>
+</tr>
+<tr>
+<td>electron</td>
+<td>n.</td>
+<td>电子</td>
+<td>Electrons orbit the nucleus.</td>
+</tr>
+<tr>
+<td>nucleon</td>
+<td>n.</td>
+<td>核子</td>
+<td>Protons and neutrons are nucleons.</td>
+</tr>
+<tr>
+<td>proton number (Z)</td>
+<td>n.</td>
+<td>质子数</td>
+<td>The proton number of uranium is 92.</td>
+</tr>
+<tr>
+<td>nucleon number (A)</td>
+<td>n.</td>
+<td>核子数（质量数）</td>
+<td>The nucleon number equals protons plus neutrons.</td>
+</tr>
+<tr>
+<td>nuclide</td>
+<td>n.</td>
+<td>核素</td>
+<td>A nuclide is shown as
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mi>Z</mi><mi>A</mi></msubsup><mi>X</mi></mrow><annotation encoding="application/x-tex">^{A}_{Z}X</annotation></semantics></math>.</td>
+</tr>
+<tr>
+<td>isotope</td>
+<td>n.</td>
+<td>同位素</td>
+<td>Isotopes have the same proton number but different nucleon
+numbers.</td>
+</tr>
+<tr>
+<td>charge</td>
+<td>n.</td>
+<td>电荷</td>
+<td>An alpha particle has a charge of +2.</td>
+</tr>
+<tr>
+<td>ion</td>
+<td>n.</td>
+<td>离子</td>
+<td>An atom that loses electrons becomes a positive ion.</td>
+</tr>
+<tr>
+<td>ionisation</td>
+<td>n.</td>
+<td>电离</td>
+<td>Alpha particles cause strong ionisation.</td>
+</tr>
+<tr>
+<td>ionising radiation</td>
+<td>n.</td>
+<td>电离辐射</td>
+<td>Ionising radiation can damage living cells.</td>
+</tr>
+<tr>
+<td>radioactivity</td>
+<td>n.</td>
+<td>放射性</td>
+<td>Radioactivity was detected with a GM tube.</td>
+</tr>
+<tr>
+<td>radioactive</td>
+<td>adj.</td>
+<td>放射性的</td>
+<td>Radium is a radioactive element.</td>
+</tr>
+<tr>
+<td>radiation</td>
+<td>n.</td>
+<td>辐射</td>
+<td>Gamma radiation is an electromagnetic wave.</td>
+</tr>
+<tr>
+<td>emission</td>
+<td>n.</td>
+<td>发射，放出</td>
+<td>There are three types of nuclear emission.</td>
+</tr>
+<tr>
+<td>alpha particle</td>
+<td>n.</td>
+<td>α 粒子</td>
+<td>An alpha particle is a helium nucleus.</td>
+</tr>
+<tr>
+<td>beta particle</td>
+<td>n.</td>
+<td>β 粒子</td>
+<td>A beta particle is a high-speed electron.</td>
+</tr>
+<tr>
+<td>gamma radiation</td>
+<td>n.</td>
+<td>γ 射线</td>
+<td>Gamma radiation is the most penetrating.</td>
+</tr>
+<tr>
+<td>decay</td>
+<td>v./n.</td>
+<td>衰变</td>
+<td>Unstable nuclei decay randomly.</td>
+</tr>
+<tr>
+<td>spontaneous</td>
+<td>adj.</td>
+<td>自发的</td>
+<td>Radioactive decay is a spontaneous process.</td>
+</tr>
+<tr>
+<td>random</td>
+<td>adj.</td>
+<td>随机的</td>
+<td>Decay is random, so we cannot predict which nucleus decays
+next.</td>
+</tr>
+<tr>
+<td>unstable</td>
+<td>adj.</td>
+<td>不稳定的</td>
+<td>An unstable nucleus emits radiation.</td>
+</tr>
+<tr>
+<td>half-life</td>
+<td>n.</td>
+<td>半衰期</td>
+<td>The half-life of this isotope is 5 days.</td>
+</tr>
+<tr>
+<td>activity</td>
+<td>n.</td>
+<td>活度</td>
+<td>The activity of the source halves every half-life.</td>
+</tr>
+<tr>
+<td>count rate</td>
+<td>n.</td>
+<td>计数率</td>
+<td>The count rate is measured in counts per second.</td>
+</tr>
+<tr>
+<td>background radiation</td>
+<td>n.</td>
+<td>本底辐射</td>
+<td>Background radiation comes from rocks and cosmic rays.</td>
+</tr>
+<tr>
+<td>Geiger–Müller (GM) tube</td>
+<td>n.</td>
+<td>盖革–米勒计数管</td>
+<td>A GM tube detects ionising radiation.</td>
+</tr>
+<tr>
+<td>detector</td>
+<td>n.</td>
+<td>探测器</td>
+<td>The detector records each particle that enters.</td>
+</tr>
+<tr>
+<td>penetrate</td>
+<td>v.</td>
+<td>穿透</td>
+<td>Gamma rays can penetrate thick lead.</td>
+</tr>
+<tr>
+<td>penetrating ability</td>
+<td>n.</td>
+<td>穿透能力</td>
+<td>Alpha has the weakest penetrating ability.</td>
+</tr>
+<tr>
+<td>absorb</td>
+<td>v.</td>
+<td>吸收</td>
+<td>A sheet of paper absorbs alpha particles.</td>
+</tr>
+<tr>
+<td>deflect</td>
+<td>v.</td>
+<td>使偏转</td>
+<td>A magnetic field deflects beta particles.</td>
+</tr>
+<tr>
+<td>scattering</td>
+<td>n.</td>
+<td>散射</td>
+<td>The alpha scattering experiment used gold foil.</td>
+</tr>
+<tr>
+<td>gold foil</td>
+<td>n.</td>
+<td>金箔</td>
+<td>Most alpha particles passed straight through the gold foil.</td>
+</tr>
+<tr>
+<td>nuclear fission</td>
+<td>n.</td>
+<td>核裂变</td>
+<td>Nuclear fission releases neutrons and energy.</td>
+</tr>
+<tr>
+<td>nuclear fusion</td>
+<td>n.</td>
+<td>核聚变</td>
+<td>Nuclear fusion powers the Sun.</td>
+</tr>
+<tr>
+<td>chain reaction</td>
+<td>n.</td>
+<td>链式反应</td>
+<td>The neutrons released can cause a chain reaction.</td>
+</tr>
+<tr>
+<td>radioactive waste</td>
+<td>n.</td>
+<td>放射性废料</td>
+<td>Radioactive waste must be stored safely.</td>
+</tr>
+<tr>
+<td>shielding</td>
+<td>n.</td>
+<td>屏蔽</td>
+<td>Lead shielding protects workers from gamma rays.</td>
+</tr>
+<tr>
+<td>exposure</td>
+<td>n.</td>
+<td>（辐射）照射</td>
+<td>Workers must reduce their exposure time.</td>
+</tr>
+<tr>
+<td>tracer</td>
+<td>n.</td>
+<td>示踪剂</td>
+<td>A medical tracer should emit gamma radiation.</td>
+</tr>
+<tr>
+<td>mutation</td>
+<td>n.</td>
+<td>突变</td>
+<td>Radiation can cause mutation in cells.</td>
+</tr>
+<tr>
+<td>cosmic rays</td>
+<td>n.</td>
+<td>宇宙射线</td>
+<td>Cosmic rays contribute to background radiation.</td>
+</tr>
+<tr>
+<td>radon</td>
+<td>n.</td>
+<td>氡</td>
+<td>Radon gas is a natural source of background radiation.</td>
+</tr>
+<tr>
+<td>lead-lined container</td>
+<td>n.</td>
+<td>铅衬容器</td>
+<td>Sources are stored in a lead-lined container.</td>
+</tr>
+<tr>
+<td>tongs</td>
+<td>n.</td>
+<td>镊子，长柄钳</td>
+<td>Use tongs to handle a radioactive source.</td>
+</tr>
+</tbody>
+</table>
+<p>（共 48 词）</p>
+<hr />
+<h2 id="四单元练习">四、单元练习</h2>
+<h3 id="part-a-multiple-choice-paper-2-style">Part A: Multiple Choice
+(Paper 2 style)</h3>
+<p><strong>Q1.</strong> Which particles are found in the nucleus of an
+atom? A. protons and electrons B. protons and neutrons C. neutrons and
+electrons D. protons only</p>
+<p><strong>Q2.</strong> A nuclide is represented by
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>11</mn><mn>23</mn></msubsup><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">^{23}_{11}\mathrm{Na}</annotation></semantics></math>.
+How many neutrons does it contain? A. 11 B. 12 C. 23 D. 34</p>
+<p><strong>Q3.</strong> Two nuclides are isotopes of the same element.
+Which quantities are the same for both? A. proton number only B. nucleon
+number only C. both proton number and nucleon number D. neutron number
+only</p>
+<p><strong>Q4.</strong> Which type of radiation is stopped by a thin
+sheet of paper? A. alpha B. beta C. gamma D. all of them</p>
+<p><strong>Q5.</strong> Which statement about radioactive decay is
+correct? A. Decay happens faster when the source is heated. B. Decay is
+a random and spontaneous process. C. Decay can be started by shining
+light on the source. D. Every nucleus in a sample decays at exactly the
+same time.</p>
+<p><strong>Q6.</strong> In the alpha scattering experiment, most alpha
+particles passed straight through the gold foil. What does this show? A.
+The nucleus is positively charged. B. The atom is mostly empty space. C.
+Alpha particles are helium nuclei. D. Electrons orbit the nucleus.</p>
+<p><strong>Q7.</strong> Which row correctly compares alpha and gamma
+radiation?</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>ionising effect of alpha</th>
+<th>penetrating ability of gamma</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>strong</td>
+<td>strong</td>
+</tr>
+<tr>
+<td>B</td>
+<td>strong</td>
+<td>weak</td>
+</tr>
+<tr>
+<td>C</td>
+<td>weak</td>
+<td>strong</td>
+</tr>
+<tr>
+<td>D</td>
+<td>weak</td>
+<td>weak</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Q8.</strong> A radioactive source has a half-life of 8 hours.
+Its initial count rate is 1200 counts/s. What is the count rate after 24
+hours? (Ignore background radiation.) A. 600 counts/s B. 400 counts/s C.
+300 counts/s D. 150 counts/s</p>
+<p><strong>Q9.</strong> Which is a natural source of background
+radiation? A. mobile phone signals B. radon gas from rocks C. light from
+lamps D. sound from traffic</p>
+<p><strong>Q10.</strong> A nucleus emits a beta particle. What happens
+to its proton number Z and nucleon number A? A. Z increases by 1, A
+unchanged B. Z decreases by 2, A decreases by 4 C. Z unchanged, A
+decreases by 1 D. Z increases by 1, A increases by 1</p>
+<h3 id="part-b-structured-questions-paper-4-style">Part B: Structured
+Questions (Paper 4 style)</h3>
+<p><strong>Q11.</strong> In the alpha particle scattering experiment, a
+beam of alpha particles was fired at a very thin gold foil. (a) State
+<strong>two</strong> observations made in this experiment. [2] (b)
+Explain what each observation tells us about the structure of the atom.
+[2]</p>
+<p><strong>Q12.</strong> Radium-226
+(<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>88</mn><mn>226</mn></msubsup><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">a</mi></mrow></mrow><annotation encoding="application/x-tex">^{226}_{88}\mathrm{Ra}</annotation></semantics></math>)
+decays by emitting an alpha particle to form an isotope of radon (Rn).
+(a) Write down the nuclide equation for this decay. [2] (b) State how
+many protons and how many neutrons there are in the radon nucleus
+formed. [2]</p>
+<p><strong>Q13.</strong> A student measures the count rate near a
+radioactive source. The detector reads 84 counts/s. With the source
+removed, the detector reads 4 counts/s. (a) Explain why the detector
+still gives a reading when the source is removed. [1] (b) Calculate the
+corrected count rate due to the source alone. [1] (c) After 30 minutes
+the total reading is 24 counts/s. Calculate the half-life of the source.
+[3]</p>
+<p><strong>Q14.</strong> A hospital uses a radioactive isotope as a
+medical tracer inside a patient’s body. The isotope is chosen to emit
+gamma radiation and to have a half-life of about 6 hours. (a) Explain
+why a gamma emitter is chosen rather than an alpha emitter. [2] (b)
+Explain why a half-life of about 6 hours is suitable. [2]</p>
+<p><strong>Q15.</strong> A technician works with radioactive sources
+every day. (a) State <strong>three</strong> precautions the technician
+should take to reduce the radiation dose received. [3] (b) Explain why
+ionising radiation is dangerous to living cells. [2]</p>
+<hr />
+<h2 id="五练习答案与解析">五、练习答案与解析</h2>
+<p><strong>Q1. B</strong> —— 原子核由质子和中子组成；电子在核外。</p>
+<p><strong>Q2. B</strong> —— 中子数
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mi>A</mi><mo>−</mo><mi>Z</mi><mo>=</mo><mn>23</mn><mo>−</mo><mn>11</mn><mo>=</mo><mn>12</mn></mrow><annotation encoding="application/x-tex">=A-Z=23-11=12</annotation></semantics></math>。</p>
+<p><strong>Q3. A</strong> ——
+同位素质子数相同、中子数（因而核子数）不同。</p>
+<p><strong>Q4. A</strong> —— α 粒子穿透力最弱，一张纸即可挡住。</p>
+<p><strong>Q5. B</strong> ——
+衰变是随机且自发的，不受温度、光照等外界条件影响，A、C、D 全错。</p>
+<p><strong>Q6. B</strong> ——
+“绝大多数直穿”对应”原子大部分是空的”；大角度偏转才说明核带正电（A
+项对应的是另一条现象）。</p>
+<p><strong>Q7. A</strong> —— α 电离能力最强；γ 穿透能力最强。注意”电离强
+↔︎ 穿透弱”是对同一种射线而言，本题比较的是两种不同射线各自的强项。</p>
+<p><strong>Q8. D</strong> ——
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>24</mn><mo>÷</mo><mn>8</mn><mo>=</mo><mn>3</mn></mrow><annotation encoding="application/x-tex">24\div8=3</annotation></semantics></math>
+个半衰期：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>1200</mn><mo>→</mo><mn>600</mn><mo>→</mo><mn>300</mn><mo>→</mo><mn>150</mn></mrow><annotation encoding="application/x-tex">1200\rightarrow600\rightarrow300\rightarrow150</annotation></semantics></math>
+counts/s。</p>
+<p><strong>Q9. B</strong> —— 氡气是天然本底辐射的主要来源；A、C、D
+都不是电离辐射。</p>
+<p><strong>Q10. A</strong> —— β 衰变中核内一个中子变为质子并放出电子，故
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>Z</mi><mo>+</mo><mn>1</mn></mrow><annotation encoding="application/x-tex">Z+1</annotation></semantics></math>、<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>A</mi><annotation encoding="application/x-tex">A</annotation></semantics></math>
+不变（B 是 α 衰变的结果）。</p>
+<p><strong>Q11.</strong> (a) 任答两条：绝大多数 α
+粒子直接穿过金箔；少数发生大角度偏转；极少数被反弹（偏转超过 90°）。 (b)
+对应解释：直穿 → 原子大部分是空的；大角度偏转/反弹 →
+原子中心存在体积极小、质量很大、带正电的核。中文提示：必须”现象—结论”一一对应才能拿满分。</p>
+<p><strong>Q12.</strong> (a)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mn>88</mn><mn>226</mn></msubsup><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">a</mi></mrow><mo>→</mo><msubsup><mrow></mrow><mn>86</mn><mn>222</mn></msubsup><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">n</mi></mrow><mo>+</mo><msubsup><mrow></mrow><mn>2</mn><mn>4</mn></msubsup><mrow><mi mathvariant="normal">H</mi><mi mathvariant="normal">e</mi></mrow></mrow><annotation encoding="application/x-tex">^{226}_{88}\mathrm{Ra} \rightarrow {}^{222}_{86}\mathrm{Rn} + {}^{4}_{2}\mathrm{He}</annotation></semantics></math>（检查：<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>226</mn><mo>=</mo><mn>222</mn><mo>+</mo><mn>4</mn></mrow><annotation encoding="application/x-tex">226=222+4</annotation></semantics></math>，<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>88</mn><mo>=</mo><mn>86</mn><mo>+</mo><mn>2</mn></mrow><annotation encoding="application/x-tex">88=86+2</annotation></semantics></math>）。
+(b) 质子 86 个；中子
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>222</mn><mo>−</mo><mn>86</mn><mo>=</mo><mn>136</mn></mrow><annotation encoding="application/x-tex">222-86=136</annotation></semantics></math>
+个。</p>
+<p><strong>Q13.</strong> (a)
+存在本底辐射（来自岩石、宇宙射线等），探测器始终能测到。 (b)
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>84</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>80</mn></mrow><annotation encoding="application/x-tex">84-4=80</annotation></semantics></math>
+counts/s。 (c) 30 分钟后源的真实计数率
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>24</mn><mo>−</mo><mn>4</mn><mo>=</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">=24-4=20</annotation></semantics></math>
+counts/s。<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo>→</mo><mn>40</mn><mo>→</mo><mn>20</mn></mrow><annotation encoding="application/x-tex">80\rightarrow40\rightarrow20</annotation></semantics></math>
+经过 2 个半衰期，故半衰期
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>=</mo><mn>30</mn><mo>÷</mo><mn>2</mn><mo>=</mo><mn>15</mn></mrow><annotation encoding="application/x-tex">=30\div2=15</annotation></semantics></math>
+分钟。中文提示：忘记减本底是本题最大陷阱。</p>
+<p><strong>Q14.</strong> (a) γ
+射线穿透力强，能从体内穿出被体外探测器接收；α
+在体内全部被吸收，既测不到又因电离能力最强而严重损伤组织。 (b) 6
+小时足够完成检查（有时间成像），又足够短使放射性很快衰减，减少患者长期受照剂量。</p>
+<p><strong>Q15.</strong> (a)
+任答三条：缩短接触时间；用镊子/机械臂增大与源的距离；使用铅屏蔽/穿防护装备；源不用时存放于铅容器中。
+(b) 电离辐射使细胞内分子电离，可能直接杀死细胞，或使 DNA
+发生突变从而诱发癌症。</p>
+<hr />
+<h2 id="六自学检查清单">六、自学检查清单</h2>
+<p>完成本单元后，请逐条自检（能做到请打勾）：</p>
+<ul class="task-list">
+<li><label><input type="checkbox" />我能描述原子的核式模型，并说出 α
+粒子散射实验的三条现象与对应结论。 I can describe the nuclear model of
+the atom and link each observation of the alpha scattering experiment to
+its conclusion.</label></li>
+<li><label><input type="checkbox" />我能使用核素记号
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><msubsup><mi></mi><mi>Z</mi><mi>A</mi></msubsup><mi>X</mi></mrow><annotation encoding="application/x-tex">^{A}_{Z}X</annotation></semantics></math>，并由它求出质子数、中子数，定义同位素。
+I can use nuclide notation to find the numbers of protons and neutrons,
+and define isotopes.</label></li>
+<li><label><input
+type="checkbox" />我能区分核裂变与核聚变，并说出它们各自的能量应用（核电站／太阳）。
+I can distinguish nuclear fission from nuclear fusion and state where
+each releases energy.</label></li>
+<li><label><input type="checkbox" />我能比较 α、β、γ
+三种辐射的本质、电荷、电离能力和穿透能力。 I can compare the nature,
+charge, ionising effect and penetrating ability of alpha, beta and gamma
+radiation.</label></li>
+<li><label><input type="checkbox" />我能写出并配平 α 衰变和 β
+衰变的核反应方程。 I can write and balance decay equations for alpha and
+beta decay.</label></li>
+<li><label><input
+type="checkbox" />我能说出本底辐射的主要来源，并在计算中先扣除本底计数率。
+I can state the sources of background radiation and correct count rates
+for background.</label></li>
+<li><label><input
+type="checkbox" />我能用数据或衰变曲线计算半衰期，并完成”经过 n
+个半衰期”类计算。 I can determine half-life from data or a decay curve
+and do simple half-life calculations.</label></li>
+<li><label><input
+type="checkbox" />我能说出处理放射源的安全措施：缩短时间、增大距离、加屏蔽。
+I can state safety precautions: reduce time, increase distance and use
+shielding.</label></li>
+</ul>
+<hr />
+<blockquote>
+<p>备注：本单元几乎不涉及数值物理常量；若其他单元用到重力加速度，0625
+大纲取
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>g</mi><mo>=</mo><mn>9.8</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><msup><mi mathvariant="normal">s</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow><annotation encoding="application/x-tex">g = 9.8\ \mathrm{m/s^2}</annotation></semantics></math>，考试中也常用
+<math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>10</mn><mspace width="0.222em"></mspace><mrow><mi mathvariant="normal">m</mi><mi mathvariant="normal">/</mi><msup><mi mathvariant="normal">s</mi><mn mathvariant="normal">2</mn></msup></mrow></mrow><annotation encoding="application/x-tex">10\ \mathrm{m/s^2}</annotation></semantics></math>
+近似。</p>
+</blockquote>
+</body>
+</html>
